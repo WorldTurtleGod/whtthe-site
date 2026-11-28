@@ -1,4 +1,6 @@
 ---
+image: /images/stories/074/chip-rule-thailand-china-ai-delays.jpg
+image_alt: "Palletized server racks behind a lowered barrier at a port, a giant stamp hanging overhead, a gloved hand writing on a blank clipboard form, an hourglass beside a modern building, and cranes in the distance"
 title: Commerce Wrote a Chip Rule With No Public Comment. Now Thailand Can't Get Nvidia Servers and China's AI Labs Are Running Late.
 desk: Tech & AI
 dek: A Commerce Department rule that took effect November 19 without public comment requires licenses for advanced chips headed to Thailand, Malaysia, Singapore, Indonesia and Brazil. Nvidia reportedly froze server shipments to the four Asian countries, and Reuters says China's Z.AI and Moonshot are slipping.

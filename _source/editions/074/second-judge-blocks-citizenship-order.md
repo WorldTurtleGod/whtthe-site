@@ -1,4 +1,6 @@
 ---
+image: /images/stories/074/second-judge-blocks-citizenship-order.jpg
+image_alt: "A courtroom seen from behind a row of people holding papers, a large gavel and a fountain pen crossed on a blank sheet at the bench, a tied stack of documents to the side, and a courthouse dome visible above the doors"
 title: A Second Judge Blocks the Citizenship Do-Over. The Pen Still Isn't Congress.
 desk: Power
 dek: On November 25 a federal judge preliminarily enjoined enforcement of the August citizenship order against a certified class. The White House says the order fits Supreme Court holdings. Both claims are now headed for appeal, not final judgment.

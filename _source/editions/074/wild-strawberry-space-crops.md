@@ -1,4 +1,6 @@
 ---
+image: /images/stories/074/wild-strawberry-space-crops.jpg
+image_alt: "An astronaut in a spacecraft grow room measuring a sprawling pale strawberry plant that has overflowed its tray, beside a compact darker plant with a few fruits under a grow light, the plant also reflected in the visor"
 title: The Wild Strawberry Out-Fruited NASA's Pick — And Still Lost
 desk: Science
 dek: NASA's November 25 update names strawberries, cucumbers, and lemon basil as potential space-menu options. The wild strawberry doubled NASA's candidate on fruit, then lost on runners. Candidates, not a settled menu.

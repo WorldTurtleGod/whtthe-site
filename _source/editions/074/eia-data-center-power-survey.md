@@ -1,4 +1,6 @@
 ---
+image: /images/stories/074/eia-data-center-power-survey.jpg
+image_alt: "A person on a ladder filling out a huge blank form on the side of a long row of windowless data-center buildings, two hourglasses and a clock nearby, a dolly stacked with papers, and power lines running along the rooftops"
 title: Washington Proposes a Yearly Power Census for Data Centers
 desk: Tech & AI
 dek: The Energy Information Administration wants facility-level energy data from U.S. data centers at 1 megawatt and up. It is a proposal in comment period, not a mandate in effect — and the agency's own burden estimate is 12,200 hours.

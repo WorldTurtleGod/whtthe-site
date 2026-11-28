@@ -1,4 +1,6 @@
 ---
+image: /images/stories/074/gene-hartmann-45-years.jpg
+image_alt: "An older driver stepping off a school bus strung with lights, keys in hand, four silhouetted children waving, framed sketches of a garbage truck and cars in the sky, and a pale mask left in the driver's seat"
 title: 45 Years, One Route: Gene Hartmann Parks the Bus
 desk: Culture
 dek: Gene Hartmann, 92, drove a school bus for the Somers School District for 45 years after 20 years as a New York City sanitation worker. He is retiring for his health. No final route date has been reported.

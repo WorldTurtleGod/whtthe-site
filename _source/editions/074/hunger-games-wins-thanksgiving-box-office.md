@@ -1,4 +1,6 @@
 ---
+image: /images/stories/074/hunger-games-wins-thanksgiving-box-office.jpg
+image_alt: "A crowd lined up under a marquee showing a bird against a sunburst, a roast turkey on a stand in the foreground, three empty theater doors with blank signs, tumbleweeds, and a spilled popcorn bucket"
 title: The Hunger Games Won Thanksgiving Again. The Rest of Hollywood Went Home Hungry.
 desk: Culture
 dek: The Hunger Games prequel "Sunrise on the Reaping" took Thanksgiving Day with $11.6 million and is headed for about $85 million over the five-day holiday. Total ticket sales on the holiday were down about 9% from last year, and Disney's $200 million "Hexed" is running behind its own forecast.

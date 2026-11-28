@@ -1,4 +1,6 @@
 ---
+image: /images/stories/074/brawley-quake-fiber-optic-42-milliseconds.jpg
+image_alt: "A desert cutaway showing a buried cable lit along its length above two glowing cracks in the rock, each sending out rings, with shrubs on the surface and a stopwatch in the sky"
 title: A Tiny California Quake Broke in Two Places. A Phone Cable Caught It 42 Milliseconds Apart.
 desk: Science
 dek: Researchers from Seoul National University and Rice University turned a 28-kilometer fiber-optic line in the Imperial Valley's Brawley Seismic Zone into about 7,000 sensors. A magnitude 2 quake that should have been a simple crack turned out to be two ruptures, the second likely set off by the first.

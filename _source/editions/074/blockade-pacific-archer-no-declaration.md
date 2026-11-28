@@ -1,4 +1,6 @@
 ---
+image: /images/stories/074/blockade-pacific-archer-no-declaration.jpg
+image_alt: "A Thanksgiving table with a roast, an inkwell and quill, and a blank rolled document, looking out between columns at a cargo ship burning on a dark sea as a plane flies overhead"
 title: The Navy Shot Another Ship Leaving Iran. Congress Still Hasn't Declared Anything.
 desk: Power
 dek: CENTCOM says an American aircraft hit the stern of the Palau-flagged bulk carrier Pacific Archer in the Gulf of Oman on Thanksgiving Day. It is the sixth ship disabled since the blockade came back in July. Eight days earlier, the Senate voted 48-51 against pulling U.S. forces out of the fight.

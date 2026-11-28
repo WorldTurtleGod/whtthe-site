@@ -1,4 +1,6 @@
 ---
+image: /images/stories/074/vallarta-mud-turtles-schiphol-duct-tape.jpg
+image_alt: "An open suitcase on an inspection desk holding a striped sock and two small turtles, gloved hands lifting another turtle from a box with a toy car, a departure board on the wall, and office supplies nearby"
 title: Twenty-Six of the World's Tiniest Turtles Were Duct-Taped in a Suitcase. That May Be One in Ten Left Alive in the Wild.
 desk: Strange
 dek: Dutch customs found critically endangered Vallarta mud turtles packed in a box with a toy car and stuffed in a sock, in the luggage of a man flying from Mexico to Hong Kong through Amsterdam. All 26 survived.

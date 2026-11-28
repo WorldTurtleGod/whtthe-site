@@ -1,4 +1,6 @@
 ---
+image: /images/stories/074/muv-luv-ai-translator-refusal.jpg
+image_alt: "A surprised person at a desk watching two animated characters on a monitor, a robotic hand raised in a stop gesture over a blank dialogue box, a small robot holding a blank stop sign, and a pile of tokens marked with thumbs-down symbols"
 title: The AI Translator Said No. The Game Shipped the Refusal.
 desk: Games
 dek: Muv-Luv Girls Garden launched in English on November 24. Players found AI refusal lines where adult-scene dialogue should be, pushed Steam reviews negative, and got a fix promise on November 27.

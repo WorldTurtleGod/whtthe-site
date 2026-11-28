@@ -1,4 +1,6 @@
 ---
+image: /images/stories/074/airtag-cat-in-wall.jpg
+image_alt: "An orange-and-white cat stuck in a narrow gap between two tall concrete walls, a targeting ring around a collar tag, one firefighter drilling a hole in the wall, and another holding an empty pet carrier, with palms and a desert town in the background"
 title: The AirTag Said "Wall." The Cat Was Inside It.
 desk: Strange
 dek: An orange-and-white cat wedged itself in a 4-to-5-inch gap between two 8-foot retaining walls in Indian Wells. Its owner's AirTag found it. Firefighters drilled through concrete to get it out.

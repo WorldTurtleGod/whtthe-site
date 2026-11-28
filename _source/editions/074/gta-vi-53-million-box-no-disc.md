@@ -1,4 +1,6 @@
 ---
+image: /images/stories/074/gta-vi-53-million-box-no-disc.jpg
+image_alt: "A shopper looking at an open game box that holds only a small card, shelves packed with identical city-skyline boxes, and a long line of people waiting out the door"
 title: GTA VI Sold an Estimated 53 Million Copies in a Week. In Britain, the Box Doesn't Even Have a Disc.
 desk: Games
 dek: An analyst estimate published Friday puts Grand Theft Auto VI at 53 million copies and $4.7 billion in its first week, which would make it the 13th best-selling game ever. In the UK, the "physical" version that drove the biggest boxed-games week since 2018 is a box with a download code inside.
