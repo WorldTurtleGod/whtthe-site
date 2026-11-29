@@ -1,4 +1,6 @@
 ---
+image: /images/stories/075/worm-fifteen-pairs-of-scales.jpg
+image_alt: "A deep-sea scale worm with rows of overlapping pale scales clinging to a glass sponge, lit by a submersible's lights, with an inset of a two-pronged bristle"
 title: A Worm With Fifteen Pairs of Scales Just Became a Genus of Its Own
 desk: Science
 dek: One specimen, hauled up on a glass sponge from 932 meters down, carried a combination of eyes, scales, and two-toothed bristles no known genus fits. Scientists named it Yaplagisca bidentata.

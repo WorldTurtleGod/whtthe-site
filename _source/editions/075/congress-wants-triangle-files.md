@@ -1,4 +1,6 @@
 ---
+image: /images/stories/075/congress-wants-triangle-files.jpg
+image_alt: "Lawmaker silhouettes leaning over an open filing drawer in a hearing room while faint black triangles hover in the clouds outside the window"
 title: Congress Wants the Triangle Files. The Pentagon Has Until Friday.
 desk: Strange
 dek: Five lawmakers demanded six withheld UFO reports, including two linked by sources to a 2023 video of 100-foot black triangles. The letter itself admits the video may not exist. The text is what they want.

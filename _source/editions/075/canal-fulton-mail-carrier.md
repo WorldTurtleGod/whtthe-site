@@ -1,4 +1,6 @@
 ---
+image: /images/stories/075/canal-fulton-mail-carrier.jpg
+image_alt: "A mail carrier handing envelopes to a toy shop owner on a small-town main street in autumn while a rival toy shop owner waves from across the street"
 title: In Canal Fulton, the Mail Carrier Knows Everybody's Name
 desk: Culture
 dek: Amy Korora has run the same small-town route for five years. The toy shop across from the post office promotes its rival, refuses other carriers, and watched the town raise more than $37,000 when the founder's son was hurt.

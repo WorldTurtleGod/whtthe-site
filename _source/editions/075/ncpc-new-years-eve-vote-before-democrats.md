@@ -1,4 +1,6 @@
 ---
+image: /images/stories/075/ncpc-new-years-eve-vote-before-democrats.jpg
+image_alt: "A planning-board table set with party hats and rubber stamps as officials rush approvals before midnight, a golf course with tree stumps visible through the window"
 title: Democrats Get Two Seats in January. The Planning Board Will Vote on New Year's Eve.
 desk: Power
 dek: Mark Paoletta, a White House official who chairs the National Capital Planning Commission, has called a special December 31 meeting that could give final approval to Trump's golf course, Tidal Basin and Eisenhower building projects, The Washington Post reported. A federal judge is still keeping East Potomac Park open.

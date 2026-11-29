@@ -1,4 +1,6 @@
 ---
+image: /images/stories/075/brainbots-blood-brain-barrier-mice.jpg
+image_alt: "Tiny capsules jetting through a brick-like wall of cells into brain tissue under a striped beam of light, with a small lab mouse peeking from the corner"
 title: Light-Powered Nanobots Snuck Chemo Into Mouse Brains. The Mice Lived Longer.
 desk: Science
 dek: Caltech's light-triggered "BrainBots" carried about five times more cancer drug across the blood-brain barrier than inactive copies and, according to one outlet's account of the results, stretched survival in mice with glioblastoma from 28 days to 43. Most of the bots still never reached the brain.

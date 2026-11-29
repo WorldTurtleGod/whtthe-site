@@ -1,4 +1,6 @@
 ---
+image: /images/stories/075/mike-love-dies-85.jpg
+image_alt: "An empty beach at sunset with a lone microphone stand and stool facing the ocean, a surfboard draped with a lei, and faint singing silhouettes fading into the waves"
 title: He Sang "California Girls" and Fought for the Credit. Mike Love Is Dead at 85.
 desk: Culture
 dek: The Beach Boys co-founder, lead voice on "Surfin' USA" and co-writer of "Good Vibrations," died Saturday evening after a medical emergency at his Malibu home, his publicist said. He had been performing seated this fall as his health failed.

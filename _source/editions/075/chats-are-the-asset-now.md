@@ -1,4 +1,6 @@
 ---
+image: /images/stories/075/chats-are-the-asset-now.jpg
+image_alt: "An auction room with a giant jar of blank chat bubbles on the block, a raised gavel, a bidder's paddle, and hands raised in objection beside an empty judge's bench"
 title: The Chats Are the Asset Now: 21 Million Private Conversations Go to Auction
 desk: Tech & AI
 dek: Character.AI is in Chapter 11 and plans to auction its platform, models, and user chat histories on December 1. Attorneys general from 41 states and D.C. are asking the judge to stop the sale of the chats.

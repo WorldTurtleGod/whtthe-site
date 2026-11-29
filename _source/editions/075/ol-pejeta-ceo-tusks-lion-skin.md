@@ -1,4 +1,6 @@
 ---
+image: /images/stories/075/ol-pejeta-ceo-tusks-lion-skin.jpg
+image_alt: "Officers laying out two elephant tusks and a lion skin on an armoury table beside an evidence tag, with two rhinos grazing under guard through the doorway"
 title: The Conservancy Guards the Last Two Northern White Rhinos. Police Say Its Armoury Held Undeclared Elephant Tusks.
 desk: Strange
 dek: Kenyan detectives and wildlife officers arrested Ol Pejeta Conservancy CEO Justin Heath on Friday after a warrant search turned up two undeclared elephant tusks and a lion skin in the conservancy armoury and 1,465 shotgun rounds in a car at his home, according to Kenyan outlets citing police. No court charge had been reported.

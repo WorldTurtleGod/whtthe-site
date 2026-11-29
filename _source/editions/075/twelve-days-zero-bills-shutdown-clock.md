@@ -1,4 +1,6 @@
 ---
+image: /images/stories/075/twelve-days-zero-bills-shutdown-clock.jpg
+image_alt: "The Capitol dome at dawn with a giant countdown clock near midnight, twelve trays on the steps mostly empty, and lawmaker silhouettes rushing up with a clipped stopgap folder"
 title: Twelve Days, Zero Bills: Congress Comes Back to a Shutdown Clock It Set Itself
 desk: Power
 dek: The government runs out of money on December 11. None of the twelve spending bills is law. Congress returns Monday with about four weeks of Republican control left and a fight over Iran money already attached to the stopgap.

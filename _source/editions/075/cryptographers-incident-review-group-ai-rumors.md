@@ -1,4 +1,6 @@
 ---
+image: /images/stories/075/cryptographers-incident-review-group-ai-rumors.jpg
+image_alt: "A giant padlock made of gears and tiles with a hairline crack, server racks behind a curtain, and scholars in gowns standing ready with hoses beneath a silent alarm bell"
 title: The Rumor Is AI Cracked Encryption. Twenty-One Cryptographers Just Formed a Fire Brigade.
 desk: Tech & AI
 dek: A new Cryptography Incident Review Group, with members from Stanford, MIT, Johns Hopkins and EPFL, went live overnight promising advice on how to disclose a break. It lands after Scott Aaronson said he is "virtually certain" AI labs are sitting on cryptography "bombshells." Nobody has shown one yet.

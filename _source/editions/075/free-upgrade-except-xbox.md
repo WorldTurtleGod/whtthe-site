@@ -1,4 +1,6 @@
 ---
+image: /images/stories/075/free-upgrade-except-xbox.jpg
+image_alt: "Three game consoles on a shelf receiving gift boxes on ribbons while a fourth gets nothing and its owner sits on the couch holding an apology note"
 title: Free Upgrade for Everyone Except the People Who Bought It on Xbox
 desk: Games
 dek: Playtonic's Definitive Edition lands December 15 on PC, PS5, and Switch 2. Xbox owners, who got the original on day one, get an apology and a cost explanation players are reading between the lines.
