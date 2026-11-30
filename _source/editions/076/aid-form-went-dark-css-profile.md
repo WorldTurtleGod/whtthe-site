@@ -1,4 +1,6 @@
 ---
+image: /images/stories/076/aid-form-went-dark-css-profile.jpg
+image_alt: "A parent and student at a kitchen table at night beside a nearly shut laptop and a stack of aid papers, a calendar on the wall"
 title: The Aid Form Went Dark Days Before Dec. 1 Deadlines
 desk: Tech & AI
 dek: College Board says preliminary findings point to sophisticated AI tools in an intrusion that took CSS Profile offline — with some aid deadlines falling tomorrow.

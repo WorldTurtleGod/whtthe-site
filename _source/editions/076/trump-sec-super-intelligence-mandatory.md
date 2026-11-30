@@ -1,4 +1,6 @@
 ---
+image: /images/stories/076/trump-sec-super-intelligence-mandatory.jpg
+image_alt: "A raised rubber stamp over a closed dictionary and blank nameplates, with government buildings and news desks in the background"
 title: Trump Says the SEC Will Make "Super Intelligence" Mandatory. The SEC Hasn't Written a Word.
 desk: Power
 dek: A Saturday post aimed at a Fox News host promised the stock-market regulator would force the new name for AI. The executive order behind it covers only federal agencies, and the SEC has posted no rule, no proposal and no statement.

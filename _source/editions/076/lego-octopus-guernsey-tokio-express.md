@@ -1,4 +1,6 @@
 ---
+image: /images/stories/076/lego-octopus-guernsey-tokio-express.jpg
+image_alt: "A swimmer on a pebble beach uncovering a small brick-built octopus, with a container ship losing a container on the horizon"
 title: Five Million Lego Pieces Fell Into the Sea in 1997. A Guernsey Swimmer Just Found the Holy Grail.
 desk: Strange
 dek: Adam Bailey moved a couple of stones on a secluded beach and a black Lego octopus fell out of the shingle, 29 years after a rogue wave knocked a container off the Tokio Express. He is not giving it away.

@@ -1,4 +1,6 @@
 ---
+image: /images/stories/076/claude-amateurs-dwarf-planet-candidate-rubin.jpg
+image_alt: "Three people at a kitchen table at night studying a star field on a laptop, a mountain observatory and archive drawers behind them"
 title: Three Amateurs and a Chatbot Found a Possible Dwarf Planet in 2025 Rubin Images.
 desk: Tech & AI
 dek: A software engineer and two collaborators used Anthropic's Claude to write search code for Rubin Observatory images and turned up an object about 590 kilometers wide, twice as far out as Pluto. A Rubin astronomer says it is probably real. It is not official yet.

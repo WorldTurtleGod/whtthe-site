@@ -1,4 +1,6 @@
 ---
+image: /images/stories/076/permitting-bill-rules-room-4pm.jpg
+image_alt: "A small committee room in late-afternoon light, a heavy bill folder and eight closed amendment folders on the table, a clock at four and a resting gavel"
 title: The Permitting Bill Hits the Rules Room at 4 P.M.
 desk: Power
 dek: Congress is back, and the first real fight over the Senate's permitting bill happens this afternoon in H-313 — scheduled, not decided.

@@ -1,4 +1,6 @@
 ---
+image: /images/stories/076/brewster-volunteers-pager-sounds.jpg
+image_alt: "Volunteer firefighters heading out from a small plains fire station at dusk as the engine rolls toward the highway"
 title: When the Pager Sounds in Brewster, the Day Jobs Stop
 desk: Culture
 dek: Fifteen volunteers cover roughly 400 square miles of Kansas, including about 12 miles of Interstate 70 — because, their chief says, the town can't afford full-time firemen.

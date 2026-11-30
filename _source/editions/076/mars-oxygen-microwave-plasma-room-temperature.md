@@ -1,4 +1,6 @@
 ---
+image: /images/stories/076/mars-oxygen-microwave-plasma-room-temperature.jpg
+image_alt: "A small glowing glass sphere ringed by horns and a magnet on a lab bench, with a rover on a dusty Mars landscape behind it"
 title: China Built a Golf-Ball-Sized Oxygen Maker for Mars. It Skips the 800-Degree Oven.
 desk: Science
 dek: A Hefei lab says its microwave-and-magnet prototype split more than half the carbon dioxide fed into it at room temperature on as little as 10 watts. The team still has not measured how much oxygen it actually makes.

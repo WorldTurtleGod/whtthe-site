@@ -1,4 +1,6 @@
 ---
+image: /images/stories/076/star-wars-orca-leak-ea-vancouver.jpg
+image_alt: "An unfinished grey model set in a dusty archive, a figure throwing sand while a film reel spills from a pried-open cabinet"
 title: EA Killed Its Open-World Star Wars Game in 2019. Three Minutes of It Just Leaked.
 desk: Games
 dek: A previsualization reel from EA Vancouver's canceled "Orca" surfaced on Reddit over the weekend, showing a Han Solo-type scoundrel throwing sand, ripping up cover and shooting down ceilings. EA hasn't said a word.

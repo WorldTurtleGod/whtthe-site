@@ -1,4 +1,6 @@
 ---
+image: /images/stories/076/james-russell-cd-pioneer-dies-95.jpg
+image_alt: "A quiet workshop bench with a scratched vinyl record, a beam of light reading a spinning disc and glass plates, beside an empty stool"
 title: He Wanted a Record That Wouldn't Wear Out. James Russell, Whose Work Paved the Way for the CD, Is Dead at 95.
 desk: Culture
 dek: The Washington physicist read music with light in the 1960s, built a working prototype by 1973 and showed it to more than 100 companies. Sony and Philips built the CD. He never got the royalties, and he said he didn't mind.

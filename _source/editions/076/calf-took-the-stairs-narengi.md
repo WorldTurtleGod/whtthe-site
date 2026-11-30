@@ -1,4 +1,6 @@
 ---
+image: /images/stories/076/calf-took-the-stairs-narengi.jpg
+image_alt: "Soldiers calmly guiding a baby elephant down the stairs of a two-story building at night while its mother waits below"
 title: The Calf Took the Stairs. The Army Walked It Back Down.
 desk: Strange
 dek: A baby elephant reportedly climbed to the first floor of an army residential building in Guwahati at night — and was guided back down to its mother.

@@ -1,4 +1,6 @@
 ---
+image: /images/stories/076/rdr2-steam-record-gta6-wait.jpg
+image_alt: "A cowboy on horseback at sunset overlooking a crowded game hall, beside a padlocked crate showing a modern city skyline"
 title: PC Players Can't Have GTA 6, So 105,033 of Them Went Back to the Old West
 desk: Games
 dek: Red Dead Redemption 2 just set its all-time Steam record — seven years after its PC launch, while PC players still have no GTA 6 date.

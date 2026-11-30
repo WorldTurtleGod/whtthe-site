@@ -1,4 +1,6 @@
 ---
+image: /images/stories/076/water-on-schedule-protects-kids.jpg
+image_alt: "Families collecting water at a courtyard tap on one side, a dry tap and a waiting child on the other, a balance scale between them"
 title: Water on Schedule Protects Kids as Well as Water All Day
 desk: Science
 dek: A peer-reviewed study finds predictable intermittent tap water matches continuous supply on child health — the killer is the missed delivery, not the gap.
