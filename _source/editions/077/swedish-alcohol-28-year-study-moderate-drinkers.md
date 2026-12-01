@@ -1,4 +1,6 @@
 ---
+image: /images/stories/077/swedish-alcohol-28-year-study-moderate-drinkers.jpg
+image_alt: "A long table with empty, partly filled and full glasses, balance scales and a row of bottles, researchers in silhouette behind"
 title: Swedes Who Drank Moderately for 28 Years Died Less Often Than Light Drinkers. So Did People Who Never Drank.
 desk: Science
 dek: A study of 81,598 Swedish adults, published in Annals of Internal Medicine, tracked drinking three times over 28 years. Moderate drinkers had about 21 percent lower death rates than very light drinkers. Never-drinkers had lower death rates than light drinkers too. Heavy drinkers had nearly triple the risk of dying of liver disease.

@@ -1,4 +1,6 @@
 ---
+image: /images/stories/077/terra-ends-27-year-watch.jpg
+image_alt: "An Earth-watching satellite powering down above the planet at dusk, wildfire smoke below and a trail of light running down to an open archive"
 title: Built for Six Years, Terra Ends Its 27-Year Watch Today
 desk: Science
 dek: NASA's Terra satellite stops collecting science data on December 1 — after more than four times its designed life, with its archive staying free to the public.

@@ -1,4 +1,6 @@
 ---
+image: /images/stories/077/anthropic-lattice-attack-galactic-not-practical.jpg
+image_alt: "A scientist pointing at a crack in a giant lattice vault door, with an impossibly long staircase climbing into the stars beside it"
 title: Anthropic's AI Found a Crack in Quantum-Proof Encryption. Using It Would Take More Computing Than Exists.
 desk: Tech & AI
 dek: After a weekend of rumors that AI had broken encryption, Anthropic published four papers on November 30. The headline result is a real theoretical attack on the math under two federal encryption standards — and outside cryptographers say it is nowhere near a practical threat. Anthropic briefed outside cryptographers and the U.S. government before going public.

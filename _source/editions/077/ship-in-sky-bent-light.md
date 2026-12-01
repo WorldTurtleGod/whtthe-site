@@ -1,4 +1,6 @@
 ---
+image: /images/stories/077/ship-in-sky-bent-light.jpg
+image_alt: "A photographer on a beach at dusk looking at cargo ships that seem to float above the horizon"
 title: The Ship in the Sky Was Just Bent Light
 desk: Strange
 dek: A phone clip off Ajman Beach made cargo ships look suspended above the sea — and tens of millions of people watched bent light do its trick.

@@ -1,4 +1,6 @@
 ---
+image: /images/stories/077/thomas-noguchi-coroner-to-the-stars-dies-99.jpg
+image_alt: "An old morgue office at night with case papers, a microscope and a vintage microphone on the desk, a searchlight sweeping the hills outside"
 title: He Autopsied Marilyn Monroe and RFK, Then Told the Press. Thomas Noguchi, "Coroner to the Stars," Is Dead at 99.
 desk: Culture
 dek: The Fukuoka-born pathologist ran the Los Angeles County coroner's office for 14 years, was fired once and demoted once, and stood by his findings to the end. He died Sunday at his Los Angeles home.

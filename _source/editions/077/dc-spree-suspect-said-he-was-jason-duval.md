@@ -1,4 +1,6 @@
 ---
+image: /images/stories/077/dc-spree-suspect-said-he-was-jason-duval.jpg
+image_alt: "A row of city townhouses at night, an empty SUV running in the street and residents silhouetted in a lit upstairs window"
 title: A Woman Found a Stranger in Her Bedroom at 3:30 A.M. He Said He Was the Hero of GTA VI.
 desk: Strange
 dek: D.C. police say a 21-year-old Virginia man crashed a Mercedes, carjacked a Lyft driver and broke into two homes on one Northwest block on Thanksgiving morning. At the first house, court papers say, he told the residents his name was Jason Duval and that he was there to save them.

@@ -1,4 +1,6 @@
 ---
+image: /images/stories/077/arc-raiders-ceasefire-pve.jpg
+image_alt: "A ruined overgrown wasteland split by a crumbling wall, scavengers looting calmly under a truce flag on one side and crouching in a firefight on the other, drones hovering"
 title: ARC Raiders Players Asked for a Breather. Embark Made It Permanent.
 desk: Games
 dek: PvE returns December 8 as Ceasefire — not a separate mode, but a rotating map condition players can pick when they want one calmer raid.

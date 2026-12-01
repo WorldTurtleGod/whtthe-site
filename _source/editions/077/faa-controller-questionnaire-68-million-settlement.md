@@ -1,4 +1,6 @@
 ---
+image: /images/stories/077/faa-controller-questionnaire-68-million-settlement.jpg
+image_alt: "An empty air traffic control tower at dusk, a perfect answer sheet and a rejected questionnaire on the desk beside money on an unbalanced scale"
 title: He Aced the Controller Exam. A Questionnaire Failed Him. The FAA Has Agreed to Pay $68.8 Million.
 desk: Power
 dek: A draft settlement would pay more than 1,000 would-be air traffic controllers who say the FAA threw out its skills-based hiring in 2014 for a "biographical" screen meant to change the racial mix. The deal isn't signed or approved yet, and the government that once defended the test has now agreed to pay for it.

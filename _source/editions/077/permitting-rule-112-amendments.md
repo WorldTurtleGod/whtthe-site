@@ -1,4 +1,6 @@
 ---
+image: /images/stories/077/permitting-rule-112-amendments.jpg
+image_alt: "A hallway view through a committee-room doorway: one lamp-lit folder and an hourglass inside, a tall pile of amendment folders shut out in the hall, a farm and transmission tower in the window"
 title: 112 Amendments Walked In. The Rule Let None of Them Out.
 desk: Power
 dek: The House Rules Committee reported the permitting bill 8-5 with one hour of debate and a single motion to concur — every filed amendment left outside the rule.

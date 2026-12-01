@@ -1,4 +1,6 @@
 ---
+image: /images/stories/077/anthropic-speed-limit-frontier.jpg
+image_alt: "A racetrack seen from above, one car parked in the pit lane beside a stopwatch while workers build a barrier across the whole track"
 title: Anthropic Slowed Itself Down. Now It Wants Washington to Slow Everyone.
 desk: Tech & AI
 dek: Amodei delayed his next model by at least six weeks and adopted a 14-day waiting period — then proposed federal law with a 60-to-90-day version for the whole frontier.

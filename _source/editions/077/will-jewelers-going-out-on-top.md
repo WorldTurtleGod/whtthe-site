@@ -1,4 +1,6 @@
 ---
+image: /images/stories/077/will-jewelers-going-out-on-top.jpg
+image_alt: "Five siblings in silhouette behind the counter of a small-town jewelry store at closing time, waving goodbye to customers at the snowy door"
 title: They Could Have Stayed. They Chose to Go Out on Top.
 desk: Culture
 dek: Five siblings are closing Will Jewelers after 67 years in the family — not because business slowed, but because they decided it was time.

@@ -1,4 +1,6 @@
 ---
+image: /images/stories/077/professor-layton-kaguya-first-game-set-in-japan.jpg
+image_alt: "A man in a top hat and a boy walking through a moonlit bamboo grove toward a glowing stalk, the scene fading into pencil sketch"
 title: Professor Layton Is Going to Japan. Level-5's Boss Says He Has Written the Concept.
 desk: Games
 dek: Level-5 surprised a Tokyo launch event on December 1 with "Professor Layton and the Moonlit Princess Kaguya," the first game in the series set in Japan and the second part of a planned new trilogy. There is no release date, no platform list and, by the boss's own account, not much game yet.

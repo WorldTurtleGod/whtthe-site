@@ -1,4 +1,6 @@
 ---
+image: /images/stories/077/shutdown-open-season-last-three-days-benefits.jpg
+image_alt: "A federal worker at a desk with a padlocked benefits form on a laptop while a gate's shadow falls across the calendar's last days, the Capitol under clouds outside"
 title: A Dec. 12 Shutdown Would Swallow the Last Three Days of Open Season. Here's What Happens to Your FSA, Dental and TSP.
 desk: Power
 dek: Congress came back Monday with no funding deal and talk of a stopgap running to February or March 31. If money lapses at midnight Dec. 11, federal benefits Open Season still ends Dec. 14 — but furloughed workers may be locked out of the systems and HR staff they'd use to finish.
