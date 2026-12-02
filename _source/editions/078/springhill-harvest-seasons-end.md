@@ -1,4 +1,6 @@
 ---
+image: /images/stories/078/springhill-harvest-seasons-end.jpg
+image_alt: "A family farm stand with bushel baskets of produce at season's end, a tractor parked behind"
 title: At Season's End, the Farm Still Counts Every Bag
 desk: Culture
 dek: Springhill Harvest sells what the Hatcher family grows in Graceville, Florida — and holds its pea price where neighbors can still pay it.

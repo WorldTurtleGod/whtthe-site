@@ -1,4 +1,6 @@
 ---
+image: /images/stories/078/shutdown-iran-curbs-first-short-paycheck.jpg
+image_alt: "A federal worker at a kitchen table at night with a calendar and envelope, the Capitol dome through the window"
 title: The Shutdown Talks Are About the Iran War Now. Here's the Date Your Paycheck Would Come Up Short.
 desk: Power
 dek: Three Senate Democrats unveiled language Tuesday barring stopgap money for force against Iran without a vote of Congress, and Republicans say they're looking at it. If it falls apart and money lapses Dec. 12, the first short federal checks land Dec. 31 to Jan. 7, depending on who runs your payroll.

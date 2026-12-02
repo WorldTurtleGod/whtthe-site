@@ -1,4 +1,6 @@
 ---
+image: /images/stories/078/aer-retracts-giorcelli-typewriter-fonts.jpg
+image_alt: "A magnifying glass over old documents beside a typewriter on an archive desk"
 title: The 1950s Documents Had Curly Quotes. A Top Economics Journal Just Retracted the Paper.
 desk: Science
 dek: The American Economic Review pulled a celebrated 2019 study of postwar Italian factories after a critic found no archive trail and a font specialist found modern digital type in "historical" images the author supplied. She contests the retraction.

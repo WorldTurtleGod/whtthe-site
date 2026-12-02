@@ -1,4 +1,6 @@
 ---
+image: /images/stories/078/dune-blood-and-ice-steam-day.jpg
+image_alt: "Survivors huddled by a glowing heater on a frozen desert, a harvested ice block on a sled"
 title: A Million Joined, Funcom Says. Fourteen Thousand Showed Up.
 desk: Games
 dek: Blood and Ice landed free on December 1 and gave Dune: Awakening its best Steam day in a month — still a small crowd next to its 189,126 peak.

@@ -1,4 +1,6 @@
 ---
+image: /images/stories/078/character-ai-chats-for-sale.jpg
+image_alt: "A spotlit glass jar of private chat notes on an auction block under a raised gavel"
 title: They Told the Chatbot Everything. Now the Chats Are for Sale.
 desk: Tech & AI
 dek: Bankrupt Character.AI is putting data from 21 million U.S. accounts up for auction — and 42 attorneys general say the buyer would not have to keep its privacy promises.

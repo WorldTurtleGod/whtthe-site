@@ -1,4 +1,6 @@
 ---
+image: /images/stories/078/george-station-cat-80000-sitwell-well.jpg
+image_alt: "A ginger station cat resting on a platform bench as hands drop money into a cat-bowl jar"
 title: A Station Cat Got Sick. Strangers Sent Nearly £80,000. A Columnist Joked About a Well.
 desk: Strange
 dek: George, the ginger "senior mouse catcher" at England's Stourbridge Junction, went home Nov. 30 after a week in specialist care. The Telegraph's William Sitwell mocked the donors, then apologized on Instagram.

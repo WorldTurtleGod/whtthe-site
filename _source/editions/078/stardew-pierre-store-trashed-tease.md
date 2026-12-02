@@ -1,4 +1,6 @@
 ---
+image: /images/stories/078/stardew-pierre-store-trashed-tease.jpg
+image_alt: "A wrecked village general store with a gray megastore looming through the window"
 title: Someone Trashed Pierre's Store. Stardew Valley's Creator Posted the Picture and Said Nothing.
 desk: Games
 dek: ConcernedApe's uncaptioned Nov. 30 screenshot of a wrecked General Store has fans betting that update 1.7, promised for 2027 as Stardew's biggest ever, will make the Joja route hurt.

@@ -1,4 +1,6 @@
 ---
+image: /images/stories/078/amazon-discovery-labs-lila-robot-labs.jpg
+image_alt: "Robot arms running experiments on a conveyor loop that feeds a locked vault"
 title: Amazon Will Spend Up to $100 Million Letting Robots Run the Experiments. Amazon Keeps What They Find.
 desk: Tech & AI
 dek: Amazon Discovery Labs, announced Tuesday at AWS re:Invent, pairs Amazon scientists with Lila Sciences' AI-directed robotic labs to hunt for new coolants, fuels, packaging and quantum-chip materials.

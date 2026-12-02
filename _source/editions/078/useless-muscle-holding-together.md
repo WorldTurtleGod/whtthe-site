@@ -1,4 +1,6 @@
 ---
+image: /images/stories/078/useless-muscle-holding-together.jpg
+image_alt: "Anatomy chart with a small triangular muscle drawn bold low on the abdomen beside an ultrasound probe"
 title: The "Useless" Muscle Was Holding Things Together
 desk: Science
 dek: Researchers show the pyramidalis, written off for decades as an evolutionary remnant, stiffens the abdominal wall by more than 50% when it fires.

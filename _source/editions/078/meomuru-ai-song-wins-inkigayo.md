@@ -1,4 +1,6 @@
 ---
+image: /images/stories/078/meomuru-ai-song-wins-inkigayo.jpg
+image_alt: "A trophy on an empty confetti-filled music show stage with no one coming up to take it"
 title: An AI-Voiced Ballad Beat TXT and ILLIT on Inkigayo. Nobody Came Up to Take the Trophy.
 desk: Culture
 dek: MEOMURU's "The Adult I Dreamed Of," sung by Suno software, won SBS's weekly music show on Nov. 29 on streaming numbers alone. On Monday the show said its rules don't let it exclude the song, and that it is weighing new standards.

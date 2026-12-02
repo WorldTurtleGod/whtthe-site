@@ -1,4 +1,6 @@
 ---
+image: /images/stories/078/flamingo-took-the-road-argos.jpg
+image_alt: "A flamingo walking across a rainy coastal road in a car's headlights during a storm"
 title: The Flamingo Took the Road. The Storm Had the Sky.
 desk: Strange
 dek: A flamingo was filmed walking the Mari-Vasiliko road near Zygi in the middle of storm Argos — grounded, unhurt, and in no apparent hurry.

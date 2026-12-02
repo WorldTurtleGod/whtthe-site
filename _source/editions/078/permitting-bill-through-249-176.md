@@ -1,4 +1,6 @@
 ---
+image: /images/stories/078/permitting-bill-through-249-176.jpg
+image_alt: "Golden-hour farmland with power towers marching toward a fenced farm, a tied bill and unused pen on a fence post"
 title: 249 to 176. The Permitting Bill Is Through.
 desk: Power
 dek: The House concurred in the Senate amendment Tuesday evening and sent BAAJA to the President — faster permits, shorter court windows, and a bigger federal hand on transmission.

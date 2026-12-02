@@ -1,4 +1,6 @@
 ---
+image: /images/stories/078/house-stock-ban-pulled-freedom-caucus-revolt.jpg
+image_alt: "A bill wheeled off a chamber floor while stock certificates sit locked in a glass case"
 title: The Stock Ban Let Congress Keep Its Stocks. Its Own Party Pulled It.
 desk: Power
 dek: House GOP leaders yanked the Stop Insider Trading Act on Tuesday after conservatives threatened to join Democrats and swap in a real ban, one that would also cover the White House. Speaker Johnson says a vote could still come this week.
