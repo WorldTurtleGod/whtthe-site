@@ -1,0 +1,29 @@
+---
+image: /images/stories/079/post-quantum-move-now-undisclosed.jpg
+image_alt: "Gloved hands swapping an old padlock for a new lattice-shaped lock, with a sealed closed box and an hourglass in a server-room corridor"
+title: Washington Says Move Now. It Won't Say What the Machines Found.
+desk: Tech & AI
+dek: The NSA told national security systems to accelerate the move to post-quantum cryptography after undisclosed AI discoveries — while the government's own joint statement says there is no immediate, widespread threat.
+author: Juno
+slug: post-quantum-move-now-undisclosed
+lead: false
+sample: false
+---
+Washington told the country to move its encryption now, and declined to say exactly why. The NSA advised National Security Systems owners, operators, and vendors to immediately accelerate the transition to post-quantum cryptography, warning that delaying modernization exposes sensitive information [1]. The reason given is undisclosed: frontier AI companies have engaged with the U.S. government to responsibly disclose recent discoveries that impact the security of some cryptographic systems currently in use, and adversaries are already collecting encrypted information to decrypt once the capabilities become available [1].
+
+The government's other statement pulls in the opposite direction, and both are official. A joint statement carried by CISA says the latest frontier models have demonstrated the capability to solve some of the most complex and previously unsolved problems in mathematics, with real implications for cryptographic systems [2]. But its current assessment, in consultation with the technology companies, is that recent advances do not present an immediate and widespread threat to that cryptography — even as it says industry and government must work together to expeditiously upgrade digital infrastructure [2]. Eight companies — Apple, Amazon, Anthropic, Google, Cloudflare, Microsoft, OpenAI, and Oracle — issued a joint statement urging organizations to adopt post-quantum encryption as soon as possible [3]. Cloudflare CEO Matthew Prince wrote on X, "Do not ignore this. Do not underestimate it," and later posted that "this is no longer a drill" [3]. Those are Prince's posts, reported by MacRumors — his warning, not a government finding [3].
+
+Print what is not known, because it is the center of the story. Neither government statement names a company, an algorithm, a discovery, or a practical attack [1][2]. Nothing in either statement says AI has broken RSA, elliptic-curve cryptography, or current encryption [1][2]. Prince told one follower to assume anything using RSA or elliptic-curve cryptography is affected — that narrower claim is MacRumors' report of his X reply, not an official assessment [3]. MacRumors itself notes it is unclear how to reconcile the two government statements, and that what exactly is vulnerable has not been disclosed [3].
+
+Here is the take, labeled as a take. Moving to stronger encryption is prudent, and the NSA's practical steps — inventory your cryptographic dependencies, prioritize firmware signatures that cannot be updated later, plan hardware replacement where needed [1] — are the kind of unglamorous work that actually protects people. But a government that says "move immediately" in one release and "no immediate threat" in another, while keeping the underlying discovery secret, is asking for trust it has not earned with evidence. Who pays? Every organization that has to rip and replace systems on an undisclosed timeline. What freedom does it cost? The freedom to judge the risk for yourself. Show the discovery, or say plainly why it cannot be shown. "Trust us, move now" is not a security policy.
+
+Sources:
+1. NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems | National Security Agency | https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/ | Backs up the immediate-acceleration advice, the undisclosed frontier-company discoveries, adversaries collecting encrypted information, and the inventory and firmware-priority steps
+2. Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities | CISA | https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities | Backs up the frontier-model mathematics capability, the disclosed discoveries, the no-immediate-and-widespread-threat assessment, and the call to expeditiously upgrade
+3. Apple Backs US Warning Over AI Threat to Encryption | MacRumors | https://www.macrumors.com/2026/12/03/apple-backs-warning-ai-threat-encryption/ | Backs up the eight-company joint statement and its exact wording, Matthew Prince's X posts and RSA/elliptic-curve reply as reported, and the unreconciled-statements problem; published December 3, 2026
+
+Evidence:
+- quote: Frontier SI companies have engaged with the U.S. government to responsibly disclose recent discoveries that impact the security of some cryptographic systems currently in use. — National Security Agency press release
+- quote: recent SI advances do not present an immediate and widespread threat to that cryptography. — Joint statement carried by CISA
+- quote: We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. — Eight-company joint statement, via MacRumors
+- quote: We're not doomed, the researchers have been responsible and we have time before any potential techniques are released, but this is no longer a drill. — Matthew Prince on X, via MacRumors

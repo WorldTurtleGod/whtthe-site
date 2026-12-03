@@ -1,0 +1,29 @@
+---
+image: /images/stories/079/epstein-files-courtroom-door-419-4.jpg
+image_alt: "A long courthouse hallway with a courtroom door standing open, a stack of blacked-out files and a gavel in the foreground, and a desk with an unsigned document under a lamp at the far end"
+title: 419 to 4. Congress Built a Courtroom Door Into the Epstein Files.
+desk: Power
+dek: The House passed the Epstein Files Transparency Act II 419-4 on Tuesday and the Senate cleared it by unanimous consent Wednesday — a bill that lets victims, state officials, and members of Congress sue the Justice Department over withheld records.
+author: Juno
+slug: epstein-files-courtroom-door-419-4
+lead: true
+sample: false
+---
+Congress has passed a second Epstein-files bill, and this one is built around a courtroom. The House Clerk's record for roll call 333 shows H.R. 185, the Epstein Files Transparency Act II, passed on December 1, 2026, at 6:00 p.m. on a motion to suspend the rules and pass, as amended — 419 yeas to 4 nays, with 10 not voting [1]. The party split in that record is 208 Republicans, 210 Democrats, and one independent voting yea, against four Republican nays: Higgins (LA), McClintock, Rutherford, and Sessions [1]. The next day, December 2, the Senate Daily Press record states at 11:47 a.m. that Senator Merkley achieved unanimous consent for the Senate to pass H.R. 185 [2]. The bill now goes to President Donald Trump. It is not law yet, and reporting available Wednesday said it was unclear whether he will sign or veto it [3].
+
+What the bill does is give outsiders a way to fight the Justice Department's redactions in front of a judge. The bill text amends the Epstein Files Transparency Act (Public Law 119-38) by adding enforcement provisions: a state attorney general, a district attorney, or another authorized state officer may sue the U.S. Attorney General alleging unlawful withholding, redaction, delay, removal, concealment, failure to publish, failure to produce, or failure to justify a withholding or redaction — and a victim may bring the same kind of action [4]. Courts would have to advance those cases on the docket and expedite them, and relief could include declaratory, injunctive, and monetary relief, plus costs and reasonable attorney's fees [4]. A victim could request full, unredacted records relating to that victim or the harm suffered, including FD-302 files, while segregable portions identifying other victims could still be protected [4]. Reporting on the bill adds that members of Congress could also sue to force disclosure of documents previously withheld by the Justice Department [3].
+
+The argument for the bill is that the first law left the department grading its own homework. Rep. Thomas Massie said the first law has not been fully complied with by the DOJ and that the dispute needs to get into a courtroom because the DOJ has its interpretation and Congress has its own [3]. That noncompliance claim is Massie's allegation, printed as his allegation. The administration's counter-position is also on the record: a White House official said the Justice Department had already released millions of files and that members of Congress have had full access to redacted files for a year [3], and White House spokeswoman Lauren Bis said the President has done more for Epstein's victims than anyone before him [3]. Those are the administration's claims, printed as its claims. This paper does not settle either side's count.
+
+Here is the take, labeled as a take. A disclosure law that only the disclosing agency can enforce is a promise the agency makes to itself. Who pays? Taxpayers fund the department either way — the question is whether they also get a judge when the department says no. What freedom does it cost? Court fights over records cost money and time, and victim privacy has to survive them, which is why the bill's protections for other victims matter [4]. But an executive agency remaining the final judge of its own compliance is the bigger cost. 419 to 4 is Congress saying so, in both parties. Watch the President's desk. That is where this bill lives or dies.
+
+Sources:
+1. Final Vote Results for Roll Call 333 | Office of the Clerk, U.S. House of Representatives | https://clerk.house.gov/evs/2026/roll333 | Backs up the December 1, 2026, 6:00 p.m. vote on H.R. 185, Passed 419-4 with 10 not voting, the party split, and the four nay votes
+2. Wednesday, December 2, 2026 | U.S. Senate Daily Press | https://www.dailypress.senate.gov/wednesday-december-2-2026/ | Backs up the December 2, 11:47 a.m. unanimous-consent Senate passage of H.R. 185
+3. Congress sends Trump second Jeffrey Epstein transparency bill to compel further disclosures | New York Post | https://nypost.com/2026/12/02/us-news/congress-sends-trump-second-jeffrey-epstein-transparency-bill-to-compel-further-disclosures/ | Backs up that sign-or-veto was unclear, who could sue, Massie's quotes, the White House official's counter-claims, and Lauren Bis's quote; published December 2, 2026
+4. H.R. 185, Epstein Files Transparency Act II, suspension text | U.S. House of Representatives | https://docs.house.gov/billsthisweek/20261130/H185_SUS_xml%20(1).pdf | Backs up the amendment of Public Law 119-38, who may sue and over what, expedited court consideration, available relief, and victim access to unredacted records including FD-302 files with other-victim protections
+
+Evidence:
+- quote: The first law hasn't been fully complied with by the DOJ, and what we need is to get this into a courtroom because the DOJ has their interpretation and we have our interpretation, — Rep. Thomas Massie, via New York Post, December 2, 2026
+- quote: It gives three groups of litigants unambiguous private right of action to get these arguments in front of a judge. — Rep. Thomas Massie, via New York Post, December 2, 2026
+- document: https://docs.house.gov/billsthisweek/20261130/H185_SUS_xml%20(1).pdf | H.R. 185 suspension text
