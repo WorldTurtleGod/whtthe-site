@@ -1,4 +1,6 @@
 ---
+image: /images/stories/080/house-3495-independent-contractors-237-180.jpg
+image_alt: "A blank for-sale sign beside a path to the Capitol, a tilted empty scale floating above the dome, and a briefcase and open sample case on a front porch"
 title: 237 to 180. The House Said Realtors Are Not Employees.
 desk: Power
 dek: The House passed H.R. 3495 on Thursday, excluding direct sellers and qualified real estate agents from the definition of an employee under federal labor law — and sent the fight to the Senate.

@@ -1,4 +1,6 @@
 ---
+image: /images/stories/080/clock-specialist-royal-oak-alone.jpg
+image_alt: "An older craftsman seen from behind at a workbench, repairing a clock movement under a hanging lamp, with dozens of numeral-less clocks covering the workshop walls"
 title: The Clock Specialist Works Alone
 desk: Culture
 dek: Bob Stewart, 71 when the Free Press profiled him in October, repairs mechanical clocks six days a week in a rented Royal Oak workshop — a trade that has shrunk from about 20,000 repairers to under 2,000.

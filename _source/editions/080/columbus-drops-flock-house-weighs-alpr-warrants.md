@@ -1,4 +1,6 @@
 ---
+image: /images/stories/080/columbus-drops-flock-house-weighs-alpr-warrants.jpg
+image_alt: "A car driving down a dusk street lined with bagged cameras on poles, while one uncovered camera still glows at the car"
 title: A Cop Ran One Car More Than 200 Times. Columbus Is Pulling the Plug on Flock.
 desk: Tech & AI
 dek: Columbus City Council said Wednesday it will let its Flock license-plate camera contract die on Christmas. The same day, the first House hearing on the cameras heard Republicans and Democrats agree Congress shouldn't wait on the courts. A bill on file would require a warrant for every search.

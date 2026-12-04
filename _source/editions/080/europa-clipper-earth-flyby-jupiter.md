@@ -1,4 +1,6 @@
 ---
+image: /images/stories/080/europa-clipper-earth-flyby-jupiter.jpg
+image_alt: "A spacecraft with solar wings curving past an Africa-centered Earth, a dashed trajectory looping around the planet toward a distant star"
 title: A $5.2 Billion Probe Skimmed Earth at 2,006 Miles. Next Stop Is Jupiter.
 desk: Science
 dek: NASA's Europa Clipper used Earth's gravity Thursday to slingshot toward Jupiter, with all nine instruments switched on for a test run. It is carrying about 1,500 transistors that turned out weaker than their maker claimed.

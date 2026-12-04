@@ -1,4 +1,6 @@
 ---
+image: /images/stories/080/huang-senate-smuggling-admission.jpg
+image_alt: "A lone witness facing a curved dais of eight silhouetted senators, with a computer crate bound in rope and a glowing chip on the table"
 title: The Senate Asked About Smuggling. Huang Said Yes.
 desk: Tech & AI
 dek: Nvidia CEO Jensen Huang conceded under bipartisan Senate questioning on December 3 that computers containing his company's chips are being smuggled into China — after denying he had lied about diversion.

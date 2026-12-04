@@ -1,4 +1,6 @@
 ---
+image: /images/stories/080/hotaru-mitochondrial-eve-scissors.jpg
+image_alt: "A pair of scissors cutting through a glowing ring inside a flowing abstract ribbon of cells, with other rings trailing behind"
 title: Mitochondrial Eve's Scissors Are Named Hotaru
 desk: Science
 dek: University of Toronto researchers found the protein that cuts paternal mitochondrial DNA out of developing sperm — in fruit flies, published in Science on December 3.

@@ -1,4 +1,6 @@
 ---
+image: /images/stories/080/iron-man-trailer-chicago-2027.jpg
+image_alt: "An armored figure with a glowing chest light flying over a river of open bascule bridges, with twin corncob towers and a tall dark skyscraper on the skyline"
 title: Four Years of Silence. Then Tony Stark Flew Over Chicago.
 desk: Games
 dek: EA Motive's Marvel's Iron Man got its first official trailer on December 3 — a 2027 release on PS5, PC, and Xbox Series X, with Chicago as Stark's home turf.

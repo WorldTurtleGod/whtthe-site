@@ -1,4 +1,6 @@
 ---
+image: /images/stories/080/youtube-oscars-415-million-google-veto.jpg
+image_alt: "A star-shaped trophy on a stage beside a play-button screen, with a rubber stamp hovering over a stack of papers"
 title: YouTube Is Paying $83 Million a Year for the Oscars. Google Also Gets a Veto.
 desk: Culture
 dek: Film Academy bond filings put a price on the Oscars' move to YouTube: $415 million for 2029 through 2033, far below what Disney pays now. The fine print gives Google veto rights over the show's format and lets the Academy sell its own sponsors.

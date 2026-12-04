@@ -1,4 +1,6 @@
 ---
+image: /images/stories/080/burlison-thirteen-requests-zero-proof.jpg
+image_alt: "A long row of filing cabinets in a dim office, one drawer open under a lamp, an egg under a glass dome, a calendar with a single marked day, and a large question-mark shadow on the wall"
 title: Thirteen Requests, Two Materials, Zero Proof
 desk: Strange
 dek: Rep. Eric Burlison says he issued 13 records-preservation requests on exotic materials — and today is the Pentagon's deadline to answer Congress on six withheld UFO reports. No response had been reported as of Friday morning.

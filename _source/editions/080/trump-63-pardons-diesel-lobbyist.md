@@ -1,4 +1,6 @@
 ---
+image: /images/stories/080/trump-63-pardons-diesel-lobbyist.jpg
+image_alt: "A faceless figure in a suit holding an orange folder beside a tall stack of papers and a fountain pen, with a diesel truck and a stripped engine part on the office floor"
 title: 63 Pardons in One Afternoon. A Lobbyist Worked the Diesel Cases.
 desk: Power
 dek: Trump granted clemency to 63 people Thursday, including nine prosecuted for stripping emissions gear off diesel trucks. CBS reported that a lobbyist worked those cases and a congressman wrote in for one of them. Another recipient's charges had already been thrown out in March.

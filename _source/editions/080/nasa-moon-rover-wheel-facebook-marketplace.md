@@ -1,4 +1,6 @@
 ---
+image: /images/stories/080/nasa-moon-rover-wheel-facebook-marketplace.jpg
+image_alt: "A mesh moon-rover wheel displayed on a yard-sale table in front of an open garage, a blank sign beside coffee mugs, and a hand holding a phone with a blank listing of the same wheel"
 title: The Moon Rover Wheel Was Worth $40,000. He Listed It on Facebook for $2,000.
 desk: Strange
 dek: A former NASA contractor pleaded guilty to stealing a wheel from the VIPER lunar rover and posting it on Facebook Marketplace. A NASA employee scrolling the listings turned him in. Prosecutors say some of the wheel is still missing.

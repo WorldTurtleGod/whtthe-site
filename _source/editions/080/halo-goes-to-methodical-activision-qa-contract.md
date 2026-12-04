@@ -1,4 +1,6 @@
 ---
+image: /images/stories/080/halo-goes-to-methodical-activision-qa-contract.jpg
+image_alt: "A torn scene: an empty darkened office on one side, a visored helmet on a crate on a hand truck in the middle, and testers at desks holding a sheet with a check mark on the other"
 title: Xbox Cut Halo Studios. Then It Bought a Studio That Has Never Shipped a Game to Make the Next Halo.
 desk: Games
 dek: Activision acquired Raleigh's Methodical Games on Thursday and handed it Master Chief. No price, no title, no date. The same day, Activision's QA testers ratified their first union contract after more than two years at the table.
