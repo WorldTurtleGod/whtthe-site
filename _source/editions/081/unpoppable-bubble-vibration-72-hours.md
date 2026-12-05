@@ -1,4 +1,6 @@
 ---
+image: /images/stories/081/unpoppable-bubble-vibration-72-hours.jpg
+image_alt: "A bubble under a glass dome on a vibrating platform with a needle poking into the dome wall, and a clock on the wall behind it"
 title: "Shake the Table and the Bubble Won't Pop. Engineers Kept One Alive for 72 Hours."
 desk: Science
 dek: "A buzzer like the one in a smoke detector turned a seconds-long bubble into one that survived three days and let a needle pass through it. The team found it by accident while studying raindrops."

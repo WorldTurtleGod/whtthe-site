@@ -1,4 +1,6 @@
 ---
+image: /images/stories/081/bandit-magpie-stole-too-much.jpg
+image_alt: "A magpie flying off with a wrapped sweet from a village shop doorway on a cobbled street, with a dog barking and a pet carrier waiting nearby"
 title: Bandit the Magpie Stole Too Much
 desk: Strange
 dek: A viral magpie in Bridgend, Wales, has been moved to a wildlife sanctuary after stealing from stores and chasing pets, Dexerto reported December 4.

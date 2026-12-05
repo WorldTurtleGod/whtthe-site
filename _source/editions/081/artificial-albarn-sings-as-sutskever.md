@@ -1,4 +1,6 @@
 ---
+image: /images/stories/081/artificial-albarn-sings-as-sutskever.jpg
+image_alt: "An empty theater with rows of seats facing a lit stage holding a microphone stand and a table, a film canister by the exit and a hand carrying another in through the door"
 title: "Amazon Dropped the OpenAI Movie. Now Damon Albarn Is Singing It as Ilya Sutskever."
 desk: Culture
 dek: "Albarn released two songs from his soundtrack for Luca Guadagnino's Artificial, written from the point of view of OpenAI's former chief scientist. The film Amazon walked away from opens on Christmas."

@@ -1,4 +1,6 @@
 ---
+image: /images/stories/081/openai-paper-buried-breakthrough-fine-print.jpg
+image_alt: "Two small researchers with a magnifying glass at the foot of a towering paper stack, where a footnote unrolls into a large glowing circuit diagram"
 title: "An OpenAI Paper Buried a Decades-Old Breakthrough in the Fine Print. Outside Researchers Found It."
 desk: Tech & AI
 dek: "An AI-written proof about matrix multiplication quietly contained the first superlinear lower bound for a real problem in circuit complexity. New Scientist reported nobody at OpenAI appears to have flagged it."

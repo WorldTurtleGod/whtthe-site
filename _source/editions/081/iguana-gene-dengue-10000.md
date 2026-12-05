@@ -1,4 +1,6 @@
 ---
+image: /images/stories/081/iguana-gene-dengue-10000.jpg
+image_alt: "An iguana beside a petri dish, a microscope and a dropper, with an inset of a scale-like lattice holding off virus particles"
 title: The Iguana Gene That Cut Dengue 10,000-Fold
 desk: Science
 dek: University of Utah researchers put iguana genes into human cells in a dish and found one, harbingerTRIM, that reduced dengue virus replication by a factor of 10,000.

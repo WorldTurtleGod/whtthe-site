@@ -1,4 +1,6 @@
 ---
+image: /images/stories/081/shutdown-weekend-lapse-saturday-december-12.jpg
+image_alt: "A dark federal building at dusk with a blank calendar grid on its wall, its weekend hatched out, as a lone worker badges in at a side door"
 title: "Congress Could Miss Friday by One Weekend. Here's Who Works That Saturday Without a Paycheck."
 desk: Power
 dek: "If the Senate can't pass its funding package by Wednesday, the House's own calendar could leave the government unfunded from Saturday, December 12 until Monday. A short lapse is still a lapse."

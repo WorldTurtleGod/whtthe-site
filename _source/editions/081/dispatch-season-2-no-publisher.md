@@ -1,4 +1,6 @@
 ---
+image: /images/stories/081/dispatch-season-2-no-publisher.jpg
+image_alt: "A desk of monitors covered in sticky notes and a headset, as a helmeted hero seen from behind steps through a lit doorway next to a box of papers"
 title: "Five Million Copies, No Publisher. Dispatch Is Coming Back the Same Way."
 desk: Games
 dek: "AdHoc Studio confirmed a second season of its superhero workplace comedy, with Aaron Paul back and Season 1 choices carrying over. It will publish the game itself again."

@@ -1,4 +1,6 @@
 ---
+image: /images/stories/081/wilds-switch2-old-hunter-stays.jpg
+image_alt: "Armored hunters setting out across a dark plain toward a horned beast while a veteran hunter sits alone by a campfire on the hill"
 title: Wilds Finally Reaches Switch 2. Your Old Hunter Does Not.
 desk: Games
 dek: Monster Hunter Wilds launched on Nintendo Switch 2 on December 4 with every title update and full cross-play — but no cross-progression for veterans.

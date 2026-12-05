@@ -1,4 +1,6 @@
 ---
+image: /images/stories/081/stock-ban-white-house-supreme-court-who-has-to-sell.jpg
+image_alt: "Columned arches framing government buildings, with a velvet rope, blank ticker tape stopping at the rope and a padlock on the floor"
 title: "The House Stock Ban Now Reaches the White House and the Supreme Court. The Fight Is Over Who Has to Sell."
 desk: Power
 dek: "Two Republican bills headed for votes next week would stop the president, vice president and justices from buying new stocks. Critics say neither one clearly forces anyone to sell what they already own."

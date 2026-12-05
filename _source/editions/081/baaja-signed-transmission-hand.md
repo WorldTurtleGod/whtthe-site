@@ -1,4 +1,6 @@
 ---
+image: /images/stories/081/baaja-signed-transmission-hand.jpg
+image_alt: "A giant hand reaching from the clouds to set a power-line tower across farmland and a creek as small figures watch from a fence, with a pen resting on a blank document"
 title: Signed. The Permitting Bill Is Law, and Washington Still Gets a Bigger Transmission Hand
 desk: Power
 dek: The President signed H.R. 2347 on December 3, streamlining federal permitting reviews while expanding federal authority over interstate electricity transmission.

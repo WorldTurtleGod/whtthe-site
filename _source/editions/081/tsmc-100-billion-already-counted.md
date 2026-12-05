@@ -1,4 +1,6 @@
 ---
+image: /images/stories/081/tsmc-100-billion-already-counted.jpg
+image_alt: "Chip-fab buildings and cranes at sunset behind a folding table with two open ledgers, a short coin stack and a taller one topped by a faded see-through bundle, and a shovel in the dirt"
 title: The $100 Billion That Was Already Counted
 desk: Tech & AI
 dek: TSMC told Reuters its official Arizona investment remains $265 billion after Friday's groundbreaking produced a $365 billion total from the White House side of the stage.

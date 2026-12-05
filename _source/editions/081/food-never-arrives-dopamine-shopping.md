@@ -1,4 +1,6 @@
 ---
+image: /images/stories/081/food-never-arrives-dopamine-shopping.jpg
+image_alt: "A figure sitting in silhouette on the floor looking at a phone next to an empty doormat, with dotted-outline ghosts of food and shopping bags on the wall"
 title: "She Ordered $2,000 of Chicken, Pizza and Designer Clothes. None of It Came, and That Was the Point."
 desk: Strange
 dek: "In South Korea, broke young shoppers are getting their fix on fake delivery apps and fake stores where nothing costs anything and nothing ever arrives. The app that started it tells you how many calories you saved."

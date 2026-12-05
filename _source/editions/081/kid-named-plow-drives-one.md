@@ -1,4 +1,6 @@
 ---
+image: /images/stories/081/kid-named-plow-drives-one.jpg
+image_alt: "A snowplow with its headlights on clearing a winding country road at night in falling snow, past a small farmhouse and a fence banner"
 title: The Kid Who Named a Plow Now Drives One
 desk: Culture
 dek: Ethan Doyle was a Chelsea student when Vermont's Name a Plow program began in 2021; this winter he drives the school's Red Devil truck on Route 110 for his first solo season.
