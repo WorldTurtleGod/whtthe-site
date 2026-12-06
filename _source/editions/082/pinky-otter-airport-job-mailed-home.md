@@ -1,4 +1,6 @@
 ---
+image: /images/stories/082/pinky-otter-airport-job-mailed-home.jpg
+image_alt: "A small otter rides a forklift at an airport hangar near a propeller plane while a worker packs a box"
 title: Pinky the Otter Got a Job, Then Got Mailed Home
 desk: Strange
 dek: Five-year-old Sophie lost her stuffed otter at Bismarck Airport; mechanic Kolton Reis gave Pinky staged airport jobs, rated her nine and a half out of 10, and put her in the mail home.

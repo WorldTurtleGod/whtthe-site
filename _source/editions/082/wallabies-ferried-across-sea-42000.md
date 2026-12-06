@@ -1,4 +1,6 @@
 ---
+image: /images/stories/082/wallabies-ferried-across-sea-42000.jpg
+image_alt: "Three paddlers in a small boat carry wallabies across the sea at sunset toward a distant island"
 title: 42,000 Years Ago, Someone Ferried Wallabies Across the Sea
 desk: Science
 dek: Evidence from a Science paper published December 3 suggests people transported two wallaby species to a Tanimbar island across more than 100 kilometres of open water — an inference, printed as an inference.

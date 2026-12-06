@@ -1,4 +1,6 @@
 ---
+image: /images/stories/082/john-wayne-airport-feds-push-back.jpg
+image_alt: "A giant hand places a cowboy hat back atop an airport sign as workers on ladders take it down, with palms and mountains behind"
 title: "Orange County Took John Wayne's Name Off Its Airport. Washington Put It Back on the Map."
 desk: Culture
 dek: "Three days after a 3-2 county vote, the FAA said it will keep 'John Wayne Airport' on federal charts and name three sky waypoints for the Duke. Trump answered with a John Wayne National Forest."

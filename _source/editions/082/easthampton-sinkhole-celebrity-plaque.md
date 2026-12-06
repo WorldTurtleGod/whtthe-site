@@ -1,4 +1,6 @@
 ---
+image: /images/stories/082/easthampton-sinkhole-celebrity-plaque.jpg
+image_alt: "Townspeople gather around a roped-off paved-over sinkhole on a mill-town street, one raising a glass"
 title: "The Sinkhole Got T-Shirts and a Halloween Costume. Now the Mayor Wants a Plaque."
 desk: Strange
 dek: "A century-old pipe collapsed under Ferry Street in Easthampton, Mass., in October and opened a hole nearly 30 feet deep. The town made it a celebrity. Now it's paved over, and the mayor is pitching a sinkhole beer."

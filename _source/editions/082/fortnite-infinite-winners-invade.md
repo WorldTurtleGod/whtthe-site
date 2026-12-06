@@ -1,4 +1,6 @@
 ---
+image: /images/stories/082/fortnite-infinite-winners-invade.jpg
+image_alt: "An armored hero crashes down into a battle royale map as a shockwave ripples out across the players below"
 title: "Win in Fortnite Now and You Don't Go Home. You Crash Someone Else's Match."
 desk: Games
 dek: "Epic ended Chapter 7 with a Drake concert that drew more than 19 million players at once, then launched Fortnite Infinite, where a Victory Royale drops you into a live match with your loadout intact."

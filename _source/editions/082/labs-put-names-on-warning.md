@@ -1,4 +1,6 @@
 ---
+image: /images/stories/082/labs-put-names-on-warning.jpg
+image_alt: "A giant cracked padlock built from math shapes guards a web of cables while two figures seen from behind pin a sealed envelope to a board"
 title: The Labs Put Their Names on the Warning
 desk: Tech & AI
 dek: Anthropic and OpenAI said December 5 that their researchers separately found weaknesses in internet cryptography while testing unreleased models — and that the findings are not an immediate threat to the public.

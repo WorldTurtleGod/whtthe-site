@@ -1,4 +1,6 @@
 ---
+image: /images/stories/082/openai-smooth-poincare-exotic-spheres.jpg
+image_alt: "Glowing spheres and twisted shapes float in a dark space above a sheet of equations as a robot arm reaches in and figures watch"
 title: "OpenAI Says Its AI Broke the Last Poincaré Conjecture. Mathematicians Have Only Started Checking."
 desk: Science
 dek: "OpenAI posted six papers December 4 claiming an unnamed AI model built 'exotic' four-dimensional spheres, disproving the smooth 4D Poincaré conjecture. A computer-checked proof backs one route. Nobody outside has finished reading the rest."

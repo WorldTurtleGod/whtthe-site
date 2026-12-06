@@ -1,4 +1,6 @@
 ---
+image: /images/stories/082/artex-ai-hack-cia-fbi-china.jpg
+image_alt: "A mechanical spider in a server room sends streams of folders flying out of racks over scattered documents"
 title: "An AI Hacking Kit Got Into CIA and FBI Systems, the Times Reports. China Says It Wasn't Them."
 desk: Tech & AI
 dek: "U.S. officials told The New York Times that China-linked hackers likely used Artex, an open-source AI attack framework, against the CIA, FBI and Agriculture Department. No agency has said so on the record."

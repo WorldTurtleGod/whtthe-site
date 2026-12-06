@@ -1,4 +1,6 @@
 ---
+image: /images/stories/082/hasan-firing-squad-no-habeas-review.jpg
+image_alt: "A chained, padlocked door with a sealed scroll beside a bare courtyard holding an empty chair and a rack of rifles"
 title: "The Army Shot Nidal Hasan on Saturday. No Federal Court Ever Heard His Habeas Petition."
 desk: Power
 dek: "The Fort Hood gunman became the first person executed by the U.S. military since 1961, after the Supreme Court twice refused to wait. The Pentagon picked the only two reporters allowed to watch."

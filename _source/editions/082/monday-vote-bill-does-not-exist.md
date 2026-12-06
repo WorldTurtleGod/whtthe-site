@@ -1,4 +1,6 @@
 ---
+image: /images/stories/082/monday-vote-bill-does-not-exist.jpg
+image_alt: "Faceless senators line up in a dim chamber toward a podium holding a thick open binder with blank pages, a wall clock nearly run out and crates of shells stacked on a pallet"
 title: Monday's Vote Is on a Bill That Does Not Exist Yet
 desk: Power
 dek: The Senate returns Monday to vote on proceeding to a funding vehicle with no released text, five days before current funding ends — while the Pentagon names a $45 billion munitions price.

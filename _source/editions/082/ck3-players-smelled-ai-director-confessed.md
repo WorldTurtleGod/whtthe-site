@@ -1,4 +1,6 @@
 ---
+image: /images/stories/082/ck3-players-smelled-ai-director-confessed.jpg
+image_alt: "In a medieval court a herald holds up a scroll partly marked by a robot quill as courtiers point and a king on the dais raises his hand"
 title: Players Smelled AI. The Director Confessed.
 desk: Games
 dek: Crusader Kings 3 players flagged strange Silk and Silver events, and on December 4 game director Alexander Oltner admitted he used AI for ideation and phrasing on a handful of them.

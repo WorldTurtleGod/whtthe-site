@@ -1,4 +1,6 @@
 ---
+image: /images/stories/082/marilyn-hampton-school-named-after-her.jpg
+image_alt: "An older custodian unrolls a long carpet across a meeting room beside a box of school supplies, with a new school rising under scaffolding outside"
 title: Janitors Don't Get Schools Named After Them. She Did.
 desk: Culture
 dek: Marilyn Hampton cleaned Aubrey schools for 39 years before the board unanimously voted October 21 to put her name on the district's fifth elementary campus, scheduled to open in August 2027.
