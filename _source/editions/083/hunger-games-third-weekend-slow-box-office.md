@@ -1,4 +1,6 @@
 ---
+image: /images/stories/083/hunger-games-third-weekend-slow-box-office.jpg
+image_alt: "A mostly empty movie theater with four silhouetted viewers in the seats and a dim, blank marquee"
 title: Hunger Games Wins Again. The Whole Weekend Still Lost Half Its Audience.
 desk: Culture
 dek: "Sunrise on the Reaping" took a third straight No. 1 with $21.75 million, but total ticket sales fell 48% from last week and 51% from last year. The only new wide openers, Violent Night 2 and Behemoth!, landed softly.

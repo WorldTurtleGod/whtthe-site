@@ -1,4 +1,6 @@
 ---
+image: /images/stories/083/bryan-porter-driver-of-year.jpg
+image_alt: "A driver in a safety vest, seen from behind, walks around a roll-off garbage truck in a yard at dawn under a string of blank pennants"
 title: The Driver of the Year Still Runs the Route
 desk: Culture
 dek: Bryan Porter, 52, has driven garbage trucks for Evergreen Disposal for nearly 25 years. In November, Waste Connections named him its 2026 Driver of the Year, chosen from more than 15,000 drivers across North America.

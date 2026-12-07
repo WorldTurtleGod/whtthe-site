@@ -1,4 +1,6 @@
 ---
+image: /images/stories/083/four-billion-wind-buyouts-donor-huffman.jpg
+image_alt: "A large payment slip with blank bars and an empty amount box beside stacked coins, with offshore wind turbines and a crane ship behind"
 title: Washington Paid $4 Billion to Kill Wind Farms. A Trump Donor's Fund Got $900 Million of It.
 desk: Power
 dek: Rep. Jared Huffman, likely the next chair of House Natural Resources, told a Politico podcast he has a "really long list" of probes, including Interior's use of the Treasury's Judgment Fund to pay developers to quit offshore leases. The record on that money is already public.

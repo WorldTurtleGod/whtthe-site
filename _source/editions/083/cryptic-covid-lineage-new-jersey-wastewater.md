@@ -1,4 +1,6 @@
 ---
+image: /images/stories/083/cryptic-covid-lineage-new-jersey-wastewater.jpg
+image_alt: "Water flows from a concrete sewer outfall beside a sample flask, with a single sharp contour peak marked by a pin rising above"
 title: A COVID Lineage Nobody Caught in a Patient Turned Up in New Jersey Sewage. In the Lab, It Grips Human Cells Harder Than Omicron.
 desk: Science
 dek: Researchers at Scripps, Illinois and Missouri published today in Nature Communications that a "cryptic" SARS-CoV-2 lineage from New Jersey wastewater binds the human ACE2 receptor more tightly than any variant they tested and largely dodges antibodies. The paper also calls it an evolutionary dead end so far.

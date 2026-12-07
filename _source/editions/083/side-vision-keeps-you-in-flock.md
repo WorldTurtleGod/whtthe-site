@@ -1,4 +1,6 @@
 ---
+image: /images/stories/083/side-vision-keeps-you-in-flock.jpg
+image_alt: "A person in a VR headset hangs in a flight rig with arms spread, surrounded by a flock of birds, the center of view blocked by a dark disc"
 title: Your Side Vision Is What Keeps You in the Flock
 desk: Science
 dek: EPFL researchers put people in a VR bird-flight simulator and found peripheral vision, not the sharp center of your gaze, is what lets humans move in sync with a group.

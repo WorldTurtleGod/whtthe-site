@@ -1,4 +1,6 @@
 ---
+image: /images/stories/083/nsa-wants-first-look-math.jpg
+image_alt: "A wall of swirling abstract math curves with a heavy steel shutter pulled halfway down over it"
 title: The NSA Wants First Look at the Math
 desk: Tech & AI
 dek: Reuters reported December 6 that the NSA is weighing clearances, limits on commercial AI users, and a first-look rule for AI cryptography research — and Google, OpenAI, and Anthropic have already paused that work at the agency's request.

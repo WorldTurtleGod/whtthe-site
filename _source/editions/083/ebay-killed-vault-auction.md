@@ -1,4 +1,6 @@
 ---
+image: /images/stories/083/ebay-killed-vault-auction.jpg
+image_alt: "A long warehouse aisle of shelves packed with game consoles, controllers and figures, a crate with a blank lot tag in front and the lights going dark at the far end"
 title: eBay Killed the $100 Million Vault Auction. Game Informer Wants Its History Back.
 desk: Games
 dek: GameStop listed 35 years of Game Informer history on eBay for a dollar. Bidding hit $100 million in a day, eBay pulled the listing Friday, and the magazine now wants to buy its own archive back.

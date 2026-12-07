@@ -1,4 +1,6 @@
 ---
+image: /images/stories/083/olive-ridley-first-la-nest.jpg
+image_alt: "Turtle tracks run up a Southern California beach from the surf to a cordoned-off patch of sand at early morning"
 title: A Sea Turtle Made History on an L.A. Beach — Then Left Before Anyone Could Thank Her
 desk: Strange
 dek: An olive ridley sea turtle nested at Torrance Beach on Friday, the first documented nesting of the species in Los Angeles County — then she buried her eggs and swam home before 9 a.m.

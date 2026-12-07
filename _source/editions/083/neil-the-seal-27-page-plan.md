@@ -1,4 +1,6 @@
 ---
+image: /images/stories/083/neil-the-seal-27-page-plan.jpg
+image_alt: "A seal sleeps across a coastal road beside a crushed bollard inside a taped-off arc, with a thick blank plan book on the asphalt"
 title: One Seal Wrecked Enough Fences That Tasmania Wrote a 27-Page Plan. It Also Wants to Trademark Him.
 desk: Strange
 dek: Neil, a six-year-old elephant seal of about 2,200 pounds, flattens bollards and rams cars on his visits to Tasmania. The state's answer is a rulebook, a 30-meter no-go zone, a giant chew toy and a trademark.

@@ -1,4 +1,6 @@
 ---
+image: /images/stories/083/farm-bill-text-funding-bill-none.jpg
+image_alt: "On a committee table, a thick clipped stack of printed pages sits beside an open folder of completely blank pages under hard overhead light"
 title: The Farm Bill Got Text. The Funding Bill Still Has None.
 desk: Power
 dek: Agriculture leaders released a bipartisan five-year farm bill Sunday, and House conservatives already called it unacceptable — while the stopgap to keep the government open past Friday still has no text, and the Senate votes tonight on proceeding to a blank vehicle.
