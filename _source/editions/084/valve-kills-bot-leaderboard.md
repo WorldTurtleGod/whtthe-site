@@ -1,4 +1,6 @@
 ---
+image: /images/stories/084/valve-kills-bot-leaderboard.jpg
+image_alt: "A ranking board with its top rows crowded by identical little robots, its lower rows going dark as a shutter and switch cut it off."
 title: Valve Killed the Leaderboard Because Bots Were Faking Popularity
 desk: Games
 dek: Dota 2's custom-game chart rewarded bot networks until Valve admitted it no longer showed what real players play.

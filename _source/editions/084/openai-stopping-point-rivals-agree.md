@@ -1,4 +1,6 @@
 ---
+image: /images/stories/084/openai-stopping-point-rivals-agree.jpg
+image_alt: "Three identical stacked-server towers on a dark plain, a line solid across two and trailing off dotted on the third."
 title: "OpenAI's Top Scientist Wants a 'Stopping Point.' The Rival Labs Would Have to Agree on It Together."
 desk: Tech & AI
 dek: Jakub Pachocki told MIT Technology Review that AI companies must agree on a capability line none of them crosses, measured by an in-house score called perplexity. Anthropic is interested but skeptical, and its CEO says a U.S. pause only makes sense if China joins.

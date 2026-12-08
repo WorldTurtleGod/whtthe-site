@@ -1,4 +1,6 @@
 ---
+image: /images/stories/084/roman-first-images.jpg
+image_alt: "A wide-aperture space telescope beside a huge rectangle of dense stars and nebula, dwarfing a tiny square frame."
 title: Roman Opens Its Eyes: 300 Million Stars in One Frame
 desk: Science
 dek: NASA unveiled the Roman telescope's first seven images Monday. These are commissioning pictures — full science operations have not begun.

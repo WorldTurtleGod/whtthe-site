@@ -1,4 +1,6 @@
 ---
+image: /images/stories/084/kennedy-honors-arena-friends-of-mine.jpg
+image_alt: "A formal award stage and folding chairs on a hockey arena floor under floodlights, a plain medallion on a ribbon in front."
 title: "The Kennedy Center Is Locked. Trump Handed Out Its Honors Anyway, to 'Friends of Mine.'"
 desk: Culture
 dek: The 49th Kennedy Center Honors moved to a basketball and hockey arena Monday because the center itself is shut for a two-year renovation. Several of this year's five honorees are friends or political allies of the president who chairs its board.

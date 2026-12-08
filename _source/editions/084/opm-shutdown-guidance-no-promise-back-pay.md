@@ -1,4 +1,6 @@
 ---
+image: /images/stories/084/opm-shutdown-guidance-no-promise-back-pay.jpg
+image_alt: "A dim empty office desk with a lanyard badge and forms, and a printed page with a clean blank slot cut out of its text."
 title: "If the Government Shuts Down Friday, the New Rulebook No Longer Promises You Back Pay."
 desk: Power
 dek: With funding set to lapse after December 11 and no bill text released, OPM's current shutdown guidance drops the flat promise that furloughed federal workers will be paid, says Congress will decide, and quietly adds that agencies can keep pursuing adverse actions during a lapse.

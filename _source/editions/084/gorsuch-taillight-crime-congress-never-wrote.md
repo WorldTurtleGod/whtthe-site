@@ -1,4 +1,6 @@
 ---
+image: /images/stories/084/gorsuch-taillight-crime-congress-never-wrote.jpg
+image_alt: "A dirt bike stopped on night desert scrub, headlight beaming ahead, its taillight a dark void; a truck waits far off."
 title: "No Taillight Is a Federal Crime Congress Never Wrote. Only Gorsuch Wanted to Hear the Case."
 desk: Power
 dek: The Supreme Court on Monday turned away a Nevada dirt biker's challenge to an Interior Department rule that turns a missing taillight on federal land into a crime punishable by up to a year in prison. Nineteen states asked the justices to take it. One justice dissented.

@@ -1,4 +1,6 @@
 ---
+image: /images/stories/084/bison-swamp-rescue-poland.jpg
+image_alt: "Firefighters haul a winch rope tied to a bison's horns as it stands knee-deep in a foggy bog, other bison nearby."
 title: Nine Bison Walked Into a Swamp. Winches Got Them Out.
 desk: Strange
 dek: A herd trapped in a Polish forest bog Monday morning was dragged out one by one, ropes on horns, over about three hours. All nine lived.

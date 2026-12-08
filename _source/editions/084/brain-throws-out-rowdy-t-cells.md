@@ -1,4 +1,6 @@
 ---
+image: /images/stories/084/brain-throws-out-rowdy-t-cells.jpg
+image_alt: "A vessel wall with open gaps: smooth round cells settle among neurons while spiky cells break apart just past it."
 title: "The Brain Wasn't Locking Immune Cells Out. It Was Throwing the Rowdy Ones Out."
 desk: Science
 dek: A mouse study in Cell finds T cells cross the intact blood-brain barrier routinely, but only calm ones survive. Engineered "calm" CAR-T cells settled in for months and, in Alzheimer's model mice, helped clear plaques. It has not been tried in people.

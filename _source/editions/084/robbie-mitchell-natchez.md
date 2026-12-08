@@ -1,4 +1,6 @@
 ---
+image: /images/stories/084/robbie-mitchell-natchez.jpg
+image_alt: "A sternwheel steamboat docked at golden hour, a captain in silhouette at the upper rail and a mop leaning by a lower door."
 title: Fifty Years on One River, One Boat
 desk: Culture
 dek: Captain Robbie Mitchell started as a janitor at 17 aboard the steamboat Natchez. In November he marked more than 50 years on the Mississippi.

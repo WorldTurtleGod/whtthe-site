@@ -1,4 +1,6 @@
 ---
+image: /images/stories/084/ea-iron-man-may-have-sweeney-all-in.jpg
+image_alt: "A floating blank storefront panel whose bottom disclosure bar dissolves into pixels on one side and stays solid on the other."
 title: "EA Says Iron Man 'May Have' Used AI. Epic's Boss Says Epic Is 'All In.'"
 desk: Games
 dek: An AI disclosure on the Steam page for EA's Iron Man vanished and came back unchanged in the same day, and still won't say what was made by machine. Hours earlier, Tim Sweeney answered Fortnite players' complaints about suspected AI art with "No we're not."

@@ -1,4 +1,6 @@
 ---
+image: /images/stories/084/california-ai-auditors-pause.jpg
+image_alt: "A faceless inspector with a clipboard stands in a server-rack aisle beside a big wall lever, the state's pause switch."
 title: California Wants Auditors Inside the AI Labs — and a Hand on the Pause Button
 desk: Tech & AI
 dek: New bills introduced Monday would let the state pace, pause, and inspect advanced AI development. They are proposals, not law.

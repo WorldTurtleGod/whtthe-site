@@ -1,4 +1,6 @@
 ---
+image: /images/stories/084/cornwall-council-925-undecillion-bill.jpg
+image_alt: "A council notice on a kitchen table with a huge bold minus sign leading a figure that runs off the page like a ribbon."
 title: "A Council Billed a Chef £925 Undecillion. The Minus Sign Means It Owes Him."
 desk: Strange
 dek: Cornwall Council sent chef Nik Boyle an enforcement notice for a 39-digit sum over a pop-up restaurant he left in 2019. He noticed a minus sign in front of it and asked to be paid back in two-pence coins.

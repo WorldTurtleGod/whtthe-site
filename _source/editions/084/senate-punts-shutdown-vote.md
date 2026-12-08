@@ -1,4 +1,6 @@
 ---
+image: /images/stories/084/senate-punts-shutdown-vote.jpg
+image_alt: "Empty Senate chamber at dusk: vacant desks, a wall clock near a late hour, a blank tally board, a slim folder."
 title: Senate Punts Its Own Shutdown Test Vote
 desk: Power
 dek: The vote was scheduled, the bill text still was not there, and the Senate chose later over now — with funding running out Friday.
