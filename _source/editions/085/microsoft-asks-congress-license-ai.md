@@ -1,4 +1,6 @@
 ---
+image: /images/stories/085/microsoft-asks-congress-license-ai.jpg
+image_alt: "A suited faceless figure holds open a turnstile gate in front of server racks while an inspector examines a pill bottle."
 title: Microsoft Asks Congress to License AI Like Drugs
 desk: Tech & AI
 dek: Brad Smith wants mandatory federal safety testing for advanced models and bank-style vetting of cloud AI customers. It is a proposal, not a law.

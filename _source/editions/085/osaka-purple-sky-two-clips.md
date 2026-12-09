@@ -1,4 +1,6 @@
 ---
+image: /images/stories/085/osaka-purple-sky-two-clips.jpg
+image_alt: "A hand holds a phone showing two separate city-skyline clips, one with lightning and sound ripples, one tinted and muted."
 title: Osaka's Purple Sky Was Two Clips, 19 Minutes Apart
 desk: Strange
 dek: A boom rattled Osaka and a purple-sky video went viral on X. They were not the same moment.

@@ -1,4 +1,6 @@
 ---
+image: /images/stories/085/sony-playstation-disc-death-date.jpg
+image_alt: "Plain discs ride a conveyor toward a closed shutter as a hand holds one back; a download arrow and blank calendar behind."
 title: Sony Gives the PlayStation Disc Its Death Date
 desk: Games
 dek: Publishers reportedly have until Dec. 1, 2027 to order new PlayStation discs. After that, new games are digital only.

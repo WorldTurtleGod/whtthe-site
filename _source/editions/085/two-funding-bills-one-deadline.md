@@ -1,4 +1,6 @@
 ---
+image: /images/stories/085/two-funding-bills-one-deadline.jpg
+image_alt: "Two closed bills on separate tables, tied by one taut rope, with a giant hourglass between them nearly out of sand."
 title: Two Funding Bills, One Deadline, No Law Yet
 desk: Power
 dek: The House votes today on its stopgap while the Senate pursues a rival package — and funding still runs out after Friday.

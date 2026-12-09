@@ -1,4 +1,6 @@
 ---
+image: /images/stories/085/brazil-tropical-marine-forest.jpg
+image_alt: "Tall seaweed fronds and round rhodolith rocks stretch across the seabed as a boat above fans a sonar beam down."
 title: A Forest 19 Times New York City, Hiding Underwater
 desk: Science
 dek: Brazilian researchers mapped at least 14,500 square kilometres of tropical marine forest off Brazil — a floor, not a final extent.

@@ -1,4 +1,6 @@
 ---
+image: /images/stories/085/hunter-smith-murrells-inlet-oysterman.jpg
+image_alt: "An oysterman in a wide-brim hat hammers a stake among rows of stakes on a tidal mud flat, with a basket and boat nearby."
 title: Four Thousand Stakes in the Pluff Mud
 desk: Culture
 dek: Hunter Smith, 37, works a Murrells Inlet oyster lease almost every day of the season — December and January are his busiest months.

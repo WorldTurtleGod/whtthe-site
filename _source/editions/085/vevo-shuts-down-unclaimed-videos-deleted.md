@@ -1,4 +1,6 @@
 ---
+image: /images/stories/085/vevo-shuts-down-unclaimed-videos-deleted.jpg
+image_alt: "Silhouettes carry old music-video screens to a new building while the screens left on the wall dissolve into pixels."
 title: "Vevo Is Done After 17 Years. Your Videos Stay. The Unclaimed Ones Get Deleted."
 desk: Culture
 dek: The label-owned music video company that put the VEVO logo on two decades of pop history is winding down by March 30. Sony and Universal take over the business, artists' videos move to their own YouTube channels, and YouTube says any Vevo videos or channels nobody resolves by March 12 will be permanently deleted.

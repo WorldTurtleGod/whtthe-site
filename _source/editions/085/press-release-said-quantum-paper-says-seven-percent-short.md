@@ -1,4 +1,6 @@
 ---
+image: /images/stories/085/press-release-said-quantum-paper-says-seven-percent-short.jpg
+image_alt: "A laser hits a tiny mirror inside a frosted glass dome; the ripple of its motion stops just short of a dashed line."
 title: "The Headline Said 'Quantum State.' The Paper Says 7 Percent Short."
 desk: Science
 dek: MIT-led physicists pushed the motion of a 70-micron mirror closer to a quantum-squeezed state than anyone has using this method, a thousandfold improvement. It's real progress toward testing whether gravity is quantum. But the paper itself says they didn't get all the way there, which some headlines left out.

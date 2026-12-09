@@ -1,4 +1,6 @@
 ---
+image: /images/stories/085/spy-bill-rides-defense-bill-warrant-stays-home.jpg
+image_alt: "A trench-coated figure in a dish hat clings to an armored truck hauling a crate; a page with an empty stamp lies behind."
 title: "The Spy Law Is Riding the Defense Bill. The Warrant Stayed Home."
 desk: Power
 dek: Senate negotiators tucked a three-year renewal of FISA Section 702 into their version of the must-pass NDAA, and Speaker Johnson says the House will do the same. The text leaves out the two reforms privacy hawks in both parties asked for, a warrant to search Americans' data and a ban on buying it from data brokers.

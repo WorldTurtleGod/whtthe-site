@@ -1,4 +1,6 @@
 ---
+image: /images/stories/085/tiger-rusty-lock-commandos-elephants.jpg
+image_alt: "Two ridden elephants push through scrub under a drone; a rusty open padlock hangs up front and a tiger watches from leaves."
 title: "A Man-Eating Tiger Broke a Rusty Lock. Now Commandos and Two Elephants Are Looking for Him."
 desk: Strange
 dek: The 12-year-old Bengal tiger known as T37, blamed for killing two men in August, has been loose in the forest around a Chennai zoo since Saturday. Searchers have tried thermal drones, tigress calls and tigress urine. One of the search elephants put a forest officer in the hospital.

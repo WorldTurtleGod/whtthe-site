@@ -1,4 +1,6 @@
 ---
+image: /images/stories/085/arkheron-80-million-35-days.jpg
+image_alt: "Small climbers on a tower's spiral stair as its upper windows go dark; a lone figure below holds up a blank receipt slip."
 title: "$80 Million, 35 Days, Lights Out. Arkheron Promises Refunds. It Can't Say When Yet."
 desk: Games
 dek: Bonfire Studios, the company former Blizzard creative chief Rob Pardo founded, is closing, and its early-access PvP game Arkheron goes offline Dec. 31. Players get full refunds and a free pass until then, but the studio is still working out how refunds will reach Steam, PlayStation and Xbox buyers.

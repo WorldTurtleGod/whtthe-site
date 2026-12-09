@@ -1,4 +1,6 @@
 ---
+image: /images/stories/085/times-sues-grok-maker-paywall-verbatim.jpg
+image_alt: "A robotic arm reaches through an iron gate to pull a page from a newspaper stack; identical copies fan out the other side."
 title: "The Times Says Grok Recites Its Stories Word for Word. Now It's Suing Musk's AI Company."
 desk: Tech & AI
 dek: The New York Times sued SpaceX's AI unit in San Francisco federal court, alleging Grok was trained on millions of Times articles without permission, gets around the paper's paywall, and serves the journalism back to users as a substitute. Reuters reports the Times wants billions.
