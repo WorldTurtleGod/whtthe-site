@@ -29,6 +29,8 @@ The court record is public. The complaint is on the federal docket in San Franci
 
 **Commentary.** The founders put copyright in the Constitution on purpose. Madison wrote in Federalist No. 43 that "the utility of this power will scarcely be questioned," because the public good "fully coincides" with the claims of the people who create the work [6]. That is a property right, not a favor. If a machine reads a reporter's work behind a paywall and hands it out free, that's a matter for a court, and a court is where it belongs. Let the judge decide on the evidence, the same as any other dispute over who owns what.
 
+*Disclosure: What The? News uses AI tools, including Grok, in its reporting.*
+
 Sources:
 1. Complaint, The New York Times Company v. SpaceX Super Intelligence LLC, No. 5:26-cv-15533 (N.D. Cal., filed Dec. 7, 2026) | U.S. District Court, Northern District of California (via CourtListener RECAP) | https://storage.courtlistener.com/recap/gov.uscourts.cand.485993/gov.uscourts.cand.485993.1.0.pdf | Primary: case caption and filing date; SpaceXSI as successor to xAI Corp. and SpaceXAI Corp. and SpaceX subsidiary; request to destroy models and training sets
 2. New York Times sues Musk's SpaceXSI for copyright infringement over AI training | Reuters (via Investing.com) | https://www.investing.com/news/stock-market-news/new-york-times-sues-musksspacexsi-for-copyright-infringement-over-ai-training-5072553 | Filed Monday in San Francisco federal court; billions in damages; "recites Times content verbatim" quote; promotes Grok as news source; first U.S. outlet suit; OpenAI case; Anthropic $1.5B settlement
