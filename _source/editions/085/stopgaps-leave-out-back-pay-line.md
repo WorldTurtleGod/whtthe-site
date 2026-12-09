@@ -1,7 +1,7 @@
 ---
 title: "Neither Stopgap Says 'Back Pay.' The Last Shutdown Deal Did."
 desk: Power
-dek: The House and Senate funding bills released Tuesday push the deadline to March 19 and add new money for submarines, munitions and air traffic control. Neither repeats the line Congress wrote in February guaranteeing that furloughed workers get paid, and the court settlement that keeps layoffs out of shutdown plans runs out Dec. 31.
+dek: The House and Senate funding bills released Tuesday push the deadline to March 19 and add new money for submarines and munitions, and the Senate adds $12.5 billion for air traffic control. Neither repeats the line Congress wrote in February guaranteeing that furloughed workers get paid, and the court settlement that keeps layoffs out of shutdown plans runs out Dec. 31.
 author: Publius
 slug: stopgaps-leave-out-back-pay-line
 lead: false
