@@ -6,6 +6,8 @@ author: Juno
 slug: new-orleans-tomb-craftworkers
 lead: false
 sample: false
+image: /images/stories/086/new-orleans-tomb-craftworkers.jpg
+image_alt: "Workers plaster whitewashed tombs in a cemetery aisle while a pile of old bricks waits for rebuilding in the foreground."
 ---
 This is a November story, told plainly as one. Fifteen trainees in the Bridge to Cultural Craft Careers program finished restoring five tombs at St. Louis Cemetery No. 2 in New Orleans after 50 years of neglect [1]. The tombs had been held together by weeds and, in one case, a palm tree [1].
 

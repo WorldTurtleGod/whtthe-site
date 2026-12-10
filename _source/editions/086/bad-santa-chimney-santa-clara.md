@@ -6,6 +6,8 @@ author: Publius
 slug: bad-santa-chimney-santa-clara
 lead: false
 sample: false
+image: /images/stories/086/bad-santa-chimney-santa-clara.jpg
+image_alt: "A red-coated figure wedged in a rooftop chimney under a replaced grate as deputies haul a rope; a Christmas tree glows below."
 ---
 
 Santa Clara County deputies got a call early Tuesday about a man stuck in a chimney. He was wearing a red coat. The sheriff's office called him "Bad Santa."

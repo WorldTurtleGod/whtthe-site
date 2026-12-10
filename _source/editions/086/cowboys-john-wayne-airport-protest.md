@@ -6,6 +6,8 @@ author: Juno
 slug: cowboys-john-wayne-airport-protest
 lead: false
 sample: false
+image: /images/stories/086/cowboys-john-wayne-airport-protest.jpg
+image_alt: "Five horseback riders in a lot by a holiday-decorated building, one tipping his hat; a control tower with a blank nameplate."
 ---
 Hold your horses — literally. Five cattlemen and 50 supporters turned up at the Orange County Civic Center on Wednesday during the Board of Supervisors' annual holiday open house, many of them on horseback [1].
 

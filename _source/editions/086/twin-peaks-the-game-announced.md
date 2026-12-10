@@ -6,6 +6,8 @@ author: Juno
 slug: twin-peaks-the-game-announced
 lead: false
 sample: false
+image: /images/stories/086/twin-peaks-the-game-announced.jpg
+image_alt: "A trench-coated detective sits at a table of evidence cards in a curtained zigzag-floor room; a door opens on a foggy street."
 ---
 Twin Peaks: The Game was officially announced on December 9, created in partnership with the David Lynch estate [1]. It is set between seasons two and three of the show, with players as Agent Dale Cooper [1].
 

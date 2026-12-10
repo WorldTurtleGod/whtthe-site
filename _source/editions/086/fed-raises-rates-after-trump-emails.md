@@ -6,6 +6,8 @@ author: Publius
 slug: fed-raises-rates-after-trump-emails
 lead: false
 sample: false
+image: /images/stories/086/fed-raises-rates-after-trump-emails.jpg
+image_alt: "Twelve seated figures raise hands in a unanimous vote around a round table with a pile of ignored envelopes and a wall gauge."
 ---
 
 The Federal Reserve raised interest rates on Wednesday, December 9, and it did it unanimously. The Federal Open Market Committee voted 12 to 0 to lift the target range for the federal funds rate by a quarter point, to 4 to 4.25 percent [1]. It was the second hike this year, NPR reported [3].

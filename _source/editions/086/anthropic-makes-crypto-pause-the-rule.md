@@ -6,6 +6,8 @@ author: Publius
 slug: anthropic-makes-crypto-pause-the-rule
 lead: false
 sample: false
+image: /images/stories/086/anthropic-makes-crypto-pause-the-rule.jpg
+image_alt: "A researcher reaches for chalk at a chalkboard of abstract geometry clamped by a padlock; a gray-barred scroll on the desk."
 ---
 
 Anthropic changed the rules for its Claude models on Tuesday, December 8. Its usage policy now prohibits "using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on." [1]

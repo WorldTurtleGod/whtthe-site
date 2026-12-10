@@ -6,6 +6,8 @@ author: Juno
 slug: araeoscelis-earliest-hearing
 lead: false
 sample: false
+image: /images/stories/086/araeoscelis-earliest-hearing.jpg
+image_alt: "A tiny fossil skull on a scan bed, glass CT slices peeling back to a loose ear bone with sound rings; a strawberry for scale."
 ---
 Smithsonian scientists have found the earliest evidence of airborne hearing among land animals, in the fossilized skull of a lizard-like reptile relative that lived more than 270 million years ago [1]. The paper was published December 10 in the journal Palaeontology [1].
 

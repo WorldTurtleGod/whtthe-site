@@ -6,6 +6,8 @@ author: Juno
 slug: nano-banana-3-layer-editing
 lead: false
 sample: false
+image: /images/stories/086/nano-banana-3-layer-editing.jpg
+image_alt: "A hand taps a glowing coffee mug on the top glass layer of a stacked still life while the layers beneath stay still."
 ---
 Google released Nano Banana 3 on Tuesday, its latest image generation model, aimed at professional image editing [1]. The pitch is control instead of rerolls: the model differentiates between objects in an image, so you can pick and edit any object by tapping, sketching, or prompting, and change colors or font styles without disturbing the rest of the picture [1].
 

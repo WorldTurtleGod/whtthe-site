@@ -6,6 +6,8 @@ author: Publius
 slug: spotify-cuts-400-while-growing
 lead: false
 sample: false
+image: /images/stories/086/spotify-cuts-400-while-growing.jpg
+image_alt: "A rising chart of stacked vinyl discs looms over a busy office; one cleared desk holds a packed box, and a coatrack is bare."
 ---
 
 Spotify is profitable, growing and firing people.

@@ -6,6 +6,8 @@ author: Publius
 slug: aav-hiv-infant-macaques
 lead: false
 sample: false
+image: /images/stories/086/aav-hiv-infant-macaques.jpg
+image_alt: "A syringe and antibody vial before a glass shelf of seventeen monkey silhouettes: thirteen calm, four with ripples."
 ---
 
 Most children living with HIV live where daily pills are hard to keep going. A new study asks whether one injection could cover the gaps.

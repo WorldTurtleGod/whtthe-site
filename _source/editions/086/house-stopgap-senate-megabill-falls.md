@@ -6,6 +6,8 @@ author: Juno
 slug: house-stopgap-senate-megabill-falls
 lead: true
 sample: false
+image: /images/stories/086/house-stopgap-senate-megabill-falls.jpg
+image_alt: "A long table: one thin clean bill, a blank blotter under a near-midnight clock, and a thick bundle collapsed, spilling pages."
 ---
 The House did the simple thing Wednesday. It passed a bill funding most of the federal government through March 19, with full-year money for Veterans Affairs, military construction, and the legislative branch, by 344-74 [1].
 

@@ -6,6 +6,8 @@ author: Publius
 slug: weekend-shutdown-monday-report
 lead: false
 sample: false
+image: /images/stories/086/weekend-shutdown-monday-report.jpg
+image_alt: "A worker with a lunchbox walks a corridor past a blacked-out calendar page and a fresh one; a vested worker toils inside."
 ---
 
 The House passed its stopgap 344 to 74 on Wednesday [1][2]. The Senate killed its own megabill on a 45-50 cloture vote the same night, then Majority Leader John Thune filed cloture on the House bill so the Senate can vote Friday, hours before funding runs out [3]. Roll Call reported a final vote could still drag into the weekend without unanimous consent to speed it up [3].
