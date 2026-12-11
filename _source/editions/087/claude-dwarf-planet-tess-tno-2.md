@@ -6,6 +6,8 @@ author: Juno
 slug: claude-dwarf-planet-tess-tno-2
 lead: false
 sample: false
+image: /images/stories/087/claude-dwarf-planet-tess-tno-2.jpg
+image_alt: "A small dim icy world sits at the edge of a dense Milky Way, with a dotted track of its motion across the stars."
 ---
 Nolan Koblischke, a PhD student in astrophysics at the University of Toronto who studies galaxies and had never hunted dwarf planets before, asked Anthropic's Claude Fable 5.2 in about early November to find Planet Nine in public data — or, failing that, a new dwarf planet candidate [1]. In just under five hours, Claude wrote its own "shift-and-stack" search software and flagged a candidate [1].
 

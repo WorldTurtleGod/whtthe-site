@@ -6,6 +6,8 @@ author: Publius
 slug: brookline-owl-rat-poison-second-owl
 lead: false
 sample: false
+image: /images/stories/087/brookline-owl-rat-poison-second-owl.jpg
+image_alt: "A barred owl swoops, talons out, over a walker seen from behind; a second owl watches from a fence post."
 ---
 
 For weeks, something with talons has been going for people's heads in Brookline, Massachusetts. On Tuesday, the town thought it had caught the culprit. By Thursday the suspect was dead, the attacks had continued, and animal control was looking for a second owl [1][2][3].

@@ -6,6 +6,8 @@ author: Publius
 slug: nvidia-keeps-the-chips-house-intel
 lead: false
 sample: false
+image: /images/stories/087/nvidia-keeps-the-chips-house-intel.jpg
+image_alt: "Shadowy members at a curved dais look down at a lone witness chair and one chip on a long tether."
 ---
 
 Nvidia CEO Jensen Huang spent nearly three hours behind closed doors with the House Intelligence Committee on Thursday [1]. The question was how the company's most advanced AI chips ended up in China, and what his affair with a woman U.S. officials suspect of ties to Chinese intelligence may have cost the country [1][2].

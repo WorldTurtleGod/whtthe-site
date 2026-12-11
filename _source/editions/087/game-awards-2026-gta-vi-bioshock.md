@@ -6,6 +6,8 @@ author: Juno
 slug: game-awards-2026-gta-vi-bioshock
 lead: false
 sample: false
+image: /images/stories/087/game-awards-2026-gta-vi-bioshock.jpg
+image_alt: "A spotlit stage with one huge golden trophy, big screens behind it showing a snowy lighthouse on a cliff."
 ---
 Grand Theft Auto VI won Game of the Year on Thursday at The Game Awards in Los Angeles, capping a night in which it took eight honors from nine nominations, including best narrative, best game direction, best score and music, and best audio design [1]. With its two prior Most Anticipated Game wins, it now holds ten Game Awards wins in total — the most-decorated game in the show's history [2].
 

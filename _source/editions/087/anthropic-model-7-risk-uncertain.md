@@ -6,6 +6,8 @@ author: Juno
 slug: anthropic-model-7-risk-uncertain
 lead: false
 sample: false
+image: /images/stories/087/anthropic-model-7-risk-uncertain.jpg
+image_alt: "A hand grips a pause lever beside a halted machine; a gauge needle hovers in the middle zone."
 ---
 Anthropic published two off-cycle updates to its August 2026 Risk Report on December 10 — a 49-page AI R&D Risk Update and an 81-page Alignment Risk Update — covering its internal model "Model 7," which has been in internal use for several weeks and is not released to the public [1].
 

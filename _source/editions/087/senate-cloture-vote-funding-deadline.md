@@ -6,6 +6,8 @@ author: Juno
 slug: senate-cloture-vote-funding-deadline
 lead: true
 sample: false
+image: /images/stories/087/senate-cloture-vote-funding-deadline.jpg
+image_alt: "A giant clock with hands near twelve looms over a domed Capitol; one thin bill lies on the steps."
 ---
 This is the new step since Edition 86, and it is the only one that matters today. The Senate convenes at 10 a.m. ET and votes at 11:45 a.m. ET on cloture — the 60-vote test — on the motion to concur in the House amendment to H.R. 1520, the House-passed bill funding most of the government through March 19, 2027, with full-year money for Veterans Affairs, military construction, and the legislative branch [1][2].
 

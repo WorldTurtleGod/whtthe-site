@@ -6,6 +6,8 @@ author: Publius
 slug: stopgap-deal-what-each-side-got
 lead: false
 sample: false
+image: /images/stories/087/stopgap-deal-what-each-side-got.jpg
+image_alt: "A thick bill opened like a suitcase, packed with a toy submarine, carrier, chip and small buildings."
 ---
 
 After a week of megabill talk, both parties settled Thursday for the smaller bill. Senate Democratic Leader Chuck Schumer called the House-passed bill "a viable solution to avert a shutdown just weeks before our new majority takes office" [1][2]. President Trump told reporters, "The House version is very simple -- it's an extension. And maybe that'll have to be it" [2]. Majority Leader John Thune said, "We play the hand we're dealt, and we're going to keep the government open" [2]. The Senate's procedural vote was set for late Friday morning, Eastern time, with passage possible later that day [2]. As of this writing nothing has been signed.

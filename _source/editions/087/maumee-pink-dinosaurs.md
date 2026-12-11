@@ -6,6 +6,8 @@ author: Juno
 slug: maumee-pink-dinosaurs
 lead: false
 sample: false
+image: /images/stories/087/maumee-pink-dinosaurs.jpg
+image_alt: "Inflatable dinosaurs in wreaths and Santa hats line a suburban street at dusk; one stands behind jail bars."
 ---
 Five friends in Maumee, Ohio, had wine one night and hatched a plan: giant pink inflatable dinosaurs for Christmas [1]. The herd — 13-foot pink, green, and blue brontosauruses in Santa hats, carrying Christmas wreaths — has now topped 175 across Maumee yards, documented on the "Wino the Dino" Facebook page started by Jon and Allison Fiscus [1][2].
 

@@ -6,6 +6,8 @@ author: Publius
 slug: time-person-of-year-amodei
 lead: false
 sample: false
+image: /images/stories/087/time-person-of-year-amodei.jpg
+image_alt: "A faceless figure stands in a magazine-style frame on an easel, casting a much larger shadow on the wall."
 ---
 
 Time named Dario Amodei, the 43-year-old co-founder and CEO of Anthropic, its 2026 Person of the Year on Thursday morning [1][2]. Editor-in-chief Sam Jacobs wrote that "again and again, the biggest stories of the year led back to AI's exploding capabilities and, remarkably often, to Amodei himself," and called him "the author of this dizzying moment" [2].

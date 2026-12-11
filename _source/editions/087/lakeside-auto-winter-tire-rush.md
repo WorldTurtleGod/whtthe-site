@@ -6,6 +6,8 @@ author: Juno
 slug: lakeside-auto-winter-tire-rush
 lead: false
 sample: false
+image: /images/stories/087/lakeside-auto-winter-tire-rush.jpg
+image_alt: "A mechanic swaps a tire on a lifted car in an open bay; a tire stack, ringing phone and queued cars nearby."
 ---
 This is a November story, told plainly as one. At Lakeside Auto in Fairlee, Vermont, it almost felt like pit road in early November: the summer tires coming off, the winter tires going on as fast as possible, with temperatures still in the 60s [1].
 

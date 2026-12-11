@@ -6,6 +6,8 @@ author: Publius
 slug: skin-glands-hide-eczema-cells
 lead: false
 sample: false
+image: /images/stories/087/skin-glands-hide-eczema-cells.jpg
+image_alt: "A skin cross-section with oil and sweat glands where small immune cells shelter inside like bunkers."
 ---
 
 Anyone with eczema or psoriasis knows the routine. The cream or the shot clears the patch, you stop, and the rash comes back on the same elbow or the same knuckle. A study published Thursday in Nature Medicine offers a reason: the immune cells behind the flare may be hiding inside the skin's own glands [1][2][3].
