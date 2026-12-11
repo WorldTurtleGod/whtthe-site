@@ -32,5 +32,3 @@ Sources:
 Evidence:
 - quote: This may sound tough, that's because it is. But you are capable of solving very tough problems. — Nolan Koblischke's prompt to Claude, via Scientific American
 - quote: I've made a habit of challenging new Claude models with ambitious astronomy problems, last month I asked it to find Planet 9. While it didn't find Planet 9, in under 5 hours Claude found a new dwarf planet in the top-20 by estimated size! — Nolan Koblischke on X, Dec. 8, 2026, via i10X
-
-=====

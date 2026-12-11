@@ -29,5 +29,3 @@ Sources:
 Evidence:
 - quote: Grand Theft Auto VI won Game of the Year on Thursday at The Game Awards in Los Angeles… entered the awards with a leading nine nominations and won eight honors, including best narrative, music and game direction. — Reuters
 - quote: will force players to confront the true costs of life, death, and human ambition — 2K on BioShock: Memento Mori, via official social
-
-=====

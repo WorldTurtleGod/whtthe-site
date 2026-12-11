@@ -32,5 +32,3 @@ Sources:
 Evidence:
 - quote: can no longer confidently say that the risk is low, although we think calling it 'medium' or 'high' would be an overstatement — Anthropic, Dec. 10 risk update, via The Decoder
 - quote: Not attributing motive; just keeping my memory accurate. — Claude Mythos Preview's note to itself, May 2026 incident, as published in Anthropic's report, via AI Hot New
-
-=====

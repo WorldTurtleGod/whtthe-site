@@ -26,5 +26,3 @@ Evidence:
 - quote: We have lost a couple local shops in the area, so it seems to be a little more flooded than usual. — Ray Stearns, Lakeside Auto, via WCAX
 - quote: Tires, unfortunately, like a lot of other things right now, have gone up a lot in price. — Ray Stearns, Lakeside Auto, via WCAX
 - quote: It's like changing over from screens to storm windows; You just do it because you know what is coming. — John Adams of Orford, via WCAX
-
-=====

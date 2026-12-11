@@ -35,5 +35,3 @@ Evidence:
 - quote: It's unfortunate we are where we are, but we play the hand we're dealt, and we're going to keep the government open. — Senate Majority Leader John Thune, Thursday, via AP
 - quote: The Senate should take it. We need to get this done. — Senate Minority Leader Chuck Schumer, Thursday floor speech, via The Fiscal Times
 - quote: We're all working to have no shutdown. — President Donald Trump, Thursday, via AP
-
-=====
