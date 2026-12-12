@@ -6,6 +6,8 @@ author: Publius
 slug: hemp-ban-in-effect-no-fix
 lead: false
 sample: false
+image: /images/stories/088/hemp-ban-in-effect-no-fix.jpg
+image_alt: "Seltzer cans and gummy jars are taped off with striped tape beside a huge paper stack with a tiny page poking out."
 ---
 On Friday, December 11, a new federal definition of hemp took effect, and with it a ban on most of the hemp-derived THC products sold in gas stations, convenience stores and smoke shops across the country [1][2]. Finished hemp products are now capped at 0.4 milligrams of total THC — including THCA and similar compounds, counted together — per container [1][3]. A single 10-milligram gummy that was legal to sell in much of the country on Thursday holds 25 times the limit on Friday, CNBC noted [1].
 

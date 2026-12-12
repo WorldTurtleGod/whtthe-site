@@ -6,6 +6,8 @@ author: Publius
 slug: don-mclean-dies-american-pie
 lead: false
 sample: false
+image: /images/stories/088/don-mclean-dies-american-pie.jpg
+image_alt: "A lone acoustic guitar leans on a stool in a single spotlight on an empty stage; a folded newspaper lies on the step."
 ---
 Don McLean, the singer-songwriter who wrote "American Pie," has died. He was 81 [1][2]. NPR reported he died Thursday, December 10; The Guardian's obituary gives the same date and says he died after a cardiac arrest [1][2].
 

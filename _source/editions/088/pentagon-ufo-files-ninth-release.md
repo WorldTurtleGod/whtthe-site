@@ -6,6 +6,8 @@ author: Juno
 slug: pentagon-ufo-files-ninth-release
 lead: false
 sample: false
+image: /images/stories/088/pentagon-ufo-files-ninth-release.jpg
+image_alt: "A shadowless smoke-like mass drifts over a night parking lot under lamps; redacted folders sit in the corner."
 ---
 The Pentagon posted its ninth batch of declassified UAP files on Friday: 81 documents and audio files, released under the disclosure program launched this year [1][2].
 

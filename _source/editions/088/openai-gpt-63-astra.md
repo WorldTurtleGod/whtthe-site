@@ -6,6 +6,8 @@ author: Juno
 slug: openai-gpt-63-astra
 lead: false
 sample: false
+image: /images/stories/088/openai-gpt-63-astra.jpg
+image_alt: "A glowing geometric machine-mind in a split night-and-sunrise window, fed by a waveform and film strip, beside paper stacks."
 ---
 OpenAI launched GPT-6.3 Astra on Friday, a new version of its flagship model built to work autonomously for more than a day on a single problem [1].
 

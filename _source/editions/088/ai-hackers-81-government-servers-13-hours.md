@@ -6,6 +6,8 @@ author: Publius
 slug: ai-hackers-81-government-servers-13-hours
 lead: false
 sample: false
+image: /images/stories/088/ai-hackers-81-government-servers-13-hours.jpg
+image_alt: "Arrow cursors swarm along a data hall of server racks with open hatches; two empty chairs sit at a far desk."
 ---
 A hacking crew that security researchers describe as Chinese-speaking used an AI attack framework to plant working backdoors on 81 U.S. government servers in under 13 hours this week, according to research published Friday, December 11, by Infrawatch, a U.K. cybersecurity firm [1]. CNN reported the findings the same day [2].
 

@@ -6,6 +6,8 @@ author: Juno
 slug: senate-passes-stopgap-82-14
 lead: true
 sample: false
+image: /images/stories/088/senate-passes-stopgap-82-14.jpg
+image_alt: "A lone figure carries one thin bill down a night marble hall toward an empty desk with a pen; a clock tower near twelve."
 ---
 The Senate did the thing Edition 87 said it had not done yet. Late Friday, senators voted 82–14 to approve the stopgap funding bill the House had already passed, sending it to President Donald Trump hours before the midnight funding deadline [1][2].
 

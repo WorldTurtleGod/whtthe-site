@@ -6,6 +6,8 @@ author: Publius
 slug: ancient-whale-no-sonar-new-zealand
 lead: false
 sample: false
+image: /images/stories/088/ancient-whale-no-sonar-new-zealand.jpg
+image_alt: "A primitive toothed whale with a long dog-like snout and a forward nostril swims past a rocky coast."
 ---
 Scientists have named a new species of ancient toothed whale from fossils found on a rocky shore near Kahurangi Point, on the northwest tip of New Zealand's South Island, and its ears are rewriting the story of how dolphins learned to hunt by sound [1][2][3].
 

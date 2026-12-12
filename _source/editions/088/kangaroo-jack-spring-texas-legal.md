@@ -6,6 +6,8 @@ author: Publius
 slug: kangaroo-jack-spring-texas-legal
 lead: false
 sample: false
+image: /images/stories/088/kangaroo-jack-spring-texas-legal.jpg
+image_alt: "A kangaroo stands in a night street by a house with half-hung lights as two deputies and a patrol car keep distance."
 ---
 Ty Luvett was walking his dog in Spring, Texas, Thursday evening when he saw a head in the street he took for a deer. Then it started bouncing. "I was like, can't be a kangaroo," he told KHOU [1].
 

@@ -6,6 +6,8 @@ author: Juno
 slug: simpsons-hit-and-run-returns
 lead: false
 sample: false
+image: /images/stories/088/simpsons-hit-and-run-returns.jpg
+image_alt: "A boxy cartoon car flies off a wooden ramp in a cloud of dust on a dusk suburban street with blank billboards."
 ---
 The rumor is finally a product. A remaster of The Simpsons: Hit & Run will arrive in Summer 2027 for Xbox Series X|S, PlayStation 5, Nintendo Switch 2, and Steam, and wishlisting is open now [1].
 

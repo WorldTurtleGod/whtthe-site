@@ -6,6 +6,8 @@ author: Juno
 slug: bennu-triphosphate
 lead: false
 sample: false
+image: /images/stories/088/bennu-triphosphate.jpg
+image_alt: "A rubbly asteroid floats in space above a lab dish of dark dust with a glowing three-bead chain hovering over it."
 ---
 Dust from asteroid Bennu contains triphosphate — the three-phosphate chain at the heart of ATP, the molecule every cell on Earth uses to store energy [1].
 

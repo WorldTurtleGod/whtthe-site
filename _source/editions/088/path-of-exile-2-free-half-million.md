@@ -6,6 +6,8 @@ author: Publius
 slug: path-of-exile-2-free-half-million
 lead: false
 sample: false
+image: /images/stories/088/path-of-exile-2-free-half-million.jpg
+image_alt: "Armored adventurers pour through a wide-open fortress gate while a smith on a ladder hammers a cracked stone arch."
 ---
 Path of Exile 2 left early access on Friday, December 11, and became free-to-play the same day. Grinding Gear Games, the New Zealand studio behind it, took the servers down overnight for the 1.0 patch and brought them back up at 11 a.m. Pacific, posting a short note: "The queues are now open!" [1]
 

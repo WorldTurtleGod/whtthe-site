@@ -6,6 +6,8 @@ author: Publius
 slug: stopgap-passes-pay-freeze-stays
 lead: false
 sample: false
+image: /images/stories/088/stopgap-passes-pay-freeze-stays.jpg
+image_alt: "A lit federal office building at night behind a blank paycheck envelope pinned under a block of ice on a desk."
 ---
 The Senate passed H.R. 1520 by 82-14 on Friday night, December 11, about three hours before funding ran out, and sent it to President Trump [1][2]. It funds most agencies at current levels through March 19, 2027, and gives Veterans Affairs, military construction and the legislative branch full-year money through September 30 [1][3]. Trump has said he will sign it [1].
 

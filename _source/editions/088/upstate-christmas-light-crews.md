@@ -6,6 +6,8 @@ author: Juno
 slug: upstate-christmas-light-crews
 lead: false
 sample: false
+image: /images/stories/088/upstate-christmas-light-crews.jpg
+image_alt: "Two workers on ladders hang glowing lights on a roofline at dusk; a pressure washer and hose sit idle by a pickup."
 ---
 Winter is when the work falls off a cliff for pressure washers and lawn crews in Upstate South Carolina. So they become Christmas light operations instead, keeping workers busy through the off-season [1]. This is a late-November season profile, from the Greenville News report of Nov. 30 — the booking and demand facts below are dated to then.
 
