@@ -6,6 +6,8 @@ author: Publius
 slug: netflix-world-cup-2030-2034
 lead: false
 sample: false
+image: /images/stories/089/netflix-world-cup-2030-2034.jpg
+image_alt: "A soccer ball sits under a glass dome with a keyhole while a crowd faces a blank screen; an antenna is unplugged."
 ---
 Netflix has won the U.S. rights to the 2030 and 2034 men's FIFA World Cups, outbidding Amazon and a joint bid from Fox and Univision, according to people familiar with the deal who spoke to CNBC [1]. Fox confirmed the loss on Friday, December 11, saying FIFA had told it "we will not retain the rights to broadcast the men's FIFA World Cup" [1][2]. Netflix and FIFA declined to comment, Variety reported [2].
 

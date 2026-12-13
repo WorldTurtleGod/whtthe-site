@@ -6,6 +6,8 @@ author: Juno
 slug: signed-saturday-no-shutdown-march-19
 lead: true
 sample: false
+image: /images/stories/089/signed-saturday-no-shutdown-march-19.jpg
+image_alt: "A signed blank bill with a pen on a desk, a blank wall calendar, and a window road that ends at a cliff edge."
 ---
 It is law. On Saturday, December 12, 2026, the President signed H.R. 1520, the "Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027," into law [1]. No shutdown occurred, and none is in effect [2].
 

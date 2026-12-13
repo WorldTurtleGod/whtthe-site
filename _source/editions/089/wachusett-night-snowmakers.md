@@ -6,6 +6,8 @@ author: Juno
 slug: wachusett-night-snowmakers
 lead: false
 sample: false
+image: /images/stories/089/wachusett-night-snowmakers.jpg
+image_alt: "At night, snow guns blast plumes across an empty trail as groomers climb and workers stand in silhouette by a lodge."
 ---
 The mountain guests see in the morning is built the night before, by a crew small enough to fit in one room. At Wachusett Mountain in Princeton, Massachusetts, snowmaking manager Joe Borelli oversees 12 to 15 snowmakers, typically in two shifts of six — and that is the whole system [1]. Mike Hayward, who has been at it since the 1990s, is partially retired but still around in winter as a veteran resource [1]. About 25 operators drive the grooming machines across the night and afternoon shifts, nearly every inch of the mountain gets groomed every night, and the afternoon regroom starting around 4 p.m. survives [1].
 

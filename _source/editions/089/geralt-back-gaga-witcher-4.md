@@ -6,6 +6,8 @@ author: Juno
 slug: geralt-back-gaga-witcher-4
 lead: false
 sample: false
+image: /images/stories/089/geralt-back-gaga-witcher-4.jpg
+image_alt: "A spiked-gown ruler faces a tall mirror showing a horned monster; a white-haired swordsman and hooded woman watch."
 ---
 The Witcher 4 got a new extended trailer, "World on the Brink," at The Game Awards on December 10 — and the first thing to say plainly is what it was not: no gameplay was shown [1][2]. What players got was a mostly cinematic look at Ciri's game, with Geralt returning to speak to her, and a closing reveal that swallowed the whole conversation.
 

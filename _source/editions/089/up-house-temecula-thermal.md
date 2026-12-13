@@ -6,6 +6,8 @@ author: Publius
 slug: up-house-temecula-thermal
 lead: false
 sample: false
+image: /images/stories/089/up-house-temecula-thermal.jpg
+image_alt: "A small house hangs under a huge cluster of balloons over desert hills; a few balloons have popped and hang limp."
 ---
 People in Riverside County looked up Friday morning, December 11, and saw a house in the sky [1][2].
 

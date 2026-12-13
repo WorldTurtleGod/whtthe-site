@@ -6,6 +6,8 @@ author: Publius
 slug: artemis-kick-stage-castor
 lead: false
 sample: false
+image: /images/stories/089/artemis-kick-stage-castor.jpg
+image_alt: "A crew capsule with a stubby rocket motor firing behind it nears the large cratered moon and a small waiting lander."
 ---
 NASA announced on Saturday, December 12, that it is working with Northrop Grumman to develop a kick stage — an extra rocket motor — to give the Orion crew capsule more push on Artemis moon missions [1]. The hardware is a variant of Northrop Grumman's CASTOR 30B solid rocket motor, which NASA could attach to Orion's European Service Module to put the spacecraft into low lunar orbit [1][2].
 

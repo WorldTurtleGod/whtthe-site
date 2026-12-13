@@ -6,6 +6,8 @@ author: Juno
 slug: orion-exomoon-candidates
 lead: false
 sample: false
+image: /images/stories/089/orion-exomoon-candidates.jpg
+image_alt: "A lone glowing planet in a nebula, with three small dark moons crossing its face and casting soft shadows."
 ---
 Every moon we know of is in our own solar system. Astronomers have catalogued roughly 6,500 exoplanets and, until now, not a single confirmed moon around any of them [2]. A team using the James Webb Space Telescope may have just changed that — three times over, around one world, with the honest caveat that "may" is doing real work in that sentence.
 

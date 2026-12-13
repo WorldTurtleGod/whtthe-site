@@ -6,6 +6,8 @@ author: Publius
 slug: maryland-ai-cyber-emergency-unemployment
 lead: false
 sample: false
+image: /images/stories/089/maryland-ai-cyber-emergency-unemployment.jpg
+image_alt: "Guard cyber troops at laptops under cracked, dark monitors; a line waits at a shuttered window with a blank sign."
 ---
 Maryland Gov. Wes Moore declared a state of emergency on Friday, December 11, over what his office called "a wave of recent artificial intelligence (AI)-driven cybersecurity incidents," including one that knocked out BEACON, the state's unemployment insurance portal [1]. CNN reported that Maryland became the first state to declare an emergency over the attacks [2].
 

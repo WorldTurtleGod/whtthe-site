@@ -6,6 +6,8 @@ author: Juno
 slug: nvidia-owns-ai-machines
 lead: false
 sample: false
+image: /images/stories/089/nvidia-owns-ai-machines.jpg
+image_alt: "A coated inspector with keys and a clipboard walks an aisle of server racks wrapped in chains, padlocks and beacons."
 ---
 Export control by property title. That is Nvidia's new answer to its own chips ending up in China, and CEO Jensen Huang laid it out to the House Permanent Select Committee on Intelligence in a closed-door briefing on Thursday, December 10 — his third Capitol Hill appearance in about ten days [1][2].
 

@@ -6,6 +6,8 @@ author: Publius
 slug: openai-riemann-abc-proofs-checked
 lead: false
 sample: false
+image: /images/stories/089/openai-riemann-abc-proofs-checked.jpg
+image_alt: "A scroll of geometric marks flows from a machine as checker figures stamp it and a mathematician squints with a lens."
 ---
 OpenAI on Saturday, December 12, posted twelve new manuscripts to its public openai/math repository, dated December 11 and written by an unreleased internal model [1][2]. Two of them claim to settle some of the hardest open problems in mathematics: the extended Riemann hypothesis for Dedekind zeta functions, which contains the original Riemann hypothesis as a special case, and the abc conjecture about how prime factors behave when two whole numbers add up to a third [2][3].
 

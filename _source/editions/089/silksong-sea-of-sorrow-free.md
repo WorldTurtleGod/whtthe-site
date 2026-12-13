@@ -6,6 +6,8 @@ author: Publius
 slug: silksong-sea-of-sorrow-free
 lead: false
 sample: false
+image: /images/stories/089/silksong-sea-of-sorrow-free.jpg
+image_alt: "A cloaked bug knight with antennae and a needle stands in a small boat near ruined island forts; a giant shape lurks below."
 ---
 Team Cherry released Sea of Sorrow, the first expansion for Hollow Knight: Silksong, on Friday, December 11, and charged nothing for it [1][2]. "The update is available for all players, for free - simply update to the newest version of the game and you're ready to go!" the studio wrote on its blog [1].
 

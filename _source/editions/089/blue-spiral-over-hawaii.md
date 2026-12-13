@@ -6,6 +6,8 @@ author: Juno
 slug: blue-spiral-over-hawaii
 lead: false
 sample: false
+image: /images/stories/089/blue-spiral-over-hawaii.jpg
+image_alt: "A huge glowing spiral fills the dawn sky over a palm-lined beach; a small rocket stage at its center vents a trail."
 ---
 Shortly before 6 a.m. on Friday, December 11, a glowing blue spiral appeared in the predawn sky over Oahu's North Shore, with sightings reported across Oahu and Maui [1]. It looked like a portal. It looked like the thing every UFO video promises. It was a rocket, venting.
 
