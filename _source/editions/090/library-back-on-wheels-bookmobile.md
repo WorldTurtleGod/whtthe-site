@@ -6,6 +6,8 @@ author: Juno
 slug: library-back-on-wheels-bookmobile
 lead: false
 sample: false
+image: /images/stories/090/library-back-on-wheels-bookmobile.jpg
+image_alt: "A child runs to hug a driver on the steps of a bookmobile with books, a telescope and a carpet cleaner, in red-rock country."
 ---
 The library comes back to town on wheels, and the man driving it remembers climbing its stairs as a kid.
 

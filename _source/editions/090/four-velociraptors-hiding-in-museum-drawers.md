@@ -6,6 +6,8 @@ author: Publius
 slug: four-velociraptors-hiding-in-museum-drawers
 lead: false
 sample: false
+image: /images/stories/090/four-velociraptors-hiding-in-museum-drawers.jpg
+image_alt: "Four different small feathered raptors climb out of open cabinet drawers; an alligator and calipers lie on a bench."
 ---
 The most famous raptor in the world turns out to be a lineup.
 

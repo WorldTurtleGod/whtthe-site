@@ -6,6 +6,8 @@ author: Juno
 slug: voyager-1-signal-light-day
 lead: false
 sample: false
+image: /images/stories/090/voyager-1-signal-light-day.jpg
+image_alt: "A Voyager-style probe beams a wavy signal toward a tiny Earth; a ruled notebook and console sit on a desk below."
 ---
 The farthest thing humanity has ever made went quiet, and the fix came out of records older than most of the engineers working the problem.
 

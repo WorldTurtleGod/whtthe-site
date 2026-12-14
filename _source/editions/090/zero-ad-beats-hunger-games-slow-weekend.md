@@ -6,6 +6,8 @@ author: Publius
 slug: zero-ad-beats-hunger-games-slow-weekend
 lead: false
 sample: false
+image: /images/stories/090/zero-ad-beats-hunger-games-slow-weekend.jpg
+image_alt: "A runner breaks the tape on a track inside an empty movie arena as storm clouds gather overhead."
 ---
 Sometimes you win a race because the other runners stayed home.
 

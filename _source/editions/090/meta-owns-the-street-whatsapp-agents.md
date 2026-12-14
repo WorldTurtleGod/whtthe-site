@@ -6,6 +6,8 @@ author: Juno
 slug: meta-owns-the-street-whatsapp-agents
 lead: false
 sample: false
+image: /images/stories/090/meta-owns-the-street-whatsapp-agents.jpg
+image_alt: "In a street of bubble buildings, a gate waves a sleek robot through while small robots wait; a robed judge holds a gate."
 ---
 Starting today, Monday, December 14, the personal-agent company Instinct says it stops working on WhatsApp in the United States, India, and most other countries, remaining only in Europe, Brazil, and Turkey, where regulators forced Meta to keep access open [1]. Meta confirmed the underlying prohibition to Engadget but did not confirm the date, so the December 14 cutoff is Instinct's account of its notice from Meta [1]. Instinct CEO Noah Shinn announced it on X on December 10: "On December 14, Meta is restricting how personal assistants can use WhatsApp. Instinct will remain available on WhatsApp in Europe, Brazil, and Turkey" [1].
 

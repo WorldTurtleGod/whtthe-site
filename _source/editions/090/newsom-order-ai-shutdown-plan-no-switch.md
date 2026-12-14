@@ -6,6 +6,8 @@ author: Publius
 slug: newsom-order-ai-shutdown-plan-no-switch
 lead: false
 sample: false
+image: /images/stories/090/newsom-order-ai-shutdown-plan-no-switch.jpg
+image_alt: "Two workers wire an emergency control panel by a tall server rack, with an empty slot for the lever; a blueprint waits."
 ---
 Headlines this weekend said California is moving to shut down dangerous AI. The order itself says something smaller, and more interesting.
 

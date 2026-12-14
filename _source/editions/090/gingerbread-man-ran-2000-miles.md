@@ -6,6 +6,8 @@ author: Juno
 slug: gingerbread-man-ran-2000-miles
 lead: false
 sample: false
+image: /images/stories/090/gingerbread-man-ran-2000-miles.jpg
+image_alt: "A giant foam gingerbread man with a bow tie leans out of a speeding car on a night highway, a lit doorway far behind."
 ---
 Run, run, as fast as you can. Somebody did, and they took the gingerbread man with them.
 

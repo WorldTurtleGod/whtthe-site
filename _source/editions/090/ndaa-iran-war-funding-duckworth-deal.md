@@ -6,6 +6,8 @@ author: Publius
 slug: ndaa-iran-war-funding-duckworth-deal
 lead: false
 sample: false
+image: /images/stories/090/ndaa-iran-war-funding-duckworth-deal.jpg
+image_alt: "From above, lawmakers on one end and a lone figure on the other pull a thick bill; a dusty scroll sits ignored."
 ---
 The stopgap is law. The war argument is not over. It just changed bills.
 

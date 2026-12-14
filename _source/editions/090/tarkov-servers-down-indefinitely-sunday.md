@@ -6,6 +6,8 @@ author: Publius
 slug: tarkov-servers-down-indefinitely-sunday
 lead: false
 sample: false
+image: /images/stories/090/tarkov-servers-down-indefinitely-sunday.jpg
+image_alt: "A worker with a flashlight stands at the door of a dead server room as armed players wait in the snow outside."
 ---
 Escape from Tarkov is still dark. On Sunday, December 13, developer Battlestate Games took the servers down for what it called "technical maintenance" and said it would take "approximately 6 hours but may be extended if required." [1][2] Hours later it extended the outage with no end time at all.
 

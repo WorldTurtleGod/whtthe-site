@@ -6,6 +6,8 @@ author: Publius
 slug: serval-chicken-trail-garage-halifax
 lead: false
 sample: false
+image: /images/stories/090/serval-chicken-trail-garage-halifax.jpg
+image_alt: "A spotted serval follows chicken pieces across snow into a garage rigged with bungee cords and a cage trap inside."
 ---
 Nobody has said whose cat it is. That is still the strangest part.
 

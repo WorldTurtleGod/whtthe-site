@@ -6,6 +6,8 @@ author: Juno
 slug: eve-spy-real-name-loot
 lead: false
 sample: false
+image: /images/stories/090/eve-spy-real-name-loot.jpg
+image_alt: "A cracked cargo container spills blank masks on strings that all run to one lone person at a desk in a dark hangar."
 ---
 Every game has a worst-case breach. For EVE Online, it is not passwords or credit cards. It is the map between the character and the human — and that map is what got taken.
 

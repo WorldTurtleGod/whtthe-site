@@ -6,6 +6,8 @@ author: Juno
 slug: shorter-leash-same-spy-power-fisa
 lead: true
 sample: false
+image: /images/stories/090/shorter-leash-same-spy-power-fisa.jpg
+image_alt: "A man reads a phone at his kitchen table as a giant shadow hand reaches over, its chain snipped by scissors but still close."
 ---
 The surveillance state lost a vote last week, and its answer is to come back Monday with a shorter leash on the calendar and the same hand on your messages.
 
