@@ -7,7 +7,7 @@ slug: chatbots-forget-requests-memctrl
 lead: false
 sample: false
 image: /images/stories/093/chatbots-forget-requests-memctrl.jpg
-image_alt: "A laptop chat bubble shows a check mark while a ghostly hand fills a form with personal icons; a discarded note is still pinned to a corkboard."
+image_alt: "Laptop shows checked speech bubble; ghostly hand fills form with house, phone and family icons; discarded note still pinned."
 ---
 "Forget that" is one of the most natural things you can say to an AI assistant. A new study says the two biggest chatbots often don't do it, even when they say they have.
 

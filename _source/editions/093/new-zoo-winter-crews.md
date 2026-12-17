@@ -6,6 +6,8 @@ author: Juno
 slug: new-zoo-winter-crews
 lead: false
 sample: false
+image: /images/stories/093/new-zoo-winter-crews.jpg
+image_alt: "Giraffes eat ceiling-hung browse in a warm barn, bison push through snow, otters swim steaming pool, keepers carry buckets."
 ---
 Winter at a Wisconsin zoo is a work list, not a postcard. This account rests on a single report, by WBAY. The NEW Zoo in Suamico is home to about 200 animals from around the world, and not all of them are built for a Wisconsin winter, curator Trevor Moore told WBAY in a November 20 report [1]. This story prints that late-November plan as reported; it does not claim a December temperature or an animal's present state.
 

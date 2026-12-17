@@ -7,7 +7,7 @@ slug: superconductor-near-freezing-three-labs
 lead: false
 sample: false
 image: /images/stories/093/superconductor-near-freezing-three-labs.jpg
-image_alt: "Three diamond anvil cells on a lab bench, each with a frosted gauge at nearly the same level, beside a glass of water starting to ice over."
+image_alt: "Three diamond anvil cells under frost-lined columns at nearly same level below a dashed line, icing glass, scientists behind."
 ---
 Physicists have chased a superconductor that works at everyday temperatures for more than a century. On Wednesday, December 16, they got close to the freezing point of water, and for once more than one lab reported the same thing.
 

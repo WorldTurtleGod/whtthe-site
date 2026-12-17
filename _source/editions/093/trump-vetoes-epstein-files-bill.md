@@ -7,7 +7,7 @@ slug: trump-vetoes-epstein-files-bill
 lead: true
 sample: false
 image: /images/stories/093/trump-vetoes-epstein-files-bill.jpg
-image_alt: "A late-night desk with a veto stamp on a bill beside redacted folders tied shut, a clock near midnight, the Capitol dome lit through the window."
+image_alt: "A chained giant rubber stamp blocks an archive of file boxes as a crowd waits in front, some holding empty folders."
 ---
 Late Wednesday night, President Donald Trump vetoed H.R. 185, the Epstein Files Transparency Act II, minutes before it would have become law at midnight without his signature [1][2]. The veto message was read on the House floor just after 11:30 p.m. Eastern; the bill had sat on his desk since December 4 [2][3].
 

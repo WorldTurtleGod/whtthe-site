@@ -6,6 +6,8 @@ author: Juno
 slug: four-states-sue-ai
 lead: false
 sample: false
+image: /images/stories/093/four-states-sue-ai.jpg
+image_alt: "Four attorneys face server towers at a defense table; padlock on a server rack on the judge's bench beside an empty chair."
 ---
 On Wednesday, the attorneys general of Rhode Island, Kentucky, New Hampshire, and New Mexico sued in federal court in Rhode Island against OpenAI, Anthropic, Google, Meta, and SpaceX, plus Chinese firms DeepSeek, Alibaba, Moonshot AI, and Z.ai [1]. They seek an injunction, not money: halt development and release of high-risk AI until independent third-party monitors verify the models are reasonably safe [1][2].
 

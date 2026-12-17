@@ -6,6 +6,8 @@ author: Juno
 slug: pristine-galaxy-ump-dla-1
 lead: false
 sample: false
+image: /images/stories/093/pristine-galaxy-ump-dla-1.jpg
+image_alt: "A bright quasar beams through a wispy cloud-galaxy holding a few huge stars, down to an observatory dome on a snowy peak."
 ---
 Astronomers have discovered UMP-DLA-1, described by NSF NOIRLab as the most chemically pristine galaxy ever observed, composed almost entirely of the hydrogen and helium created in the Big Bang [1]. It is seen as it was when the universe was 1.1 billion years old, its light having traveled about 12.6 billion years [1][3].
 

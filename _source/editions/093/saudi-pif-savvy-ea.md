@@ -7,7 +7,7 @@ slug: saudi-pif-savvy-ea
 lead: false
 sample: false
 image: /images/stories/093/saudi-pif-savvy-ea.jpg
-image_alt: "A hand slides a football game case onto a showroom shelf beside a mobile game case and an esports trophy, a glass tower behind."
+image_alt: "A suited hand sets a soccer-ball game case on a shelf by trophy and creature cases, glass tower behind, sealed envelope."
 ---
 Saudi Arabia's Public Investment Fund announced Savvy Entertainment on Wednesday, a relaunch of Savvy Games Group, and said it intends to bring Electronic Arts into its portfolio [1][2]. It is a proposed reorganization, to proceed in phases as regulatory, legal, structural and operational milestones are met — not a completed merger on announcement day, and no completion date was given [2][3].
 

@@ -7,7 +7,7 @@ slug: runaway-ram-new-jersey-turnpike
 lead: false
 sample: false
 image: /images/stories/093/runaway-ram-new-jersey-turnpike.jpg
-image_alt: "A horned ram stands alert on a highway off-ramp shoulder at dusk, rescuers and a police cruiser small in the distance behind it."
+image_alt: "A horned ram on a dusk off-ramp shoulder looks back, hoofprints trail to the trees, rescuers and a police cruiser far behind."
 ---
 Somewhere in Middlesex County, New Jersey, a ram is still on the loose. People keep seeing him. Nobody has caught him. Nearly everything known about him comes from one report, by NJ.com, and from the social media posts of the rescue group trying to catch him.
 

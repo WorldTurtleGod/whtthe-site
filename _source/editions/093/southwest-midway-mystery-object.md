@@ -6,6 +6,8 @@ author: Juno
 slug: southwest-midway-mystery-object
 lead: false
 sample: false
+image: /images/stories/093/southwest-midway-mystery-object.jpg
+image_alt: "A jet descends over a lit city at night, beams blazing, as a large dark shapeless mass slips past the edge of its lights."
 ---
 On Wednesday night, the crew of Southwest flight WN247, a Boeing 737 MAX 8 from Atlanta to Chicago Midway, told air traffic control they had passed an unidentified object on approach [1]. They caught only a brief glimpse in the landing lights and did not believe they hit it [1]. The plane landed safely at Midway around 7:07 p.m. local time, with no reported injuries or damage [1].
 

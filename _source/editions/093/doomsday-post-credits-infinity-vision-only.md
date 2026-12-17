@@ -7,7 +7,7 @@ slug: doomsday-post-credits-infinity-vision-only
 lead: false
 sample: false
 image: /images/stories/093/doomsday-post-credits-infinity-vision-only.jpg
-image_alt: "Split view: a giant premium screen still plays a teaser while an ordinary theater goes dark and its lights come up, a velvet rope between them."
+image_alt: "Split view: giant premium screen shows lone silhouette teaser, ordinary theater dark, lights up, viewers wait; rope between."
 ---
 Marvel fans have known the rule for as long as there's been a Marvel Cinematic Universe: stay through the credits. With Avengers: Doomsday, that rule now depends on which screen you bought a ticket for.
 
