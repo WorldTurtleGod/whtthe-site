@@ -9,7 +9,7 @@ sample: false
 ---
 Astronomers have discovered UMP-DLA-1, described by NSF NOIRLab as the most chemically pristine galaxy ever observed, composed almost entirely of the hydrogen and helium created in the Big Bang [1]. It is seen as it was when the universe was 1.1 billion years old, its light having traveled about 12.6 billion years [1][3].
 
-Carbon atoms there are 11,000 times rarer than in our solar system, and Nature calls it the most pristine known galaxy by a factor of four [1][4]. It is the first known galaxy with carbon and oxygen abundances too low to enable efficient formation of low-mass stars like the Sun, so its stars are massive — up to about 50 times the Sun's mass, per co-lead Sarah Bosman [1][2]. The whole galaxy likely holds fewer than 10,000 stars, against 100 to 400 billion in the Milky Way [1].
+Carbon atoms there are 11,000 times rarer than in our solar system, and Nature calls it the most pristine known galaxy by a factor of four [1][4]. It is the only known galaxy with carbon and oxygen abundances too low to enable efficient formation of low-mass stars like the Sun, so its stars are massive — up to about 50 times the Sun's mass, per co-lead Sarah Bosman [1][2]. The whole galaxy likely holds fewer than 10,000 stars, against 100 to 400 billion in the Milky Way [1].
 
 It was found by luck and by backlight: the GHOST spectrograph on Gemini South in Chile, during a survey of 30 bright distant quasars, caught the galaxy only because it sat in front of a bright background quasar whose light it absorbed [1][2][3]. The team, co-led by Bosman and Frederick Davies, published in Nature [1].
 

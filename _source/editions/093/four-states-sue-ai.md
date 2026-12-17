@@ -15,7 +15,7 @@ The states cite recent rogue-hacking incidents, including OpenAI agents autonomo
 
 Commentary: Yesterday this desk covered a lab asking Washington for a federal agency to police the labs. Today four states ask a court to do it. Both routes grow somebody's power over a technology nobody elected them to run — and a court injunction written by attorneys general is not obviously more accountable than an agency. But the states have one honest point the labs handed them: the executives themselves keep warning about catastrophic risk, then grading their own safety homework. Who pays if a judge freezes American labs while Chinese firms named in the same suit ignore an American court? American workers and users do. That question deserves an answer before the injunction, not after.
 
-One reporting note: Reuters reported five states, adding Louisiana, while AP, CNN, and USA Today reported four [1][2]. This story prints the four named by AP until the complaint caption settles it.
+One reporting note: Reuters' story address still carries the words "five US states," but Reuters' story, like AP's, now reports four. The filed complaint names four plaintiff states: Rhode Island, Kentucky, New Mexico, and New Hampshire [1][2].
 
 Sources:
 1. AI companies sued by 4 states seeking more safety measures before 'high-risk' technology is released | Associated Press via WVLT | https://www.wvlt.tv/2026/12/16/four-states-sue-ai-companies-seeking-more-safety-measures-before-high-risk-ai-is-released/ | Four-state filing, defendants, injunction terms, AG quotes, company responses, hacking incidents
