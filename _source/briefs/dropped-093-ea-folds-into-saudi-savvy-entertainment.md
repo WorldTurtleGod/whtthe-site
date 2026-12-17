@@ -1,0 +1,33 @@
+---
+title: "Saudi Arabia Already Owned EA. Now It Put EA on the Same Shelf as Pokémon Go."
+desk: Games
+dek: Saudi Arabia's Public Investment Fund announced Savvy Entertainment on Wednesday, a new parent meant to hold Electronic Arts, Scopely and ESL FACEIT Group, with EA's Andrew Wilson running all of it. It still needs regulators' sign-off.
+author: Publius
+slug: ea-folds-into-saudi-savvy-entertainment
+lead: false
+sample: false
+---
+The company that makes Madden, The Sims, Battlefield and EA Sports FC is about to get a new parent company. Same owner, though.
+
+On Wednesday, December 16, Saudi Arabia's Public Investment Fund (PIF) announced Savvy Entertainment, which it calls "the next chapter" of Savvy Games Group, the games company PIF founded in 2021 [1]. The plan would put Electronic Arts in one portfolio with Scopely, the maker of Monopoly Go and Pokémon Go, and ESL FACEIT Group, the esports company [1][2]. EA CEO Andrew Wilson becomes CEO of Savvy Entertainment and keeps his EA job. EA's CFO, Stuart Canfield, takes the same dual role [1][2].
+
+**What it is and isn't.** PIF calls this a "proposed reorganization." It says the portfolio "will expand in phases as regulatory, legal, structural and operational milestones are achieved" [1]. Variety reported the deal is subject to regulatory approval, and that Silver Lake's and Affinity Partners' stakes in EA stay the same [2]. PIF says its companies "will continue to operate with their own creative identities and operating autonomy within the applicable governance arrangements" [1]. The announcement doesn't say what those arrangements are, and it names no changes to any EA game, service or account [1].
+
+**How we got here.** EA went private in August in a $55 billion leveraged buyout led by PIF, with Silver Lake and Jared Kushner's Affinity Partners as minority investors [2][3]. Variety reported PIF took more than 93 percent of EA in that deal [2]. Game Developer reported it was the largest leveraged buyout in history and left EA with $20 billion in debt [3]. After the deal closed, Variety reported, EA cut about 3 percent of its roughly 14,500 staff and shut down BioWare, the studio behind Mass Effect [2]. Savvy's former CEO, Brian Ward, stepped down soon after the buyout closed [3]. Variety noted that the Financial Times first reported the merger talks last week [2].
+
+**The warning already on file.** On October 14, 2025, Sens. Richard Blumenthal (D-Conn.) and Elizabeth Warren (D-Mass.) wrote to Treasury Secretary Scott Bessent, who chairs the Committee on Foreign Investment in the United States (CFIUS), asking for "searching scrutiny" of the deal [4][5]. They called PIF "a strategic arm of the Saudi government." They said EA collects data on a user base of at least 700 million people, and warned that a foreign government could get access to it [5]. They also pointed to Kushner. They wrote that his firm had received a $2 billion PIF investment "over the objections of the PIF's own investment screening board," and that the buyers were "betting $1 billion" (the deal's termination fee) "that Mr. Kushner can deliver the Trump Administration's regulatory approvals" [5]. That's what the senators said. The buyout closed anyway [2][3].
+
+PIF itself says why it's doing this. The fund calls entertainment and sports "key areas of strategic focus" and says the move fits its 2026–2030 strategy and its goal of driving "the economic transformation of Saudi Arabia" [1].
+
+**Commentary.** Let's be fair to the Saudis: they paid for EA with real money, and in a free market, an owner gets to reorganize what it owns. The problem is the owner. PIF is not a fund of private investors. It's the treasury of a foreign monarchy, and its own statement says the goal is Saudi national strategy [1]. Hamilton warned in Federalist No. 68 about "the desire in foreign powers to gain an improper ascendant in our councils." Kushner's place in the deal is exactly that problem. When the President's son-in-law sits on the buyer's side and the President's Treasury Department signs off, nobody can be sure the review was clean. Saudi Arabia is a business partner, not a treaty ally. Americans who buy Madden should know who owns it now, and who decides what gets made next.
+
+Sources:
+1. PIF announces Savvy Entertainment with Andrew Wilson named Chief Executive Officer | Public Investment Fund (press release) | https://www.pif.gov.sa/en/news-and-insights/press-releases/2026/pif-announces-savvy-entertainment-with-andrew-wilson-named-chief-executive-officer/ | Primary: Dec. 16 announcement, portfolio, Wilson/Canfield roles, "proposed reorganization," phased expansion, autonomy language, PIF strategy quotes
+2. Electronic Arts to Join Saudi Arabia's Savvy Games Group Under New Company Savvy Entertainment | Variety | https://variety.com/2026/gaming/news/electronic-arts-savvy-games-merger-andrew-wilson-ceo-1236976095/ | 93%+ PIF stake, $55B August buyout, Silver Lake/Affinity stakes unchanged, 3% layoffs, BioWare closure, FT first report, regulatory approval
+3. Savvy Games Group and Electronic Arts officially merge, with Andrew Wilson as CEO | Game Developer | https://www.gamedeveloper.com/business/saudi-arabia-s-public-investment-fund-officially-merges-savvy-games-group-with-electronic-arts | Largest LBO, $20B debt, Brian Ward departure, regulatory approval pending, earlier lawmaker concerns
+4. Blumenthal & Warren Sound Alarm on Acquisition of American Video Game Producer by Saudi Arabia's Sovereign Wealth Fund & Jared Kushner's Investment Firm | Office of Sen. Richard Blumenthal | https://www.blumenthal.senate.gov/newsroom/press/release/blumenthal-and-warren-sound-alarm-on-acquisition-of-american-video-game-producer-by-saudi-arabias-sovereign-wealth-fund_jared-kushners-investment-firm | Oct. 14, 2025 letters to Bessent and Wilson; senators' quotes
+5. Letter from Sens. Blumenthal and Warren to Secretary Bessent re: Electronic Arts | Senate Homeland Security & Governmental Affairs Committee | https://www.hsgac.senate.gov/wp-content/uploads/2025-10-14-Letter-from-Blumenthal-and-Warren-to-Secretary-Bessent-re-Electronic-Arts.pdf | Primary letter: "searching scrutiny," "strategic arm," 700 million users, $2B Kushner investment, $1B termination fee
+
+Evidence:
+- quote: Savvy Entertainment's portfolio will expand in phases as regulatory, legal, structural and operational milestones are achieved. — PIF, Dec. 16, 2026
+- quote: the three investors appear to be betting $1 billion that Mr. Kushner can deliver the Trump Administration's regulatory approvals — Sens. Blumenthal and Warren, Oct. 14, 2025
