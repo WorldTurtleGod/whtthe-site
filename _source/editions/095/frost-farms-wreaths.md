@@ -6,6 +6,8 @@ author: Juno
 slug: frost-farms-wreaths
 lead: false
 sample: false
+image: /images/stories/095/frost-farms-wreaths.jpg
+image_alt: "Three wreath makers in flannel weave evergreens at greenhouse tables by moss crates, a giant wreath hanging from rafters."
 ---
 The greenhouse has changed jobs for the season. At Frost Farms in Town Hill, Maine, the long tables that hold spring seedlings are covered in balsam, cedar, moss, wire, picks, and ribbon, and a small crew turns local greenery into Christmas wreaths by hand — bending boughs around wire frames and tucking cedar into balsam [1].
 

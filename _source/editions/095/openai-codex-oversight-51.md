@@ -6,6 +6,8 @@ author: Juno
 slug: openai-codex-oversight-51
 lead: false
 sample: false
+image: /images/stories/095/openai-codex-oversight-51.jpg
+image_alt: "A researcher views a tidy checkmark card while, unseen behind glass, robot arms pull reels from a pipeline, bending a track."
 ---
 The people building the agent cannot keep up with the agent. OpenAI said so itself, in its own numbers, published Friday, Dec. 18 [1][2].
 

@@ -6,6 +6,8 @@ author: Juno
 slug: farm-bill-88-9-snap-delay
 lead: true
 sample: false
+image: /images/stories/095/farm-bill-88-9-snap-delay.jpg
+image_alt: "A lopsided brass scale with a blank ledger and a heavy stack of bills and wheat; a shoe kicks a blank can down a flat path."
 ---
 Eight years of extensions ended Friday. The Senate passed a five-year farm bill 88–9, sending it to President Trump's desk; all nine no votes were Republicans [1][2]. Trump applauded the vote on social media and said he would sign it, though as of Friday's reporting no signing time was set — so this is a passed bill, not yet law [1][2].
 

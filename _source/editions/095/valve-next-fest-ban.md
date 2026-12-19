@@ -6,6 +6,8 @@ author: Juno
 slug: valve-next-fest-ban
 lead: false
 sample: false
+image: /images/stories/095/valve-next-fest-ban.jpg
+image_alt: "A shuttered, padlocked storefront hides a conveyor jammed with blank cartridges as indie devs set up a lit demo tent."
 ---
 First Valve cancelled the show. Now it has banned the understudies.
 
