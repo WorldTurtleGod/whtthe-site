@@ -6,6 +6,8 @@ author: Juno
 slug: watkins-28-day-calendar
 lead: false
 sample: false
+image: /images/stories/096/watkins-28-day-calendar.jpg
+image_alt: "Blank calendar grid: tug at night with engineer in a lit porthole; sunlit kitchen, girl, birthday cake and reaching hand."
 ---
 Every year, Kevin and Kate Watkins ask their 12-year-old daughter Lauren a question most children never face: would she rather have her dad home for Christmas or for her birthday? Every year, Lauren chooses her birthday — July 20 — and the family plans the work rotation around it [1]. That is the Watkins calendar, as Rob Alway reported it Oct. 30 for the Great Lakes Boat Blog; this profile prints the rotation as reported then, not a claim about where Kevin is this Christmas week.
 

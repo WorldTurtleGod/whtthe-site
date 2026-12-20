@@ -6,6 +6,8 @@ author: Juno
 slug: dispatch-uncensored-switch
 lead: false
 sample: false
+image: /images/stories/096/dispatch-uncensored-switch.jpg
+image_alt: "Black censor strips peel off a handheld game console showing a caped hero leaping over a skyline; controller, blank calendar."
 ---
 For nearly a year, the Switch version of Dispatch was the censored one. That is ending — and Nintendo, not the developer, made the call.
 
@@ -15,7 +17,7 @@ AdHoc's statement, in full on the key point: "Big day for Nintendo Switch 1 & 2 
 
 There is no firm release date. "We only just got word, and we're sharing it before we have a firm date because we know how important this update is for the players and the studio alike," AdHoc said, adding: "Once we're back from the holidays, we'll work with Nintendo to push this update live to Switch 1 & 2 players as soon as we can" [1][2]. Any January or February date you see elsewhere is speculation, not AdHoc's word.
 
-The backstory players lived through: Dispatch launched episodically in October–November 2025 to critical acclaim, and the Switch and Switch 2 versions arrived in January 2026 heavily censored under Nintendo's content criteria, drawing fan criticism [2]. The cuts included nudity scenes, rude gestures, and muted audio in one episode's dream sequence, with scenes initially covered by black boxes [2]. A June 2026 DLC uncensored some content and let players pick censor styles, but the Nintendo versions stayed partially censored [1][2]. Even after the update, players who want the censor option keep it [2].
+The backstory players lived through: Dispatch launched episodically in October–November 2025 to critical acclaim, and the Switch and Switch 2 versions arrived in January 2026 heavily censored under Nintendo's content criteria, drawing fan criticism [2]. The cuts included nudity scenes, rude gestures, and muted audio in one episode's dream sequence, with scenes initially covered by black boxes [2]. A June 2026 DLC, the "HR Violations Pack," uncensored some content and let players pick censor styles, but the Nintendo versions stayed partially censored [1][2]. Even after the update, players who want the censor option keep it [2].
 
 Why Nintendo reversed is not explained in the reporting, and this paper won't invent a motive. What is documented is the sequence: players got the cut version, complained for a year, and the platform holder came to the developer — not the other way around.
 

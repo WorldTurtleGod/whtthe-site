@@ -6,6 +6,8 @@ author: Juno
 slug: senate-702-revival-3am
 lead: true
 sample: false
+image: /images/stories/096/senate-702-revival-3am.jpg
+image_alt: "At night a listening dish casts a net over sleeping homes, catching envelopes and phones; gavel and blank seal sit aside."
 ---
 Congress does its most honest work at 3 a.m., when nobody is watching. Early Sunday, Dec. 20, the Senate voted 73–25 to give final approval to a short-term renewal of Section 702 of the Foreign Intelligence Surveillance Act, sending it to President Trump [1]. The roll call, Vote 339, was taken at 3:01 a.m. ET on concurring in the House amendment to S. 1353, with two senators not voting [2]. The House had already passed it 333–88 [1]. As of Sunday's reporting the bill was on its way to Trump — passed, not yet signed, so not yet law [1].
 

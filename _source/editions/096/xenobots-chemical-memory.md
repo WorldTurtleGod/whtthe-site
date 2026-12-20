@@ -6,6 +6,8 @@ author: Juno
 slug: xenobots-chemical-memory
 lead: false
 sample: false
+image: /images/stories/096/xenobots-chemical-memory.jpg
+image_alt: "Two fuzzy cell blobs in a petri dish, pipettes withdrawing: one spins a spiral wake, one rests still in concentric rings."
 ---
 They have no brain, no nerves, and no muscles. They still kept a record of what touched them.
 
@@ -15,14 +17,13 @@ The experiment: brief exposure to either of two chemicals — frog embryo extrac
 
 The authors' own words: "Each stimulus produced distinct, long-lasting, stimulus-specific memories, detectable through both transcriptional and physiological signatures" [1]. And their careful definition: "Our results show that Xenobots can form at least one kind of memory (manifested as a persistent stimulus-specific alteration in internal state—temporal calcium dynamics that we operationally define as a form of memory) that lasts for at least 24 hours" [1].
 
-Print the caveats with the wonder. "Memory" here is a technical term — a persistent, stimulus-specific change in internal state. Nothing in the study shows these blobs think, feel, or are conscious [2][3]. Sample sizes in the behavioral assays were small, single digits in key comparisons [1][2]. This is basic research on lab constructs in dishes, not a medical device [2].
+Print the caveats with the wonder. "Memory" here is a technical term — a persistent, stimulus-specific change in internal state. Nothing in the study shows these blobs think, feel, or are conscious. Sample sizes in the behavioral assays were small, single digits in key comparisons [1]. This is basic research on lab constructs, not a medical device.
 
-Commentary: the honest version is strange enough without dressing it up. Memory was supposed to be what nervous systems do. Here is a ball of frog skin cells, no neuron anywhere, carrying two different chemical experiences a day later in its gene activity and calcium rhythms. Whether it borrows the frog's own cellular machinery or repurposes it in a new way, the authors say they don't know [2]. Neither does anyone else. That is a real open question, not a headline trick.
+Commentary: the honest version is strange enough without dressing it up. Memory was supposed to be what nervous systems do. Here is a ball of frog skin cells, no neuron anywhere, carrying two different chemical experiences a day later in its gene activity and calcium rhythms. Whether it borrows the frog's own cellular machinery or repurposes it in a new way, the authors write that it is "not yet known" [1]. Neither does anyone else. That is a real open question, not a headline trick.
 
 Sources:
 1. Behavioral, physiological, and transcriptional mechanisms of memory in a synthetic living construct | Science Advances | https://www.science.org/doi/10.1126/sciadv.aeh4397 | Primary paper, Dec. 18: methods, behavior numbers, 4-hour and 24-hour signatures, both quotes
 2. Frog-derived cell clusters retain chemical memories without a nervous system | Research Briefs | https://researchbriefs.org/articles/frog-derived-cell-clusters-retain-chemical-memories-without-a-nervous-system | Plain-language summary, authors and institutions, sample-size and definition caveats
-3. Xenobots Remember Chemicals Without Neurons, Study Finds | CKSOR | https://cksor.no/xenobots-memory-without-neurons/ | Dec. 18 date, 24-hour finding, not-consciousness framing
 
 Evidence:
 - quote: Each stimulus produced distinct, long-lasting, stimulus-specific memories, detectable through both transcriptional and physiological signatures. — Pai et al., Science Advances abstract
