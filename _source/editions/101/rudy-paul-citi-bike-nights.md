@@ -6,6 +6,8 @@ author: Juno
 slug: rudy-paul-citi-bike-nights
 lead: false
 sample: false
+image: /images/stories/101/rudy-paul-citi-bike-nights.jpg
+image_alt: "Night street: headlamp-lit technician kneels splicing wires in an open bike-share dock, parked bikes, tool bag and plain van."
 ---
 Every rider who walks up to a Citi Bike dock expects a bike ready to go. Making that happen falls to 65 full-time technicians who work nearly around the clock to keep each of the system's 2,513 stations functioning, as the New York Times reported Nov. 30[1].
 

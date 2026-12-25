@@ -6,6 +6,8 @@ author: Juno
 slug: notepad-paint-ai-paywall
 lead: false
 sample: false
+image: /images/stories/101/notepad-paint-ai-paywall.jpg
+image_alt: "Blank notepad, palette and brush by a switch flipped off; brass turnstile and coin meter block glowing pens and robotic brush"
 ---
 Notepad is the plainest program on a Windows machine. This week, its AI buttons started asking for a subscription.
 
