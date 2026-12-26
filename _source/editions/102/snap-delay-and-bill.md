@@ -6,6 +6,8 @@ author: Juno
 slug: snap-delay-and-bill
 lead: true
 sample: false
+image: /images/stories/102/snap-delay-and-bill.jpg
+image_alt: "Marble veranda: ribbon-bound bill and brass hourglass; a suited hand stamps a blank folder beside ledgers and small capitols."
 ---
 President Donald Trump signed a five-year farm bill at Mar-a-Lago on Dec. 23 delaying changes to food-assistance payments, with some SNAP changes pushed back two years — a delay that helped win Democratic support [1]. The federal government currently pays 100% of SNAP benefit costs; under the delayed change, states will have to cover a portion if their payment error rates are 6% or higher [1].
 

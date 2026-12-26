@@ -7,7 +7,7 @@ slug: santa-suited-driver-arrested-dui-north-bend-snow-crash
 lead: false
 sample: false
 image: /images/stories/102/santa-suited-driver-arrested-dui-north-bend-snow-crash.jpg
-image_alt: "On a snowy night road behind a two-car wreck and flashing patrol cruiser, a deputy shines a flashlight on an unrolled blank scroll beside a handcuffed man in a full Santa suit."
+image_alt: "Deputy and a handcuffed man in a Santa suit stand by a snowy two-car crash, patrol car behind, blank scroll in the snow."
 ---
 
 King County sheriff's deputies in Washington state had to put St. Nick in handcuffs this week after a driver wearing a full Santa Claus outfit — red jacket, beard and fake belly — allegedly swerved across snowy lanes and crashed a Jeep into oncoming traffic. [1][2][3]

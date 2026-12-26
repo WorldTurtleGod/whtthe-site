@@ -7,7 +7,7 @@ slug: switch-2-nears-7-million-japan-rhythm-heaven-groove
 lead: false
 sample: false
 image: /images/stories/102/switch-2-nears-7-million-japan-rhythm-heaven-groove.jpg
-image_alt: "Inside a lantern-lit Japanese game shop at dusk, a towering stack of handheld consoles dwarfs a smaller stack beside a stepped podium topped with a game box surrounded by musical notes and drums."
+image_alt: "Lantern-lit game shop with shelves of blank boxes, a tall stack of handhelds, and a blank console on a stepped podium."
 ---
 
 Nintendo's Switch 2 is on the doorstep of seven million units sold in Japan alone, capping a pre-Christmas week in which Nintendo hardware and boxed games nearly swept the country's retail charts off the board. [1][2]

@@ -6,6 +6,8 @@ author: Juno
 slug: owl-misses-chihuahua
 lead: false
 sample: false
+image: /images/stories/102/owl-misses-chihuahua.jpg
+image_alt: "Wide-eyed owl wedged in an emblem-free SUV grille, a tiny Chihuahua standing proud, firefighters approaching with shears."
 ---
 A barred owl in Newnan, Georgia, swooped at a Chihuahua in a driveway on Sunday, missed, and flew headfirst into a parked SUV's front grille, becoming wedged there; the Chihuahua escaped unharmed [1][2]. Firefighters cut out a piece of the grille to free the owl, and Georgia Department of Natural Resources personnel secured it [1][2]. Georgia Wildlife Network volunteer Alice drove from Columbus to help, and the owl was transported back to Columbus for treatment at Savage Hart Wildlife [1][2].
 

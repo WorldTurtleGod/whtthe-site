@@ -7,7 +7,7 @@ slug: jwst-spots-the-bazaar-early-galaxy-cluster-core
 lead: false
 sample: false
 image: /images/stories/102/jwst-spots-the-bazaar-early-galaxy-cluster-core.jpg
-image_alt: "The James Webb Space Telescope's hexagonal gold mirror faces five diverse galaxies crowded inside a luminous ring beneath striped bazaar-style canopy awnings in deep space."
+image_alt: "Webb telescope faces a cluster of early galaxies gathered under striped market-stall awnings in a starry sky."
 ---
 
 Astronomers using the James Webb Space Telescope have caught a rare snapshot of cosmic construction in progress: a tightly packed group of five galaxies seen just 1.7 billion years after the Big Bang that appears to be merging into one of the universe's largest galactic cores. [1][2]

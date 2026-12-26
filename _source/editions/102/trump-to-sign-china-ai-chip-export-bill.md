@@ -7,7 +7,7 @@ slug: trump-to-sign-china-ai-chip-export-bill
 lead: false
 sample: false
 image: /images/stories/102/trump-to-sign-china-ai-chip-export-bill.jpg
-image_alt: "A fountain pen rests on a stack of bills opposite a chained crate of microchips blocked by a striped barrier gate, with the Capitol dome and a loaded container ship on the dusk horizon."
+image_alt: "Blank papers and a fountain pen beside a chained crate of chips under a pen-shaped shadow, Capitol and cargo ship behind."
 ---
 
 President Donald Trump said Thursday he will sign sweeping congressional legislation restricting exports of advanced American artificial intelligence chips to China, backing down from days of veto threats even as he warned the bill could cause serious economic damage. [2][3][4]

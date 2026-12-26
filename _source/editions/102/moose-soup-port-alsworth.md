@@ -6,6 +6,8 @@ author: Juno
 slug: moose-soup-port-alsworth
 lead: false
 sample: false
+image: /images/stories/102/moose-soup-port-alsworth.jpg
+image_alt: "Cook ladles soup as a helper slices bread beside baked salmon, snowy spruces outside, coolers by the back door."
 ---
 This is a working-life profile as reported Nov. 26 by the Anchorage Daily News, with district records checked Dec. 1 by The Last Frontier Report [1][2]. Lisa Rivas is the cook at Tanalian School in Port Alsworth, on the eastern shore of Lake Clark, and feeds students with whatever the kitchen has on hand, often meat donated by the community [2]. She mostly cooks donated moose and salmon, stretching what she has; her cheesy salmon — described as a salmon Olympia — is probably the favorite, and salmon spread on pilot bread is a hit [2].
 
@@ -18,7 +20,7 @@ Rivas moved to Port Alsworth from Montana nearly two decades ago, began as a sub
 Washington's program covered less than half the cost and the district walked away from its share. The village did not walk away from its kids. It brought moose.
 
 Sources:
-1. In remote Port Alsworth, the school cook adapts to feeding students with fewer resources | Anchorage Daily News | https://www.diningandcooking.com/2905948/in-remote-port-alsworth-the-school-cook-adapts-to-feeding-students-with-fewer-resources/ | Nov. 26 profile of Rivas, dishes, tournament meals, background — read via mirror; personal detail single-source
+1. In remote Port Alsworth, the school cook adapts to feeding students with fewer resources | Anchorage Daily News | https://www.adn.com/alaska-news/education/2026/11/26/in-remote-port-alsworth-the-school-cook-adapts-to-feeding-students-with-fewer-resources/ | Nov. 26 profile of Rivas, dishes, tournament meals, background; personal detail single-source
 2. Port Alsworth school cook feeds students on donations | The Last Frontier Report | https://www.thelastfrontierreport.com/stories/tanalian-school-cook-port-alsworth-community-meals | Dec. 1 records check: community model since early 2025, site-by-site status, $430,000 estimate and 44.8 percent USDA coverage, donations, exact quotes as reported
 
 Evidence:

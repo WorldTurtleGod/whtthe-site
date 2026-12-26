@@ -7,7 +7,7 @@ slug: microsoft-hacker-spent-30-dollars-ai-attack-25-banks
 lead: false
 sample: false
 image: /images/stories/102/microsoft-hacker-spent-30-dollars-ai-attack-25-banks.jpg
-image_alt: "An open server rack spills blank chat bubbles and pages onto the floor as a line of small robots marches toward three classical bank buildings; a coffee mug and four coins sit on a desk."
+image_alt: "Open server spills blank chat bubbles and papers as small robots march toward columned banks; coffee and plain coins nearby."
 ---
 
 An attacker pointed teams of autonomous AI agents at 25 financial-institution web addresses around the world for nearly five straight days — and the whole AI bill came to about $30, according to Microsoft Security Research. [1][2]

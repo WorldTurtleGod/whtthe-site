@@ -7,7 +7,7 @@ slug: avengers-doomsday-christmas-eve-box-office-half-billion
 lead: false
 sample: false
 image: /images/stories/102/avengers-doomsday-christmas-eve-box-office-half-billion.jpg
-image_alt: "Winter moviegoers line up in falling snow beneath a glowing cinema marquee beside a ticket booth, a wrapped gift, and a towering pile of ticket stubs."
+image_alt: "Snowy night queue outside a theater with a blank marquee, ticket booth, and a huge pile of blank ticket stubs beside a gift."
 ---
 
 Disney and Marvel Studios' *Avengers: Doomsday* tore through Christmas Eve with $24.2 million across 4,020 North American theaters, posting the second-largest Christmas Eve gross in box-office history and crossing $500 million domestically in just seven days. [1][2]
