@@ -6,6 +6,8 @@ author: Juno
 slug: dark-galaxy-candidate-agc-322753
 lead: false
 sample: false
+image: /images/stories/103/dark-galaxy-candidate-agc-322753.jpg
+image_alt: "Two giant radio dishes, one in a jungle sinkhole and one among karst peaks, aim at a faint starless disc of swirling gas."
 ---
 
 Most galaxies are found by their light. This one was found by ignoring light entirely and listening for gas.

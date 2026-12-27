@@ -5,9 +5,9 @@ dek: The Dominican Republic confiscated 70,200 gallons of diesel tied to a ship 
 author: Publius
 slug: dominican-republic-seizes-cuba-bound-diesel-us-agents
 lead: false
+sample: false
 image: /images/stories/103/dominican-republic-seizes-cuba-bound-diesel-us-agents.jpg
 image_alt: "Dusk port: uniformed figures guard roped fuel drums and a broken-seal container; a dim island and naval silhouette offshore."
-sample: false
 ---
 
 Two U.S. federal agencies helped a Caribbean government seize diesel headed for Cuba on Saturday, the latest turn in Washington's pressure campaign against the island. [1][2]

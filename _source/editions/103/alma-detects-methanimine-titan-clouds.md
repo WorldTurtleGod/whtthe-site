@@ -5,9 +5,9 @@ dek: Radio telescopes in Chile confirmed methanimine — a molecule tied to amin
 author: Publius
 slug: alma-detects-methanimine-titan-clouds
 lead: false
+sample: false
 image: /images/stories/103/alma-detects-methanimine-titan-clouds.jpg
 image_alt: "Radio dishes on a night plateau face Saturn and a cloudy orange moon holding a glowing molecule, signal waves descending."
-sample: false
 ---
 
 Astronomers using the Atacama Large Millimeter/submillimeter Array in Chile have made the first definitive detection of methanimine (CH2NH) in the atmosphere of Titan, Saturn's largest moon. [1][2]

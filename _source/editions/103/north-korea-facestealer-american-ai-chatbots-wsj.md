@@ -5,9 +5,9 @@ dek: A Wall Street Journal investigation says operatives in the FBI's "FaceSteal
 author: Publius
 slug: north-korea-facestealer-american-ai-chatbots-wsj
 lead: false
+sample: false
 image: /images/stories/103/north-korea-facestealer-american-ai-chatbots-wsj.jpg
 image_alt: "Hooded figure types at a dark desk among blank chat bubbles, a smiling mask, server-rack cables, and scattered blank folders."
-sample: false
 ---
 
 North Korean hackers used American AI chatbots to help steal faces, files and crypto, the Wall Street Journal reported. The FBI calls the operation "FaceStealer" and says it has led to the theft of more than $400 million in cryptocurrency. [1][2]

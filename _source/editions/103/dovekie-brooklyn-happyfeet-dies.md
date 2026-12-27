@@ -5,9 +5,9 @@ dek: A dovekie crash-landed on a Brooklyn street on Christmas Eve, mistaking wet
 author: Publius
 slug: dovekie-brooklyn-happyfeet-dies
 lead: false
+sample: false
 image: /images/stories/103/dovekie-brooklyn-happyfeet-dies.jpg
 image_alt: "Small black-and-white seabird on a rainy Brooklyn sidewalk, reflected like a penguin, beside a crouching person and carrier."
-sample: false
 ---
 
 A black-and-white Arctic seabird that crash-landed on a Brooklyn street on Christmas Eve and briefly looked like a lost penguin is dead. [1][2]

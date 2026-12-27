@@ -5,9 +5,9 @@ dek: HBO's new Harry Potter series became the first streaming-only show to crack
 author: Publius
 slug: harry-potter-hbo-27-million-uk-christmas-day
 lead: false
+sample: false
 image: /images/stories/103/harry-potter-hbo-27-million-uk-christmas-day.jpg
 image_alt: "Family watches a starry castle on a large TV in a Christmas living room, beside a dusty old TV topped with a paper crown."
-sample: false
 ---
 
 More than 2.7 million people in the UK watched the first episode of HBO's new Harry Potter series on its first day of streaming, Christmas Day, BBC News reported. [1] The figure comes from Barb, the organisation that compiles UK TV and streaming ratings. [1][2]

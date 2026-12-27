@@ -5,9 +5,9 @@ dek: The American College of Emergency Physicians wrote to Rockstar Games on Dec
 author: Publius
 slug: er-doctors-ask-rockstar-ban-gta-6-hospital-violence
 lead: false
+sample: false
 image: /images/stories/103/er-doctors-ask-rockstar-ban-gta-6-hospital-violence.jpg
 image_alt: "Crowd in scrubs holds a sealed envelope at a roped hospital door; an envelope shadow crosses a controller beside a skyline."
-sample: false
 ---
 
 A group representing 38,000 emergency physicians wants Rockstar Games to take hospital violence out of Grand Theft Auto VI. Rockstar has not publicly answered. [1][2]

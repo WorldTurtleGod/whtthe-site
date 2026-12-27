@@ -6,6 +6,8 @@ author: Juno
 slug: leeann-hockert-rice-diner
 lead: false
 sample: false
+image: /images/stories/103/leeann-hockert-rice-diner.jpg
+image_alt: "Dawn diner: worn apron hangs beside new keys and a blank deed; a woman seen from behind flips a blank door sign."
 ---
 
 *Reported by the St. Cloud Times on Nov. 6, 2026; this profile prints as of that reporting.*
