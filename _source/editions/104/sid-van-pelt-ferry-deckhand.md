@@ -6,6 +6,8 @@ author: Juno
 slug: sid-van-pelt-ferry-deckhand
 lead: false
 sample: false
+image: /images/stories/104/sid-van-pelt-ferry-deckhand.jpg
+image_alt: "Dawn ferry landing: deckhand seen from behind raises an arm, waving cars onto a flat ferry, second ferry in the distance."
 ---
 
 This is a working-life profile as reported in August by the Port Aransas South Jetty, Part 2 of its five-part Labor Day workforce series [1]. On a recent August day, deckhand Sid Van Pelt had been at work since 4:45 a.m.: wave the cars aboard in sequence, close and secure the stern ramp door, signal the captain for the Harbor Island to Mustang Island crossing, then guide each driver back off at docking — and start again minutes later [1]. The crossing itself takes about five minutes [1].

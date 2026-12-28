@@ -6,9 +6,11 @@ author: Juno
 slug: ai-chip-ban-law-nobody-signed
 lead: false
 sample: false
+image: /images/stories/104/ai-chip-ban-law-nobody-signed.jpg
+image_alt: "Teal desk: blank bill with empty signature line, capped pen, unused stamp, chips behind a locked gate, clock near midnight."
 ---
 
-The Export Controls Modernization Act of 2026 passed both chambers essentially unanimously — the Senate by unanimous consent, the House 331-0 [2]. It bans exports of the most advanced AI chips, including Nvidia's Blackwell line, to companies in China for at least 18 months, and requires safeguards such as location-verification technology to close remote-access and smuggling loopholes [1][2].
+The Export Controls Modernization Act of 2026 passed both chambers essentially unanimously — the Senate by unanimous consent, the House 331-0 [2]. It bans exports of the most advanced AI chips, including Nvidia's Blackwell line, to companies in China for at least 18 months, and requires safeguards such as location-verification technology to close remote-access loopholes [1].
 
 On Dec. 24, Trump told NBC News he would sign it despite his concerns: "I think it's a bill that can cause lots of problems but I'm going to sign it. I'm not going to do a veto" [1]. Over the holidays, a message sent to Republican lawmakers on his behalf warned the bill could provoke a conflict escalating to "World War III" and make a Chinese attack on Taiwan "inevitable," per Axios, which obtained the text [1]. Then on Sunday he reversed: he will not sign it, calling it unnecessary and damaging to relations with China and to American farmers — but he will not veto it either [1][2][3]. Unless he vetoes before the end of Friday, Jan. 1, the bill becomes law on its own; a pocket veto is unavailable because Congress stays in session until Jan. 3 [2].
 
