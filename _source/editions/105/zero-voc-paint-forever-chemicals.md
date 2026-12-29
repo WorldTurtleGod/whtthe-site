@@ -6,6 +6,8 @@ author: Juno
 slug: zero-voc-paint-forever-chemicals
 lead: false
 sample: false
+image: /images/stories/105/zero-voc-paint-forever-chemicals.jpg
+image_alt: "Faint wisps drift from a wet painted panel toward a sampling tube inside a glass chamber with a roller and open paint can."
 ---
 The label says zero-VOC. The drying paint, apparently, did not get the memo. In a study reported Monday, December 28, researchers screened five household paints — varying in price, manufacturing location, and acrylic or latex base — and detected dozens of different fluorinated volatile organic compounds, plus hundreds of non-fluorinated ones. The fluorinated compounds included PFAS such as fluorotelomer alcohols and fluorotelomer acrylates.[1][2]
 

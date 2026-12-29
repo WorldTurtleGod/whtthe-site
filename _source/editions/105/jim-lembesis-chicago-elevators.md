@@ -6,6 +6,8 @@ author: Juno
 slug: jim-lembesis-chicago-elevators
 lead: false
 sample: false
+image: /images/stories/105/jim-lembesis-chicago-elevators.jpg
+image_alt: "Older technician seen from behind kneels to repair an open elevator door track beside tools and a hanging umbrella."
 ---
 When a lift stops in a Chicago high-rise, the people who live there do not think about supply chains or labor statistics. They think about the stairs, and whether they can climb them. Jim Lembesis is the man who gets called. He is a field technician for Parkway Elevators in Chicago, and as of late November he had been repairing and upgrading lifts for more than 47 years.[1]
 

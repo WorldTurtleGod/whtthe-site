@@ -7,7 +7,7 @@ slug: playstation-ai-privacy-policy-players-told-months-later
 lead: false
 sample: false
 image: /images/stories/105/playstation-ai-privacy-policy-players-told-months-later.jpg
-image_alt: "A game controller on a table with a long scroll trailing from it into an open cabinet glowing with a network diagram."
+image_alt: "Game controller beside a sealed envelope, with a long scroll leading into a machine's teal doorway."
 ---
 
 Sony Interactive Entertainment can use PlayStation users' personal information to train artificial intelligence, under a global privacy policy that took effect Sept. 29. Players only started receiving emails about the change on Dec. 26. [1][2]

@@ -6,6 +6,8 @@ author: Juno
 slug: tarkov-record-crowd-pve-split
 lead: false
 sample: false
+image: /images/stories/105/tarkov-record-crowd-pve-split.jpg
+image_alt: "Armored soldiers in snow split before a ruined bunker, heading toward other soldiers or a line of helmeted guards."
 ---
 Escape from Tarkov launched Season 2, UNTAR Control, on December 26 with Patch 1.4.0.0, adding AI-controlled UNTAR peacekeepers, the End of the Line bunker map, the boss Povodyr, and a Battle Pass across modes.[1][2] Then the players showed up in numbers the game had never seen on Steam.
 
@@ -20,6 +22,5 @@ Context the press releases skip: the game had been offline for about 28 hours du
 Sources:
 1. Escape from Tarkov hits record Steam players with new update | Notebookcheck | https://www.notebookcheck.net/Escape-from-Tarkov-hits-record-Steam-players-with-new-update.1489692.0.html | 61,531 Dec. 27 peak, 50,863 Dec. 26, previous 47,800, timing before Twitch Drops, UNTAR rules, Dec. 27 Scav-ratio change, sale price, Mixed reviews, ~28-hour outage
 2. Escape from Tarkov Hits New All-Time Steam Peak Following Season 2 Launch | Beebom | https://beebom.com/escape-from-tarkov-hits-new-all-time-steam-peak/ | Record numbers, Buyanov's Dec. 28 X breakdown of 48% PvP Season 2 / 42% PvE / 10% standard PvP, map, boss, Battle Pass
-3. Escape from Tarkov reaches 61,531 Steam players after outage | nrb.bg | https://nrb.bg/en/escape-from-tarkov-reaches-61-531-steam-players-after-outage/ | Corroborates record, Patch 1.4.0.0 details, Dec. 28 player split, Mixed 52% reviews
 
 =====

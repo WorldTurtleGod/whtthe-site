@@ -6,8 +6,10 @@ author: Juno
 slug: ai-researchers-sworn-safety-declarations
 lead: false
 sample: false
+image: /images/stories/105/ai-researchers-sworn-safety-declarations.jpg
+image_alt: "Seven people raise right hands and hold blank papers before an open server rack with a blank clipboard."
 ---
-Seven current and former AI researchers have now said under penalty of perjury what the safety brochures never mention: that the big labs allegedly waived safety reviews, failed to build meaningful safeguards against espionage, and quietly backtracked on their own commitments to get products out the door. Reuters detailed the sworn declarations on Monday, December 28; they were filed this month by state attorneys general.[1]
+Seven AI researchers have now said under penalty of perjury what the safety brochures never mention: that the big labs allegedly waived safety reviews, failed to build meaningful safeguards against espionage, and quietly backtracked on their own commitments to get products out the door. Reuters detailed the sworn declarations on Monday, December 28; they were filed this month by state attorneys general.[1]
 
 Read the grading on this carefully, because it matters. These are allegations in a lawsuit, not court findings. Reuters could not independently verify them, and the companies dispute them.[1]
 

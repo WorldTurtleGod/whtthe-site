@@ -7,7 +7,7 @@ slug: red-cross-deal-trump-library-foundation-donors
 lead: false
 sample: false
 image: /images/stories/105/red-cross-deal-trump-library-foundation-donors.jpg
-image_alt: "A columned stone building facing a white mansion across a plaza, with envelopes flowing toward a locked box and a blank sign."
+image_alt: "Suited silhouettes send envelopes and coins toward a locked teal strongbox before columned buildings."
 ---
 
 The Trump administration's pending sale of the American Red Cross headquarters in Washington to President Donald Trump's presidential library foundation has brought fresh attention to who pays into that foundation, NPR reported Tuesday. [1]

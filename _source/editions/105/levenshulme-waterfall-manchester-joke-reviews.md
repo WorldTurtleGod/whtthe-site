@@ -7,7 +7,7 @@ slug: levenshulme-waterfall-manchester-joke-reviews
 lead: false
 sample: false
 image: /images/stories/105/levenshulme-waterfall-manchester-joke-reviews.jpg
-image_alt: "Tourists with backpacks and a map look at a low stone ledge in a park, under a row of big rating stars."
+image_alt: "Family seen from behind watches a tiny park trickle beneath oversized glowing orange stars."
 ---
 
 Travelers have come from as far as the Netherlands, Spain, Pakistan and Cambodia to see a waterfall in south Manchester that reviewers compare favorably with Victoria Falls. Many found what one visitor called "a puddle," The Guardian reported Tuesday. [1]

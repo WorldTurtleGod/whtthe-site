@@ -7,7 +7,7 @@ slug: anthropic-removes-claude-desktop-umber-finch-device-check
 lead: false
 sample: false
 image: /images/stories/105/anthropic-removes-claude-desktop-umber-finch-device-check.jpg
-image_alt: "A closed laptop on a desk at night, with thin wires running from a small sealed capsule at its hinge to a tiny chip."
+image_alt: "Closed laptop beside a dark capsule sending orange lines to devices, as a teal eraser sweeps them into dust."
 ---
 
 Anthropic has removed an undisclosed component from its Claude Desktop app that gathered information about users' computers, following backlash from people who called it spyware. [1][2]

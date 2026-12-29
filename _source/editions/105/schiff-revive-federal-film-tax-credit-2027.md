@@ -7,7 +7,7 @@ slug: schiff-revive-federal-film-tax-credit-2027
 lead: false
 sample: false
 image: /images/stories/105/schiff-revive-federal-film-tax-credit-2027.jpg
-image_alt: "A hand lifts a clapperboard off a director's chair with a film reel, with the Capitol dome and a cargo ship behind."
+image_alt: "Hand lifts a clapperboard from a director's chair, with the Capitol dome and a departing cargo ship behind."
 ---
 
 Sen. Adam Schiff said Tuesday that he will revive his push for a federal tax credit for film and television production in January, after Congress finished 2026 without passing it. [1][2]

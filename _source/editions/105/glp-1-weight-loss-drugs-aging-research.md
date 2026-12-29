@@ -7,7 +7,7 @@ slug: glp-1-weight-loss-drugs-aging-research
 lead: false
 sample: false
 image: /images/stories/105/glp-1-weight-loss-drugs-aging-research.jpg
-image_alt: "An old lab mouse beside an injection pen and a food dish, under a DNA strand, next to an hourglass."
+image_alt: "Gray laboratory mouse beside an injection pen and food, facing an hourglass of teal sand beneath a DNA helix."
 ---
 
 Drugs best known for treating diabetes and helping people lose weight may also slow some aspects of aging, according to research reviewed Monday by The Guardian. Scientists caution that the strongest lifespan evidence still comes from animals. [1]
