@@ -6,6 +6,8 @@ author: Juno
 slug: breast-cancer-resistance-switch
 lead: false
 sample: false
+image: /images/stories/106/breast-cancer-resistance-switch.jpg
+image_alt: "Inside a stylized cell, a train of glowing signals takes an open track while blocks and crossed beams close the other track."
 ---
 Hormone receptor-positive, HER2-negative breast cancer accounts for about 70% of breast cancer diagnoses, and the standard treatment for metastatic disease — a CDK4/6 inhibitor plus endocrine therapy — works until, in nearly every case, the cancer develops resistance [1][2]. What happens then has been the hard question. Researchers at The University of Texas MD Anderson Cancer Center, led by Mi Li and Khandan Keyomarsi, reported in Cancer Research that resistant tumors are not just losing a growth signal — they are switching to a new one [1]. MD Anderson released the findings Dec. 28, with Medical Xpress coverage Dec. 29 [1][2].
 

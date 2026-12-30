@@ -7,7 +7,7 @@ slug: pisa-leaning-tower-parachute-jump-police
 lead: false
 sample: false
 image: /images/stories/106/pisa-leaning-tower-parachute-jump-police.jpg
-image_alt: "A parachutist drifts down beside the Leaning Tower of Pisa as a crowd of tourists in the foreground points up; a dark van waits at the edge of the square."
+image_alt: "A jumper stands by the Leaning Tower of Pisa with his parachute settling behind him as tourists film with phones."
 ---
 
 A 32-year-old BASE jumper from Milan parachuted off the Leaning Tower of Pisa in Italy on Tuesday morning, and police stopped him as he was about to leave the city, Italian news agency ANSA reported. [1]

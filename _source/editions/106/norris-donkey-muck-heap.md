@@ -6,6 +6,8 @@ author: Juno
 slug: norris-donkey-muck-heap
 lead: false
 sample: false
+image: /images/stories/106/norris-donkey-muck-heap.jpg
+image_alt: "A calm donkey's head sticks out of a muck heap in a winter field, with firefighters carrying shovels and a small digger."
 ---
 On Monday, Dec. 28, Chloe Isles-Black, who runs a mobile farm business in north Wiltshire, England, went to check her animals and noticed Norris the donkey was missing — the others came to the field gate without him [1]. She spotted his ears sticking up from the top of a muck heap, and on the other side found him almost fully submerged, stuck up to his shoulders [1]. Norris had climbed on top of the heap, where a dip had started turning into slurry, and sunk [1].
 
@@ -16,7 +18,7 @@ He escaped with small scratches on his back — Isles-Black thought likely from 
 There is a moral here somewhere about climbing things just because they are there, but Norris is a donkey and has declined to comment. He walked out on his own four feet, which is more dignity than most of us would manage.
 
 Sources:
-1. Donkey stuck up to his shoulders in mud rescued | BBC | https://www.everywherenews.net/news/articles/cxnvvqv52007o | BBC article published Dec. 29: discovery at the gate, ears above the heap, slurry-dip cause, digger and shovels rescue, Norris walking out, scratches, wash, rugs, precautionary medicine, all quotes
+1. Donkey stuck up to his shoulders in mud rescued | BBC News | https://www.bbc.co.uk/news/articles/cxnvvqv52007o | BBC article published Dec. 29: discovery at the gate, ears above the heap, slurry-dip cause, digger and shovels rescue, Norris walking out, scratches, wash, rugs, precautionary medicine, all quotes
 2. Donkey Rescue – Calne | Dorset & Wiltshire Fire and Rescue Service | https://www.dwfire.org.uk/incident/donkey-rescue-calne/ | 10:51 a.m. call, Goatacre near Calne, Calne and Westlea crews, small tools and mechanical digger, vet check, 11:31 a.m. stop message
 
 Evidence:

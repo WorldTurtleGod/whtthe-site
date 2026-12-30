@@ -7,7 +7,7 @@ slug: dune-part-three-china-release-after-dalai-lama-row
 lead: false
 sample: false
 image: /images/stories/106/dune-part-three-china-release-after-dalai-lama-row.jpg
-image_alt: "A small cinema box office stands in a desert at sunset; a poster shows a hooded figure among dunes while four people wait at the ticket window beside a blank notice board."
+image_alt: "Cinema at dusk with a poster of a hooded figure among dunes, a short ticket line, and a dark blank board beside blank slips."
 ---
 
 Dune: Part Three will open in mainland China on Thursday, Dec. 31, as originally planned, an official notice confirmed Tuesday. The notice ended nearly two weeks of uncertainty that began after the film's costume designer said a costume was inspired by the Dalai Lama. [1][2]

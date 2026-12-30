@@ -7,7 +7,7 @@ slug: truth-api-judge-paid-early-access-unconstitutional
 lead: false
 sample: false
 image: /images/stories/106/truth-api-judge-paid-early-access-unconstitutional.jpg
-image_alt: "A silhouetted judge sits at the bench behind a phone on a pedestal; a thick stream of glowing messages flies to briefcases and trading screens on the right while only a few trickle to reporters behind a rope on the left."
+image_alt: "A phone before a judge's bench streams glowing cards to trading terminals, with only a few reaching people behind a rope."
 ---
 
 A federal judge in Manhattan ruled Tuesday that the Trump administration is likely violating the Constitution by letting paying subscribers receive President Donald Trump's government announcements on Truth Social before everyone else. The White House said it will appeal. [1][2]

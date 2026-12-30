@@ -6,6 +6,8 @@ author: Juno
 slug: gemini-code-stolen-christmas
 lead: true
 sample: false
+image: /images/stories/106/gemini-code-stolen-christmas.jpg
+image_alt: "A blank keycard sits in a server-room terminal near a wrapped gift as a shadowy figure walks away carrying glowing shapes."
 ---
 On Dec. 24 and 25, while most of the country was off for Christmas, somebody got inside a Google cloud testing environment that hosts Gemini models and walked out with copies of code from versions of two of them — Gemini 4 Hydrogen and Gemini 4 Carbon [1]. Google disclosed the intrusion on Tuesday, Dec. 29, in a security post, and Alphabet filed a Form 8-K with the SEC the same day under Item 1.05, the item for material cybersecurity incidents [1][2]. Companies do not file that form for trivia.
 

@@ -6,6 +6,8 @@ author: Juno
 slug: lance-thomas-prunedale-blacksmith
 lead: false
 sample: false
+image: /images/stories/106/lance-thomas-prunedale-blacksmith.jpg
+image_alt: "An older blacksmith holds hot metal on an anvil as a student raises a hammer, with a glowing forge and a metal T-Rex."
 ---
 The sound in Lance Thomas's small Prunedale shop is a hammer on hot metal. In the Monterey County Now profile this story is drawn from, 17-year-old Kimathi Mohr-Kamau is on his fifth class, thinning and shaping a piece of metal while Thomas holds it in place — this time learning to make curls and temper the metal into a leaf shape, finishing a leaf hook he will give to his mother [1].
 

@@ -7,7 +7,7 @@ slug: house-ai-hearing-february-tech-ceos-pallone
 lead: false
 sample: false
 image: /images/stories/106/house-ai-hearing-february-tech-ceos-pallone.jpg
-image_alt: "An empty congressional hearing room: a curved dais of empty chairs faces a witness table with five microphones and five empty chairs."
+image_alt: "View from behind five empty witness chairs and microphones facing a raised curved committee dais against a teal wall."
 ---
 
 The heads of five major artificial intelligence companies will testify before the House Energy and Commerce Committee on Feb. 9, 2027, the committee's incoming chairman, Rep. Frank Pallone, D-N.J., announced Tuesday. [1]

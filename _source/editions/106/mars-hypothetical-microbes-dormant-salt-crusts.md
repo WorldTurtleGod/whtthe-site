@@ -7,7 +7,7 @@ slug: mars-hypothetical-microbes-dormant-salt-crusts
 lead: false
 sample: false
 image: /images/stories/106/mars-hypothetical-microbes-dormant-salt-crusts.jpg
-image_alt: "A cutaway of Martian ground: a cracked pale salt crust lets light filter down onto a small cluster of microbe shapes just beneath it, above layered rock and a pocket of brine."
+image_alt: "Cross-section of rusty Martian ground with tiny dormant microbes beneath a salt crust beside a dark teal brine pool."
 ---
 
 If microbes are still alive near the surface of Mars, they probably spend nearly all their time dormant, according to a paper published Tuesday in the journal PNAS Nexus. The paper is a proposal about where and how such life could survive. It does not report finding any. [1][2]
