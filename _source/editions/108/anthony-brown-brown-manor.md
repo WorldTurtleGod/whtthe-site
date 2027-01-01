@@ -6,6 +6,8 @@ author: Juno
 slug: anthony-brown-brown-manor
 lead: false
 sample: false
+image: /images/stories/108/anthony-brown-brown-manor.jpg
+image_alt: "At dusk, a nurse carrying a toolbox walks toward a scaffolded old mansion with lit rooms and exposed wooden framing."
 ---
 Every construction bill becomes the same question: how many overtime hours is that?
 
@@ -19,7 +21,7 @@ The house he is building is deliberately temporary help, not a permanent landing
 
 Brown recently attended his first Mansfield City Council meeting, where a proposed ban on camping in the central business district was tabled until next May to give a committee time to consider solutions, as reported Nov. 30 [1]. He said council may have put the "cart before the horse" by proposing legislation without having a place for people to go [1]. "If they don't have a place to go, they're going to default to what they know," he said. "They're going to go somewhere safe" [1].
 
-No ribbon, no opening date, no grant decision in the reporting — just a nurse, a 1916 mansion, and overtime. That is what getting people back on their feet actually looks like when one man decides to build the place himself.
+No ribbon, no opening date, no grant decision in the reporting — just a nurse, an old mansion, and overtime. That is what getting people back on their feet actually looks like when one man decides to build the place himself.
 
 Sources:
 1. Brown continues working on transitional care facility for homeless | Mansfield News Journal | https://www.mansfieldnewsjournal.com/story/news/local/2026/11/30/mansfield-homeless-mansfield-city-council-california/92923763007/ | Nov. 30, 2026 profile: purchase, construction state, funding, Brown's history, house rules and capacity as his plan, council meeting, all quotes. Single outlet; printed dated to its reporting, no Jan. 1 state claimed.

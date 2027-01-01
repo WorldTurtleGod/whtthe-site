@@ -6,6 +6,8 @@ author: Juno
 slug: gta6-money-glitch-boat-hotdogs
 lead: false
 sample: false
+image: /images/stories/108/gta6-money-glitch-boat-hotdogs.jpg
+image_alt: "A speedboat on a trailer sits beside a bag overflowing with cash, near two seaside hot-dog stands and a ladder."
 ---
 Patch the glitch, and the players will find three more before dinner.
 

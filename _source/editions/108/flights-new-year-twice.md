@@ -1,11 +1,13 @@
 ---
 title: Take Off in 2027, Land in 2026: 37 Flights Get New Year's Twice
 desk: Strange
-dek: AirNav Radar counted 37 scheduled flights departing Jan. 1, 2027, and arriving Dec. 31, 2026 — the Date Line does the trick, no time machine required.
+dek: AirNav Radar counted 37 scheduled flights departing Jan. 1, 2027, and arriving Dec. 31, 2026 — time zones do the trick, no time machine required.
 author: Juno
 slug: flights-new-year-twice
 lead: false
 sample: false
+image: /images/stories/108/flights-new-year-twice.jpg
+image_alt: "A plain cream passenger jet flies over a dark ocean between fireworks behind it and fireworks above the far coast."
 ---
 "Take off in 2027. Land in 2026." That was AirNav Radar's post on X on Dec. 30, and the schedule data backs it up [1][2].
 
