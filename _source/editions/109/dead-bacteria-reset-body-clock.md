@@ -12,7 +12,7 @@ sample: false
 
 A study published January 1 in Science Advances reports that soluble components from common bacteria — even heat-killed, dead bacteria — directly shifted mammalian cellular circadian rhythms by hours [1][2]. The work, led by Jacqueline Kimmey at UC Santa Cruz, found every bacterial species tested triggered a potent shift, including Streptococcus pneumoniae and E. coli, in mouse lung fibroblasts and organ tissue [2].
 
-The mechanism runs through PER2, a core repressor protein in the circadian feedback loop: bacterial components cause a rapid rise in PER2, and the response does not require live bacteria [1][2]. The paper's abstract adds that the PER2 rise is independent of Bmal1 and new transcription, implicates p38 MAPK signaling, and that phase shifts also appeared in plants and algae — what the authors call cross-kingdom effects [1].
+With dead E. coli added near the low point of the cycle, the rhythm moved by about 12 hours, Ars Technica reported [3]. The mechanism runs through PER2, a core repressor protein in the circadian feedback loop: bacterial components cause a rapid rise in PER2, and the response does not require live bacteria [1][2]. The paper's abstract adds that the PER2 rise is independent of Bmal1 and new transcription, implicates p38 MAPK signaling, and that phase shifts also appeared in plants and algae — what the authors call cross-kingdom effects [1].
 
 The discovery started as an accident. It began as a routine negative control with heat-inactivated bacteria, expected to do nothing [2]. "It was supposed to be a negative control," Kimmey recalled. "We threw on some dead bacteria, and to our complete surprise, it completely inverted the cells' circadian rhythms." [2]
 
@@ -22,10 +22,11 @@ Light sets the clock; that part is settled. What this paper adds is that the clo
 
 Sources:
 1. An unrecognized host response to microbial exposure resets circadian timing | Science Advances | https://www.science.org/doi/10.1126/sciadv.aek1492 | Primary paper: microbes resetting mammalian clocks, plant and algae shifts, PER2 mechanism
-2. Common bacteria can mess with the timing of biological clocks, new study finds | Phys.org (UC Santa Cruz release) | https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html?deviceType=mobile | Jan. 1 publication, Kimmey lead, dead-bacteria control story, exact quotes
-3. EMBARGOED: Common bacteria can mess with the timing of biological clocks, new study finds | BrightSurf / UC Santa Cruz | https://www.brightsurf.com/news/L7VE47Z8/embargoed-common-bacteria-can-mess-with-the-timing-of-biological-clocks-new-study-finds.html | Corroborates Jan. 1, 2027 Science Advances date, DOI, experimental scope
+2. Common bacteria can mess with the timing of biological clocks, new study finds | EurekAlert! (University of California, Santa Cruz) | https://www.eurekalert.org/news-releases/1157160 | University release: Jan. 1 publication, Kimmey lead, dead-bacteria control story, exact quotes
+3. Bacterial debris can reset cells' internal clocks | Ars Technica | https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/ | Independent reporting: size of clock shifts, experimental methods and limits
 
 Evidence:
-- quote: This discovery opens up a whole new aperture on what influences our biological clocks, — Jacqueline Kimmey, via UC Santa Cruz / Phys.org
+- quote: This discovery opens up a whole new aperture on what influences our biological clocks, — Jacqueline Kimmey, via UC Santa Cruz / EurekAlert!
 
 =====
+- note: The Science Advances paper and the university release come from the same research team.
